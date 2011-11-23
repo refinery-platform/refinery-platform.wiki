@@ -1,1 +1,1 @@
-# Difference between Deleting and Purging Data#
+## Difference between Deleting and Purging Data
