@@ -121,3 +121,31 @@
 * CSS and JavaScript Techniques
 * Fixed Header Table jQuery plugin
 
+### Design Resources
+* Icons
+    * Font Awesome Bootstrap Icons - vector-based icons to replace the default icon set
+    * The Noun Project - huge collection of icons and pictograms (not CSS ready)
+* Fonts
+    * Adobe TypeKit (commercial but affordable)
+    * Google Web Fonts (100s of fonts for free)
+* Images and Backgrounds
+    * Subtle Patterns - extensive collection of tiling backgrounds (subtle patterns!)
+
+### WebGL
+* Learning WebGL - resource blog
+* Canvas Textures for Text in WebGL - a tutorial
+
+### Galaxy
+* Setup
+    * Configuration
+* Resources
+    * Project Home
+
+### ISA-TAB
+* Resources
+    * Project Home
+    * Specification
+    * ISA-Tab Django E-R Diagram
+
+### Web Development in General
+* [Rebecca Murphey on the Front End Stack](http://rmurphey.com/blog/2012/04/12/a-baseline-for-front-end-developers) - very informative blogpost
