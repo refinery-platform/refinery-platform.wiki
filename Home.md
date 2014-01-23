@@ -12,21 +12,21 @@
 
 ### Development
 * Meetings
-* Application and Technology Leaders
+* [Application and Technology Leaders](https://docs.google.com/spreadsheet/ccc?key=0Akk9NINSuqHPdHkyYzl5eWxXMXFxMTZvN2lIRC1MeHc)
 * Getting Started
-* GitHub Repository
+* [GitHub Repository](http://github.com/parklab/Refinery)
     * GitHub Access
     * Git usage examples
-* Pivotal Tracker
-    * pytracker - Python API for Tracker? Use this for deal with bug reports from userS?
-* Balsamiq Mockups
+* [Pivotal Tracker](https://www.pivotaltracker.com/projects/508009)
+    * [pytracker](http://code.google.com/p/pytracker/) - Python API for Tracker? Use this for deal with bug reports from userS?
+* [Balsamiq Mockups](https://parklab.mybalsamiq.com/)
 * Documentation
-    * Comments from Style Guide for Python Code
-    * Doctring Conventions
+    * [Comments](http://www.python.org/dev/peps/pep-0008/#comments) from Style Guide for Python Code
+    * [Docstring Conventions](http://www.python.org/dev/peps/pep-0257/)
     * Sphinx
 * Guidelines
-    * Git Branching Model
-    * How to Report Bugs Effectively
+    * [Git Branching Model](http://nvie.com/posts/a-successful-git-branching-model/)
+    * [How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
 * Django
     * Configuration
     * Celery Setup
@@ -35,15 +35,15 @@
     * Logging
         * Sentry Setup
     * Django Forms
-        * Use Cases and Solutions
+        * [Use Cases and Solutions](http://agiliq.com/blog/2010/01/doing-things-with-django-forms/)
         * Bootstrap Forms
-            * Django-Bootstrap Toolkit
-            * Django-Crispy Forms
+            * [Django-Bootstrap Toolkit](https://github.com/dyve/django-bootstrap-toolkit)
+            * [Django-Crispy Forms](https://github.com/maraujop/django-crispy-forms)
 * Galaxy
     * Galaxy Instances
 * Evaluation
-    * Load Impact: test website performance
-    * Mobitest - Free Mobile Web Performance Measurement Tool
+    * [Load Impact](http://loadimpact.com/): test website performance
+    * [Mobitest](http://www.blaze.io/mobile/) - Free Mobile Web Performance Measurement Tool
 * Testing
     * [Testing Django applications](https://docs.djangoproject.com/en/dev/topics/testing/)
     * [Django Testing Docs](http://djangotesting.com/)
