@@ -10,6 +10,8 @@ Create [debug/run configurations for Django server](http://www.jetbrains.com/pyc
 * choose a corresponding remote interpreter
 
 Additional settings for SSH connection:
-* add a Path mapping (`/path/to/local/project/refinery-platform/refinery=/path/to/remote/project/refinery-platform/refinery`)
+* add Path mappings:
+ * `/path/to/local/project/refinery-platform/refinery=/path/to/remote/project/refinery-platform/refinery`
+ * `/Users/username/Library/Caches/PyCharm30/remote_sources/360601961=/home/vagrant/.virtualenvs/refinery-platform/lib/python2.7/site-packages`
 * add to Environment variables (`PYTHONPATH=/path/to/remote/virtualenv/refinery-platform/lib/python2.7/site-packages`)
 * set working directory (optional?) (`/path/to/local/project/refinery-platform/refinery`)
