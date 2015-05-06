@@ -11,4 +11,4 @@ Create [debug/run configurations for Django server](http://www.jetbrains.com/pyc
 
 Additional settings for SSH connection:
 * add to Environment variables (to load packages installed into virtual environment): `PYTHONPATH=/path/to/remote/virtualenv/refinery-platform/lib/python2.7/site-packages`
-* add a path mapping (for `manage.py`): `/path/to/local/refinery-platform/refinery` `/path/to/remote/refinery-platform/refinery`
+* add project directory path mapping (for `manage.py`): `/path/to/local/refinery-platform/refinery` `/path/to/remote/refinery-platform/refinery`
