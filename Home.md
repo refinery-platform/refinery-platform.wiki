@@ -11,6 +11,7 @@
 * Milestones and Timeline
 
 ### Development
+* [[Coding Style Guide|coding-style-guide]]
 * Meetings
 * [Application and Technology Leaders](https://docs.google.com/spreadsheet/ccc?key=0Akk9NINSuqHPdHkyYzl5eWxXMXFxMTZvN2lIRC1MeHc)
 * Getting Started
