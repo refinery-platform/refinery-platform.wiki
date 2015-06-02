@@ -15,7 +15,7 @@
  * keep tests with features
 * Python: [PEP 0020](https://www.python.org/dev/peps/pep-0020/) -- The Zen of Python
 * JavaScript
- * 'use strict'
+ * use [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)
  * avoid global variables
 
 # References
