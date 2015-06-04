@@ -16,3 +16,25 @@ Additional settings for SSH connection:
 Optionally, forward ports if remote host is behind a firewall, e.g.: `ssh -L18000:localhost:8000 remote-host-name`. Then connect to `http://localhost:18000/` in web browser.
 
 **Troubleshooting**: for some reason remote debugger may exit prematurely with code -1 the first time after configuration is created or changed - simply restart it and it should run successfully the second time.
+
+
+# UI development with Grunt watch
+Set up local settings by copying the sample `settings.json`
+```bash
+$ cp settings.json.sample settings.json
+```
+Next enter the following into settings.json
+```json
+{
+  "DEBUG": true,
+  "STATICFILES_DIRS": [
+    "static/development",
+    "ui/development"
+  ]
+}
+```
+Finally log into your vm via `vagrant ssh` enable the virtual env (just for convenience) `workon refinery-development`, go into the UI directory `cd ui` and run `grunt watch`. Alternatively if `grunt watch` is too slow you can also just manually call `grunt build` every time you made changes.
+
+## Why are there two separate tasks for compiling and building?
+The `build` task does the least that is needed to get Refinery up and running, e.g. translating `LESS` into `CSS` and copying `JS` files to their appropriate directory. This tasks is usually very fast.
+The `compile` task does all the _heavy_ lifting that is needed for best performance when running Refinery in production. This usually includes minification of `CSS` and `JS` files, including map creation, as well as adding vendor prefixes to `CSS`. The more files are there the longer this step may take.
