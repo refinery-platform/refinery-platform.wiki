@@ -18,12 +18,12 @@ Optionally, forward ports if remote host is behind a firewall, e.g.: `ssh -L1800
 **Troubleshooting**: for some reason remote debugger may exit prematurely with code -1 the first time after configuration is created or changed - simply restart it and it should run successfully the second time.
 
 
-# UI development with Grunt watch
-Set up local settings by copying the sample `settings.json`
+# UI development with Grunt watch for live reload
+Set up local settings by copying the sample to `settings.json`.
 ```bash
 $ cp settings.json.sample settings.json
 ```
-Next enter the following into settings.json
+Set the following in settings.json
 ```json
 {
   "DEBUG": true,
@@ -33,7 +33,9 @@ Next enter the following into settings.json
   ]
 }
 ```
-Finally log into your vm via `vagrant ssh` enable the virtual env (just for convenience) `workon refinery-development`, go into the UI directory `cd ui` and run `grunt watch`. Alternatively if `grunt watch` is too slow you can also just manually call `grunt build` every time you made changes.
+Finally go into the UI directory `cd ui`, run `grunt watch`, point Chrome to [192.168.50.50:8000](http://192.168.50.50:8000/) and activate the [LiveReload plugin](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei) in Google Chrome. Now every time you make a change Chrome will automatically reload the page for you.
+
+**Note**: Be sure that you start `Grunt` on your local file system and **not** from within the VM.
 
 ## Why are there two separate tasks for compiling and building?
 The `build` task does the least that is needed to get Refinery up and running, e.g. translating `LESS` into `CSS` and copying `JS` files to their appropriate directory. This tasks is usually very fast.
