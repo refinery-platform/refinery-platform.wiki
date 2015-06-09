@@ -35,7 +35,9 @@ Set the following in settings.json
 ```
 Finally go into the UI directory `cd ui`, run `grunt watch`, point Chrome to [192.168.50.50:8000](http://192.168.50.50:8000/) and activate the [LiveReload plugin](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei) in Google Chrome. Now every time you make a change Chrome will automatically reload the page for you.
 
-**Note**: Be sure that you start `Grunt` on your local file system and **not** from within the VM.
+**Note**:
+- Make sure to have [Grunt's CLI installed](http://gruntjs.com/getting-started#installing-the-cli) on your host machine, which requires Node.js with NPM.
+- Be sure that you start Grunt on your local file system and **not** from within the VM.
 
 ## Why are there two separate tasks for compiling and building?
 The `build` task does the least that is needed to get Refinery up and running, e.g. translating `LESS` into `CSS` and copying `JS` files to their appropriate directory. This tasks is usually very fast.
