@@ -10,7 +10,7 @@
  * camelCase for JavaScript
 
 # Design patterns
-* Follow [The Twelve-Factor App](http://12factor.net/):
+* Follow [The Twelve-Factor App](http://12factor.net/) methods:
  1. One codebase tracked in revision control, many deploys
  2. Explicitly declare and isolate dependencies
  3. Store config in the environment
