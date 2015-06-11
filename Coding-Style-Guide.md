@@ -17,11 +17,13 @@
 * JavaScript
  * use [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)
    ```javascript
-   'use strict';```
+   'use strict';
+   ```
  * avoid global variables
  * wrap custom code into an [IIFE](https://en.wikipedia.org/wiki/Immediately-invoked_function_expression)
    ```javascript
-   (function (window, undefined) { <CODE> })(window);```
+   (function (window, undefined) { <CODE> })(window);
+   ```
 
 # References
 * [Python Code Style](http://docs.python-guide.org/en/latest/writing/style/)
