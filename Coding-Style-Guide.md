@@ -13,8 +13,15 @@
 * File structure (Django and JavaScript)
  * organize by feature
  * keep tests with features
-* Python: [PEP 0020](https://www.python.org/dev/peps/pep-0020/) -- The Zen of Python
-* JavaScript
+
+## Python
+* [PEP 0020](https://www.python.org/dev/peps/pep-0020/) -- The Zen of Python
+* [Module imports](https://www.python.org/dev/peps/pep-0008/#imports) should be grouped in the following order:
+ 1. standard library imports
+ 2. related third party imports
+ 3. local application/library specific imports
+
+## JavaScript
  * use [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)
    ```javascript
    'use strict';
