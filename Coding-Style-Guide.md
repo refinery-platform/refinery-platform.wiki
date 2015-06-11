@@ -25,6 +25,7 @@
 ```python
 logger.info("%s went %s wrong", 42, 'very')
 ```
+* Pass file objects instead of file paths (for code testability and portability). For example, use `FileStoreItem.get_file_object()` to get a file object.
 
 ## JavaScript
  * use [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)
