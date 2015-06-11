@@ -16,10 +16,12 @@
 * Python: [PEP 0020](https://www.python.org/dev/peps/pep-0020/) -- The Zen of Python
 * JavaScript
  * use [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)
-   `'use strict';`
+   ```javascript
+   'use strict';```
  * avoid global variables
  * wrap custom code into an [IIFE](https://en.wikipedia.org/wiki/Immediately-invoked_function_expression)
-   `(function (window, undefined) { <CODE> })(window);`
+   ```javascript
+   (function (window, undefined) { <CODE> })(window);```
 
 # References
 * [Python Code Style](http://docs.python-guide.org/en/latest/writing/style/)
