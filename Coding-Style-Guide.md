@@ -10,10 +10,26 @@
  * camelCase for JavaScript
 
 # Design patterns
+* Follow [The Twelve-Factor App](http://12factor.net/):
+ 1. One codebase tracked in revision control, many deploys
+ 2. Explicitly declare and isolate dependencies
+ 3. Store config in the environment
+ 4. Treat backing services as attached resources
+ 5. Strictly separate build and run stages
+ 6. Execute the app as one or more stateless processes
+ 7. Export services via port binding
+ 8. Scale out via the process model
+ 9. Maximize robustness with fast startup and graceful shutdown
+ 10. Keep development, staging, and production as similar as possible
+ 11. Treat logs as event streams
+ 12. Run admin/management tasks as one-off processes
+
 * File structure (Django and JavaScript)
  * organize by feature
  * keep tests with features
-* Smaller (more fine grained) commits are better than large ones (makes debugging and understanding code easier)
+
+## Version control
+Smaller (more fine grained) commits are better than large ones (makes debugging and understanding changes easier)
 
 ## Python
 * [PEP 0020](https://www.python.org/dev/peps/pep-0020/) -- The Zen of Python
