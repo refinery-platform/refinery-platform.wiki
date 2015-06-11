@@ -20,6 +20,10 @@
  1. standard library imports
  2. related third party imports
  3. local application/library specific imports
+* [Formatting log messages](http://reinout.vanrees.org/weblog/2015/06/05/logging-formatting.html):
+```python
+logger.info("%s went %s wrong", 42, 'very')
+```
 
 ## JavaScript
  * use [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)
