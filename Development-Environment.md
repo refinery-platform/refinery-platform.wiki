@@ -48,4 +48,4 @@ The `compile` task does all the _heavy_ lifting that is needed for best performa
 Usage:  
 1. make changes to Django model(s)  
 2. create a new migration: `manage.py schemamigration <app_name> --auto`  
-3. apply the migration: `manage.py syncdb --migrate` or `manage.py migrate`  
+3. apply the migration: `manage.py syncdb --migrate` or `manage.py migrate <app_name>`  
