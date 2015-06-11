@@ -42,3 +42,10 @@ Finally go into the UI directory `cd ui`, run `grunt watch`, point Chrome to [19
 ## Why are there two separate tasks for compiling and building?
 The `build` task does the least that is needed to get Refinery up and running, e.g. translating `LESS` into `CSS` and copying `JS` files to their appropriate directory. This tasks is usually very fast.
 The `compile` task does all the _heavy_ lifting that is needed for best performance when running Refinery in production. This usually includes minification of `CSS` and `JS` files, including map creation, as well as adding vendor prefixes to `CSS`. The more files are there the longer this step may take.
+
+# Database migrations
+[South docs](http://south.readthedocs.org/)  
+Usage:  
+1. make changes to Django model(s)  
+2. create a new migration: `manage.py schemamigration <app_name> --auto`  
+3. apply the migration: `manage.py syncdb --migrate` or `manage.py migrate`  
