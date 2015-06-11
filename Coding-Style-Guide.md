@@ -1,3 +1,6 @@
+# Meta
+* if possible, always provide a source for recommendations and rules
+
 # Source formatting
 * [PEP 0008](https://www.python.org/dev/peps/pep-0008/ "Style Guide for Python Code") for Python
 * line length limited to 80 chars
