@@ -13,6 +13,7 @@
 * File structure (Django and JavaScript)
  * organize by feature
  * keep tests with features
+* Smaller (more fine grained) commits are better than large ones (makes debugging and understanding code easier)
 
 ## Python
 * [PEP 0020](https://www.python.org/dev/peps/pep-0020/) -- The Zen of Python
