@@ -7,7 +7,7 @@
 * all file types and languages
 * indent with spaces, not tabs
  * 4 for Python code (as per PEP 0008)
- * 2 for everything else (JavaScript, HTML, CSS, etc.)
+ * 2 for everything else (JavaScript, JSON, HTML, CSS, etc.)
 * naming conventions
  * [PEP 0008](https://www.python.org/dev/peps/pep-0008/#naming-conventions) for Python
  * camelCase for JavaScript
