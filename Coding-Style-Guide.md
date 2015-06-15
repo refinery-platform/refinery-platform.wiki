@@ -1,5 +1,6 @@
 # Meta
 * if possible, always provide a source for recommendations and rules
+* specify exact version numbers for dependencies
 
 # Source formatting
 * [PEP 0008](https://www.python.org/dev/peps/pep-0008/ "Style Guide for Python Code") for Python
