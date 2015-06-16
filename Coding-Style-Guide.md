@@ -3,6 +3,7 @@
 * specify exact version numbers for dependencies
 
 # Source formatting
+* use only lowercase for URLs and file system paths (to avoid HTTP 404 errors)
 * [PEP 0008](https://www.python.org/dev/peps/pep-0008/ "Style Guide for Python Code") for Python
 * line length limited to 80 chars
 * all file types and languages
