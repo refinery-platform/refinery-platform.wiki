@@ -41,6 +41,10 @@ Smaller (more fine grained) commits are better than large ones (makes debugging 
  1. standard library imports
  2. related third party imports
  3. local application/library specific imports
+* [Formatting strings](https://docs.python.org/2/library/stdtypes.html#str.format):
+```python
+"Value: {}".format(value)
+```
 * [Formatting log messages](http://reinout.vanrees.org/weblog/2015/06/05/logging-formatting.html):
 ```python
 logger.info("%s went %s wrong", 42, 'very')
