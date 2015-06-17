@@ -34,9 +34,6 @@
  * organize by feature
  * keep tests with features
 
-## Version control
-Smaller (more fine grained) commits are better than large ones (makes debugging and understanding changes easier)
-
 ## Python
 * [PEP 0020](https://www.python.org/dev/peps/pep-0020/) -- The Zen of Python
 * [Module imports](https://www.python.org/dev/peps/pep-0008/#imports) should be grouped in the following order:
@@ -63,6 +60,10 @@ logger.info("%s went %s wrong", 42, 'very')
 ```javascript
 (function (window, undefined) { <CODE> })(window);
 ```
+
+# Version control
+* Smaller (more fine grained) commits are better than large ones (makes debugging and understanding changes easier)
+* [close issues via commit messages](https://help.github.com/articles/closing-issues-via-commit-messages/)
 
 # References
 * [Python Code Style](http://docs.python-guide.org/en/latest/writing/style/)
