@@ -1,6 +1,7 @@
 # Meta
 * if possible, always provide a source for recommendations and rules
 * specify exact version numbers for dependencies
+* include as much information as possible in bug reports and follow this format: steps to reproduce, observed results, expected results
 
 # Source formatting
 * use only lowercase for URLs and file system paths (to avoid HTTP 404 errors)
