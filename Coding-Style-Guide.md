@@ -14,6 +14,7 @@
 * naming conventions
  * [PEP 0008](https://www.python.org/dev/peps/pep-0008/#naming-conventions) for Python
  * camelCase for JavaScript
+* [command line style checking tool](https://pypi.python.org/pypi/pep8)
 
 # Design patterns
 * Follow [The Twelve-Factor App](http://12factor.net/) methods:
