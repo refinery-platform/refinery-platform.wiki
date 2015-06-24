@@ -15,6 +15,11 @@
  * [PEP 0008](https://www.python.org/dev/peps/pep-0008/#naming-conventions) for Python
  * camelCase for JavaScript
 * [command line style checking tool](https://pypi.python.org/pypi/pep8)
+* [Documentation strings](https://www.python.org/dev/peps/pep-0008/#documentation-strings) in Python:
+  * write docstrings for all public modules, functions, classes, and methods
+  * follow [PEP 0257 -- Docstring Conventions](https://www.python.org/dev/peps/pep-0257/):
+    * the `"""` that ends a multiline docstring should be on a line by itself
+    * for one liner docstrings, please keep the closing `"""` on the same line
 
 # Design patterns
 * Follow [The Twelve-Factor App](http://12factor.net/) methods:
