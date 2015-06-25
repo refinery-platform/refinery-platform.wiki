@@ -18,6 +18,13 @@ Optionally, forward ports if remote host is behind a firewall, e.g.: `ssh -L1800
 **Troubleshooting**: for some reason remote debugger may exit prematurely with code -1 the first time after configuration is created or changed - simply restart it and it should run successfully the second time.
 
 
+# Django debug toolbar
+
+To enable the [Django debug toolbar](https://github.com/django-debug-toolbar/django-debug-toolbar) open `settings.json` with your favorite editor and set `"DEBUG_TOOLBAR": true`. Restart runserver afterwards, e.g. `supervisorctl restart runserver`. Finally if you want to debug the API append `&debug` to your endpoint of choice, e.g. http://192.168.50.50:8000/api/v1/data_sets/?format=json&debug. This wraps the JSON output as HTML, which in turn will load the toolbar.
+
+**Note**: The `&debug` query parameter only works when the toolbar is enabled.
+
+
 # UI development with Grunt watch for live reload
 Set up local settings by copying the sample to `settings.json`.
 ```bash
