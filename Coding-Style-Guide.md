@@ -68,6 +68,7 @@ logger.info("%s went %s wrong", 42, 'very')
 ```
 
 # Version control
+* We follow [Vincent Driessen's branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 * Smaller (more fine grained) commits are better than large ones (makes debugging and understanding changes easier)
 * [close issues via commit messages](https://help.github.com/articles/closing-issues-via-commit-messages/)
 
