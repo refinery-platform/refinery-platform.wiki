@@ -40,7 +40,22 @@
  * organize by feature
  * keep tests with features
 
-## Python
+# REST API
+* URLs should include nouns, not verbs.
+* Use plural nouns only for consistency (no singular nouns).
+* Use HTTP verbs (GET, POST, PUT, DELETE) to operate on the collections and elements.
+* You shouldn’t need to go deeper than resource/identifier/resource.
+* URL v. header:
+ * If it changes the logic you write to handle the response, put it in the URL.
+ * If it doesn’t change the logic for each response, like OAuth info, put it in the header.
+
+Resources:
+* [White House Web API Standards](https://github.com/WhiteHouse/api-standards)
+* [What about actions that don't fit into the world of CRUD operations?](http://stackoverflow.com/a/19648997)
+* [Best Practices for Designing a Pragmatic RESTful API](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api)
+* [Nobody Understands REST or HTTP](http://blog.steveklabnik.com/posts/2011-07-03-nobody-understands-rest-or-http)
+
+# Python
 * [PEP 0020](https://www.python.org/dev/peps/pep-0020/) -- The Zen of Python
 * [Module imports](https://www.python.org/dev/peps/pep-0008/#imports) should be grouped in the following order:
  1. standard library imports
@@ -56,7 +71,7 @@ logger.info("%s went %s wrong", 42, 'very')
 ```
 * Pass file objects instead of file paths (for code testability and portability). For example, use `FileStoreItem.get_file_object()` to get a file object.
 
-## JavaScript
+# JavaScript
  * use [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)
 ```javascript
 'use strict';
