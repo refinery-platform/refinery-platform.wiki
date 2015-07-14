@@ -6,7 +6,7 @@ Configure a [remote interpreter](http://www.jetbrains.com/pycharm/webhelp/config
 
 Create [debug/run configurations for Django server](http://www.jetbrains.com/pycharm/webhelp/run-debug-configuration-django-server.html):
 * set Host to `0.0.0.0`, Port to `8000`
-* add to Environment variables: `DJANGO_SETTINGS_MODULE=settings` and `PYTHONUNBUFFERED=1`
+* add to Environment variables: `DJANGO_SETTINGS_MODULE=settings.dev` and `PYTHONUNBUFFERED=1`
 * choose a corresponding remote interpreter
 
 Additional settings for SSH connection:
@@ -20,27 +20,13 @@ Optionally, forward ports if remote host is behind a firewall, e.g.: `ssh -L1800
 
 # Django debug toolbar
 
-To enable the [Django debug toolbar](https://github.com/django-debug-toolbar/django-debug-toolbar) open `settings.json` with your favorite editor and set `"DEBUG_TOOLBAR": true`. Restart runserver afterwards, e.g. `supervisorctl restart runserver`. Finally if you want to debug the API append `&debug` to your endpoint of choice, e.g. http://192.168.50.50:8000/api/v1/data_sets/?format=json&debug. This wraps the JSON output as HTML, which in turn will load the toolbar.
+To enable the [Django debug toolbar](https://github.com/django-debug-toolbar/django-debug-toolbar) run `fab vm conf:djdt` on the host. Finally, if you want to debug the API append `&debug` to your endpoint of choice, e.g. http://192.168.50.50:8000/api/v1/data_sets/?format=json&debug. This wraps the JSON output as HTML, which in turn will load the toolbar.
 
 **Note**: The `&debug` query parameter only works when the toolbar is enabled.
 
 
 # UI development with Grunt watch for live reload
-Set up local settings by copying the sample to `settings.json`.
-```bash
-$ cp settings.json.sample settings.json
-```
-Set the following in settings.json
-```json
-{
-  "DEBUG": true,
-  "STATICFILES_DIRS": [
-    "static/development",
-    "ui/development"
-  ]
-}
-```
-Finally go into the UI directory `cd ui`, run `grunt watch`, point Chrome to [192.168.50.50:8000](http://192.168.50.50:8000/) and activate the [LiveReload plugin](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei) in Google Chrome. Now every time you make a change Chrome will automatically reload the page for you.
+Run `fab vm conf:gdev` on the host, then `cd ui`, run `grunt watch`, point Chrome to [192.168.50.50:8000](http://192.168.50.50:8000/) and activate the [LiveReload plugin](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei) in Google Chrome. Now every time you make a change Chrome will automatically reload the page for you.
 
 **Note**:
 - Make sure to have [Grunt's CLI installed](http://gruntjs.com/getting-started#installing-the-cli) on your host machine, which requires Node.js with NPM.
