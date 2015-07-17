@@ -35,3 +35,8 @@ When you edited the index you need to take the following three steps.
 **Troubleshooting**:
 * You may need to increase the memory for the virtual machine to prevent accidental memory issues.
 * Another option to keep the memory usage under control is to decrease the `--batch-size`.
+
+# Celery
+Running tasks in the same thread as the main process (normally it runs in a separate process) will make debugging much easier. You can tell Celery to run the task in sync by adding this setting to your settings:
+`CELERY_ALWAYS_EAGER = True`
+([source](http://stackoverflow.com/a/12705610))
