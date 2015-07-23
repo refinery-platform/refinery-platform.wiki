@@ -59,10 +59,20 @@ Resources:
 
 # Python
 * [PEP 0020](https://www.python.org/dev/peps/pep-0020/) -- The Zen of Python
-* [Module imports](https://www.python.org/dev/peps/pep-0008/#imports) should be grouped in the following order:
+* [Module imports](https://www.python.org/dev/peps/pep-0008/#imports) should be grouped in the following order with blocks separated by a single blank line:
  1. standard library imports
- 2. related third party imports
- 3. local application/library specific imports
+ 1. imports from core Django
+ 1. imports from third party libraries and apps
+ 1. imports from the apps that you created as part of your Django project
+* Use explicit relative imports:
+```python
+from __future__ import absolute_import
+
+from .models import WaffleCone
+from .forms import WaffleConeForm
+from core.views import FoodMixin
+```
+* Avoid using 'import *'
 * [Formatting strings](https://docs.python.org/2/library/stdtypes.html#str.format):
 ```python
 "Value: {}".format(value)
