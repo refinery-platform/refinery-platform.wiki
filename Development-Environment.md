@@ -25,16 +25,34 @@ To enable the [Django debug toolbar](https://github.com/django-debug-toolbar/dja
 **Note**: The `&debug` query parameter only works when the toolbar is enabled.
 
 
-# UI development with Grunt watch for live reload
-Run `fab vm conf:gdev` on the host, then `cd ui`, run `grunt watch`, point Chrome to [192.168.50.50:8000](http://192.168.50.50:8000/) and activate the [LiveReload plugin](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei) in Google Chrome. Now every time you make a change Chrome will automatically reload the page for you.
+# Grunt
+Grunt is the main task runner for Refinery's front end application. There are three general grunt tasks:
+
+1. `grunt compile`
+   Standard task to use.
+2. `grunt build`
+   Only used in conjunction with `grunt watch`.
+3. `grunt watch`
+   Useful for convenient UI development.
+
+**grunt compile** is the main task, which does all the heavy lifting to get the front end application ready for production use. This includes copying files to the production directory, minifying and concatenating, including source map creation, as well as translating less to CSS and adding vendor prefixes. Before reporting bugs please make sure you ran this task.
+
+**grunt build** is the smaller brother of compile. It only does as little as possible to get the front end application running. This basically means that no files are minimized and no vendor prefixes are added to CSS.
+
+**grunt watch** is the reason for _grunt build_. This tasks is watching all source files and re-runs certain parts of _grunt build_ automatically when changes are being made and triggers a page reload.
+
+## Grunt watch
+Run `fab vm conf:gdev` on the host, then `cd ui`, run `grunt watch`, point Chrome to [192.168.50.50:8000](http://192.168.50.50:8000/) and activate the [LiveReload plugin](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei). Now every time you make a change Chrome will automatically be reload by Grunt.
+
+**Options**:
+- `--autoprefix` Explicitly turns on auto-prefixing for `grunt build` and `grunt watch`. This can be useful when visual bugs are observed, e.g. Safari <= 8 doesn't support vendor-free `translate3d`.
 
 **Note**:
 - Make sure to have [Grunt's CLI installed](http://gruntjs.com/getting-started#installing-the-cli) on your host machine, which requires Node.js with NPM.
 - Be sure that you start Grunt on your local file system and **not** from within the VM.
 
-## Why are there two separate tasks for compiling and building?
-The `build` task does the least that is needed to get Refinery up and running, e.g. translating `LESS` into `CSS` and copying `JS` files to their appropriate directory. This tasks is usually very fast.
-The `compile` task does all the _heavy_ lifting that is needed for best performance when running Refinery in production. This usually includes minification of `CSS` and `JS` files, including map creation, as well as adding vendor prefixes to `CSS`. The more files are there the longer this step may take.
+### Why are there two separate tasks for compiling and building?
+The `build` task does as little as possible that is needed to get Refinery up and running, e.g. translating `LESS` into `CSS` and copying `JS` files to their appropriate directory. These tasks is usually very fast, while computationally more challenging tasks like minimized are omitted to make `grunt watch` as responsive as possible.
 
 # Database migrations
 [South docs](http://south.readthedocs.org/)  
