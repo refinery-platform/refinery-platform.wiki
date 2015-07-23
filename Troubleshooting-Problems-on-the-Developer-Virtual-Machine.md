@@ -65,7 +65,11 @@ After an unsuccessful shutdown it might be possible that Vagrant lost the associ
     vagrant up
     ```
 
-If you see `Warning: Authentication failure. Retrying...` it is most likely that the VM's and Vagrant's public / private keys are out of sync. To sync them manually follow the steps:
+If you see `Warning: Authentication failure. Retrying...` it is most likely that the VM's and Vagrant's public / private keys are out of sync.  To sync them manually follow [Vagrant ssh authentication failure](#Vagrant ssh authentication failure)
+
+## Vagrant ssh authentication failure
+
+Since Vagrant v1.7 keys are [re-generated at every log out](http://stackoverflow.com/a/31106864/981933). When your VM hasn't been shut down properly, it can happen that Vagrant's and the VM's private / public key are out of sync. To manually sync them again follow these steps:
 
 1. Generate a public key from your Vagrant's private key. (Make sure to be in Refinery's root directory)
 
