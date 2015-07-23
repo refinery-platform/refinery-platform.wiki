@@ -45,14 +45,33 @@ You will see something like this
 If you see `Warning: Authentication failure. Retrying...` it is most likely that the VM's and Vagrant's public / private keys are out of sync. To sync them manually follow the steps:
 
 1. Generate a public key from your Vagrant's private key. (Make sure to be in Refinery's root directory)
-```ssh-keygen -f ./.vagrant/machines/default/virtualbox/private_key -y```
+
+```
+ssh-keygen -f ./.vagrant/machines/default/virtualbox/private_key -y
+```
+
 This will generate something like this:
-```ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDRwjUEWSbQoe6FWOeaAuFQ0FmxDJRU+L+JdeT5rGS09U4KGnZTARXKmkZWFuc8C3UZt9cpU7ydt0sSMvYviyL9BFtCALNqgf7xw7G9wyfBTwkwIhZ4oQLzzfCo/zKPUoJ2MUaK9tAYBy+TTFjertqkXDwUibNtuK4+tJ223pHRDtuaA2hUdY90NKiBr0VGp+sU+MxHCIJ4FnN7lgm42Jt/sJo0H8J6VCUr1SETrPpvAvs1Y/npoV6b6ksWSakvT3KAxLZdqYBluCRS5zSEd7Oi8wf14MqrZ9pIVq5X5d5LZQCtvHDHOPf1hnumZAiFWHgQpOSbJJmRaRrXxOGa897/```
+
+```
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDRwjUEWSbQoe6FWOeaAuFQ0FmxDJRU+L+JdeT5rGS09U4KGnZTARXKmkZWFuc8C3UZt9cpU7ydt0sSMvYviyL9BFtCALNqgf7xw7G9wyfBTwkwIhZ4oQLzzfCo/zKPUoJ2MUaK9tAYBy+TTFjertqkXDwUibNtuK4+tJ223pHRDtuaA2hUdY90NKiBr0VGp+sU+MxHCIJ4FnN7lgm42Jt/sJo0H8J6VCUr1SETrPpvAvs1Y/npoV6b6ksWSakvT3KAxLZdqYBluCRS5zSEd7Oi8wf14MqrZ9pIVq5X5d5LZQCtvHDHOPf1hnumZAiFWHgQpOSbJJmRaRrXxOGa897/
+```
+
 2. Copy everything except `ssh-rsa `
 3. Manually `ssh` into Refinery with password `vagrant`
-```vagrant ssh```
+
+```
+vagrant ssh
+```
+
 3. Open `authorized_keys`
-```nano ~/.ssh/authorized_keys```
+
+```
+nano ~/.ssh/authorized_keys
+```
+
 4. Replace the existing key with the one from step **2**. Be sure to not remove `vagrant` from the end of the line.
 5. Leave the VM and try ssh-ing again. It should work again.
-```vagrant ssh```
+
+```
+vagrant ssh
+```
