@@ -65,7 +65,7 @@ After an unsuccessful shutdown it might be possible that Vagrant lost the associ
     vagrant up
     ```
 
-If you see `Warning: Authentication failure. Retrying...` it is most likely that the VM's and Vagrant's public / private keys are out of sync.  To sync them manually follow [Vagrant ssh authentication failure](#Vagrant ssh authentication failure)
+If you see `Warning: Authentication failure. Retrying...` it is most likely that the VM's and Vagrant's public / private keys are out of sync.  To sync them manually follow [Vagrant ssh authentication failure](#vagrant-ssh-authentication-failure)
 
 ## Vagrant ssh authentication failure
 
