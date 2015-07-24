@@ -93,6 +93,10 @@ logger.info("%s went %s wrong", 42, 'very')
 ```javascript
 (function (window, undefined) { <CODE> })(window);
 ```
+ * In the feature directory, keep all relevant files (partials, controllers, directives, services, etc). 
+ * For filenames, use hyphens for filenames. (example-file-name.js)
+ * For filenames, use . notation for file types or other identifies which are not the actual name. (example-file-name.spec.js)
+ * For filenames, refrain from using the .tpls.html notation instead use .html. 
 
 # Version control
 * We follow [Vincent Driessen's branching model](http://nvie.com/posts/a-successful-git-branching-model/)
