@@ -8,7 +8,7 @@
 # Source formatting
 * use only lowercase for URLs and file system paths (to avoid HTTP 404 errors)
 * [PEP 0008](https://www.python.org/dev/peps/pep-0008/ "Style Guide for Python Code") for Python
-* line length limited to 80 chars
+* line length limited to 79 chars for Python (as per PEP 0008) and 80 chars for JavaScript
 * all file types and languages
 * indent with spaces, not tabs
  * 4 for Python code (as per PEP 0008)
