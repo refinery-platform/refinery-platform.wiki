@@ -103,6 +103,10 @@ logger.info("%s went %s wrong", 42, 'very')
 * Smaller (more fine grained) commits are better than large ones (makes debugging and understanding changes easier)
 * [close issues via commit messages](https://help.github.com/articles/closing-issues-via-commit-messages/)
 
+# Issues and Milestones
+* Issues describing bugs or enhancements should contain the following sections: __Reproduce__, __Observed__, __Expected__. 
+* [[Codenames for regular milestones|milestone-codenames]] are named after Massachusetts municipalities in lexicographical ordering, using one name per letter (if available) per cycle: `A1, B1, C1, ..., Y1, Z1, A2, B2, C2, ..., Y2, Z2, A3, B3, C3, ...`.
+
 # References
 * [Python Code Style](http://docs.python-guide.org/en/latest/writing/style/)
 * [Google Python Style Guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html)
