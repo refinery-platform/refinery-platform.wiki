@@ -1,7 +1,7 @@
 Refinery uses names of Massachusetts municipalities for milestones names. The original list was obtained from [Wikipedia](https://en.wikipedia.org/wiki/List_of_municipalities_in_Massachusetts) and [interleaved](https://gist.github.com/ngehlenborg/06aae38dbced30665399):
 
 - ~~Abington~~
-- Barnstable
+- ~~Barnstable~~
 - Cambridge
 - Dalton
 - East Bridgewater
