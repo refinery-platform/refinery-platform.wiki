@@ -1,22 +1,22 @@
-# Solr development
+**Table of contents:**
 
 * [Admin interface](#admin-interface)
 * [Location](#location)
 * [Updating indexes](#updating-indexes)
 
-## Admin interface
+# Admin interface
 
 http://192.168.50.50:8983/solr/
 
-## Location
+# Location
 
 Search indexes are grouped by files, e.g. `search_indexes.py` into cores (collection of documents) for every app. E.g. data set and project related indexes are in `core/search_indexes.py`.
 
-## Updating indexes
+# Updating indexes
 
 There are two slightly different steps to take depending on whether the index model has changed or not.
 
-### Identical model but new data
+## Identical model but new data
 
 ```bash
 python manage.py update_index --using=<core> --batch-size=25
@@ -28,7 +28,7 @@ python manage.py update_index --using=<core> --batch-size=25
 python manage.py update_index core.DataSet --batch-size=25
 ```
 
-### Updated index model
+## Updated index model
 
 When you edited the index you need to take the following three steps.
 
