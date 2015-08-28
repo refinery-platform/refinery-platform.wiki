@@ -15,22 +15,29 @@ AngularJS is known to slow down the more watchers are active. As it is not alway
 
 **Include ngStats with Chrome Snippets**
 1. Open Chrome's dev tool bar
+
 2. Go to `sources/snippets`
+
 3. Create a new snippet called `ng-stats: module`, paste the code from `dist/ng-stats.js` from the [repo][ngstats]  and hit save (CMD + S).
+
 4. Create another snippet called `ng-stats: run`, paste the following and hit save (CMD + S).
+
    ```
    var ngStats = showAngularStats({
      position: 'bottomright'
    });
    ```
+
 5. Create a third snippet called `angular-js: dev mode`, paste the following and hit save (CMD + S).
+
    ```
    angular.reloadWithDebugInfo();
    ```
+
 6. Open Refinery (http://192.168.50.50:8000) and run the snippets in the following order
-   i. `angular-js: dev mode`
-   ii. `ng-stats: module`
-   iii. `ng-stats: run`
+   1. `angular-js: dev mode`
+   2. `ng-stats: module`
+   3. `ng-stats: run`
 
 [ngstats]: https://github.com/kentcdodds/ng-stats
 
