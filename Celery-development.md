@@ -1,4 +1,4 @@
-# Celery development
+#### Table of contents
 
 * [Syncing tasks](#syncing-tasks)
 
