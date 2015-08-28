@@ -2,7 +2,7 @@
 
 **Development**
 * [Coding Style Guide](coding-style-guide)
-* [Django](development-django)
+* [Django](Django-development)
 * [Client & UI](Client-&-UI-development)
-* [Solr](development-solr)
-* [Celery](development-celery)
+* [Solr](Solr-development)
+* [Celery](Celery-development)
