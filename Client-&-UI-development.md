@@ -1,11 +1,11 @@
 # Client & UI development
 
-**[AngularJS](#AngularJS)**
+**[AngularJS](#angularjs)**
 * [Style guide](Coding-Style-Guide#javascript)
-* [Performance profiling](#Performance-Profiling)
+* [Performance profiling](#performance-profiling)
 
-**[Grunt](#Grunt)**
-* [Grunt watch](#Grunt-watch)
+**[Grunt](#grunt)**
+* [Grunt watch](#grunt-watch)
 
 # AngularJS
 
