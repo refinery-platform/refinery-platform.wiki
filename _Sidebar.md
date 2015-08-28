@@ -1,4 +1,5 @@
-[**Home**](.)
+**[Home](.)**
+
 **Development**
 * [Coding Style Guide](coding-style-guide)
 * [Django](development-django)
