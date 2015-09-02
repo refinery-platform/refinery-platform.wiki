@@ -2,6 +2,7 @@
 
 **Development**
 * [Coding Style Guide](coding-style-guide)
+* [Using the Issue Tracker](Tracking-Issues-with-the-Github-Issue-Tracker)
 * [Development Environment](Development-Environment)
 * [Django](Django-development)
 * [Client & UI](Client-&-UI-development)
