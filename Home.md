@@ -12,15 +12,6 @@
 
 ### Development
 * [[Coding Style Guide|coding-style-guide]]
-* Meetings
-* [Application and Technology Leaders](https://docs.google.com/spreadsheet/ccc?key=0Akk9NINSuqHPdHkyYzl5eWxXMXFxMTZvN2lIRC1MeHc)
-* Getting Started
-* [GitHub Repository](http://github.com/parklab/Refinery)
-    * GitHub Access
-    * Git usage examples
-* [Pivotal Tracker](https://www.pivotaltracker.com/projects/508009)
-    * [pytracker](http://code.google.com/p/pytracker/) - Python API for Tracker? Use this for deal with bug reports from userS?
-* [Balsamiq Mockups](https://parklab.mybalsamiq.com/)
 * Documentation
     * [Comments](http://www.python.org/dev/peps/pep-0008/#comments) from Style Guide for Python Code
     * [Docstring Conventions](http://www.python.org/dev/peps/pep-0257/)
@@ -40,8 +31,6 @@
         * Bootstrap Forms
             * [Django-Bootstrap Toolkit](https://github.com/dyve/django-bootstrap-toolkit)
             * [Django-Crispy Forms](https://github.com/maraujop/django-crispy-forms)
-* Galaxy
-    * Galaxy Instances
 * Evaluation
     * [Load Impact](http://loadimpact.com/): test website performance
     * [Mobitest](http://www.blaze.io/mobile/) - Free Mobile Web Performance Measurement Tool
