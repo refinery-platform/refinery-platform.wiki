@@ -1,5 +1,7 @@
 The Github Issue Tracker is used to track bugs, feature requests, and other issues related to the Refinery Platform codebase. Issues related to particular deployments of the platform are discussed elsewhere.
 
+Commit messages should always reference issue numbers and [commit messages should be used to close issues that have been addressed](https://help.github.com/articles/closing-issues-via-commit-messages/). 
+
 ## Title
 The title should be a concise summary of the issue and either describe a required action, an observed problem, or a question. Here are some good examples:
 - _Longterm running CSS3 animated spinners cause drop of framerate._
@@ -8,11 +10,13 @@ The title should be a concise summary of the issue and either describe a require
 - _How to backup Refinery?_
 
 ## Description
-The description should be comprehensive and sufficient to allow another developer to understand what the issue is about. Code snippets should always use [syntax highlighting](https://help.github.com/articles/github-flavored-markdown/#syntax-highlighting). Use of [(Github Flavored) Markdown](https://help.github.com/articles/github-flavored-markdown/) is highly recommended.
+The description should be comprehensive and sufficient to allow another developer to understand what the issue is about. Code snippets should always use [syntax highlighting](https://help.github.com/articles/github-flavored-markdown/#syntax-highlighting). Use of [(Github Flavored) Markdown](https://help.github.com/articles/github-flavored-markdown/) is highly recommended. Related issues should be cross-referenced (using the '#XXX' syntax).
 
 ### Bugs
-A bug report should include the following three sections: __Reproduce__ - instructions on how to reproduce the problem, __Observed__ - a description of the observed problem, __Expected__ - a description of what is expected. 
-If the source of the problem is known or suspected this should be discussed as well. If possible __screenshots__ or relevant __log messages__ should be included.
+A bug report should include the commit SHA or the release number/code name of the Refinery version in which the problem was discovered as well as the following three sections: 
+- __Reproduce__: instructions on how to reproduce the problem.
+- __Observed__: a description of the observed problem. If possible, __screenshots__ or relevant __log messages__ should be included.
+- __Expected__: a description of what is expected. If the source of the problem is known or suspected this should be discussed as well. 
 
 ### Features and Enhancements
 Features provide new functionality that does not yet exist in the software. Enhancements improve existing functionality and can relate to both usability and system performance. For complex new features [task lists](https://help.github.com/articles/writing-on-github/#task-lists) should be provided used.
