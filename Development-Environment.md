@@ -6,7 +6,9 @@ Configure a [remote interpreter](http://www.jetbrains.com/pycharm/webhelp/config
 
 Create [debug/run configurations for Django server](http://www.jetbrains.com/pycharm/webhelp/run-debug-configuration-django-server.html):
 * set Host to `0.0.0.0`, Port to `8000`
-* add to Environment variables: `DJANGO_SETTINGS_MODULE=settings.dev` and `PYTHONUNBUFFERED=1`
+* add to Environment variables: `DJANGO_SETTINGS_MODULE=config.settings.<CONFIG>` and `PYTHONUNBUFFERED=1`
+  * `<CONFIG>` is a deployment mode supported by our Fabric script (`fab vm conf:<CONFIG>`) and by default one of `dev`, `prod`, `gdev`, or `djdt`. 
+  * The value of `<CONFIG>` used for the `DJANGO_SETTINGS_MODULE` has to match the value of `<CONFIG>` used when launching the VM.
 * choose a corresponding remote interpreter
 
 Additional settings for SSH connection:
