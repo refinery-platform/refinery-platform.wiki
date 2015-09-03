@@ -4,7 +4,9 @@ Before you can import _Workflows_ from a Galaxy installation into Refinery, the 
 
 * You have to create a _Workflow Engine_ for this _Galaxy Instance_ using the `create_workflowengine` command, which requires a _Galaxy Instance_ id and the name of a group that should own the workflow engine, e.g. “Public”.
 
-```>>> python manage.py create_workflowengine <instance_id> "<group_name>"```
+```python
+>>> python manage.py create_workflowengine <instance_id> "<group_name>"
+```
 
 Alternatively, you can also create a workflow engine through the admin UI, in that case, however, you have to manually assign ownership to the managers of the group that should own the workflow engine.
 
@@ -12,7 +14,9 @@ Alternatively, you can also create a workflow engine through the admin UI, in th
 
 Once these requirements have been met, run the `import_workflows` command:
     
-```>>> python manage.py import_workflows```
+```python
+>>> python manage.py import_workflows
+```
 
 This command will attempt to import _Workflows_ from all _Workflow Engines_ registered in your Refinery server. All Galaxy workflows that are annotated as Refinery _Workflows_ will be parsed and imported if annotated correctly. Annotation errors will be reported, as well as the total number of _Workflows_ imported from each _Workflow Engine_.
 
