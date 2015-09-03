@@ -2,6 +2,8 @@
 
 **Administration**
 * [Setting Up Galaxy](setting-up-galaxy)
+* [Annotating Galaxy Workflows](annotating-galaxy-workflows)
+* [Importing Galaxy Workflows](importating-galaxy-workflows)
 
 **Development**
 * [Coding Style Guide](coding-style-guide)
