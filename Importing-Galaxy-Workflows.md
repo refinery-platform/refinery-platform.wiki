@@ -1,5 +1,3 @@
-http://refinery-platform.readthedocs.org/en/latest/administrator/importing_galaxy_workflows.html
-
 Before you can import _Workflows_ from a Galaxy installation into Refinery, the following requirements have to be met:
 
 * You have to add a _Galaxy Instance_ for the Galaxy installation in question to Refinery through the admin UI.
