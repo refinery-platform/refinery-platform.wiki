@@ -1,5 +1,8 @@
 **[Home](.)**
 
+**Administration**
+* [Setting Up Galaxy](setting-up-galaxy)
+
 **Development**
 * [Coding Style Guide](coding-style-guide)
 * [Using the Issue Tracker](Tracking-Issues-with-the-Github-Issue-Tracker)
