@@ -13,3 +13,4 @@
 * [Client & UI](Client-&-UI-development)
 * [Solr](Solr-development)
 * [Celery](Celery-development)
+* [Resources](developer-resources)
