@@ -16,7 +16,7 @@ For Refinery to recognize a Galaxy workflow as a Refinery _Workflow_, you need t
 The workflow-level annotation is a Python dictionary with the following keys:
 
 `refinery_type: string`
-   **Required** | This field is used to tell Refinery how it should treat the workflow. Refinery _Workflows_ are either _analysis_ or (bulk) _download_ workflows. The outputs of analysis _Workflows_ will be inserted into the _Data Set_ and connected to their inputs in the experiment graph. The outputs of bulk download _Workflows_ are assumed to be archive files (zip files, tarballs) and will be associated with the _Data Set_ but will appear in a list of available downloads.
+* **Required** | This field is used to tell Refinery how it should treat the workflow. Refinery _Workflows_ are either _analysis_ or (bulk) _download_ workflows. The outputs of analysis _Workflows_ will be inserted into the _Data Set_ and connected to their inputs in the experiment graph. The outputs of bulk download _Workflows_ are assumed to be archive files (zip files, tarballs) and will be associated with the _Data Set_ but will appear in a list of available downloads.
 
 `refinery_relationship: array of dictionaries`
 * **Optional** | This field is used to describe relationships between inputs of the _Workflow_. For example, a _Workflow_ that performs peak-calling on ChIP-seq data, requires that each ChIP file is associated with one input file (= genomic background). Such relationships are described using dictionary with three fields:
