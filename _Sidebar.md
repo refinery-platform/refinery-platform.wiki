@@ -5,6 +5,7 @@
 * [Annotating Galaxy Workflows](annotating-galaxy-workflows)
 * [Importing Galaxy Workflows](importing-galaxy-workflows)
 * [Importing Ontologies and Annotations](Importing-ontologies-and-annotations)
+* [Backing Up Refinery](backing-up-refinery)
 
 **Development**
 * [Coding Style Guide](coding-style-guide)
