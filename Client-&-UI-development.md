@@ -1,9 +1,10 @@
 1. [AngularJS](#angularjs)
   1. [Style guide](Coding-Style-Guide#javascript)
   2. [Performance profiling](#performance-profiling)
-2.[Grunt](#grunt)
+
+2. [Grunt](#grunt)
   1. [Grunt watch](#grunt-watch)
-  2. []
+  2. [](#running-tests-in-major-browsers-locally)
 
 # AngularJS
 
@@ -65,7 +66,7 @@ Run `fab vm conf:gdev` on the host, then `cd ui`, run `grunt watch`, point Chrom
 - Make sure to have [Grunt's CLI installed](http://gruntjs.com/getting-started#installing-the-cli) on your host machine, which requires Node.js with NPM.
 - Be sure that you start Grunt on your local file system and **not** from within the VM.
 
-### Why are there two separate tasks for compiling and building?
+#### Why are there two separate tasks for compiling and building?
 The `build` task does as little as possible that is needed to get Refinery up and running, e.g. translating `LESS` into `CSS` and copying `JS` files to their appropriate directory. These tasks is usually very fast, while computationally more challenging tasks like minimized are omitted to make `grunt watch` as responsive as possible.
 
 ## Running tests in major browsers locally
