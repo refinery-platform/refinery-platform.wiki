@@ -1,7 +1,11 @@
 # **THIS PAGE IS NOT FINALIZED**
 
 database:
-    `pg_dump dbname > outfile`
+
+    **Dump** `$ pg_dump -Fc mydb > db.dump`
+
+    **Restore** `$ pg_restore -d newdb db.dump`
+
 
 file store:
     `vagrant/media/filestore`
