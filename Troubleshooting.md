@@ -102,3 +102,13 @@ Since Vagrant v1.7 keys are [re-generated at every log out](http://stackoverflow
     ```
     vagrant ssh
     ```
+
+#### Pip install fails on Mac OS X 10.10
+
+When PIP fails installing dependencies because of `fatal error: 'ffi.h' file not found`. Check if Xcode's developer tools are properly installed.
+
+```
+$ xcode-select --install
+```
+
+Credits: http://stackoverflow.com/a/30453414/981933
