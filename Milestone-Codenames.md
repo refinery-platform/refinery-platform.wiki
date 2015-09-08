@@ -3,7 +3,7 @@ Refinery uses names of Massachusetts municipalities for milestones names. The or
 - ~~Abington~~
 - ~~Barnstable~~
 - ~~Cambridge~~
-- Dalton
+- ~~Dalton~~
 - East Bridgewater
 - Fairhaven
 - Gardner
