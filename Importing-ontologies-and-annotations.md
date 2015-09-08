@@ -1,5 +1,3 @@
-# Importing an OWL ontology into Neo4J
-
 ```
 Usage: ./manage.py import_ontology [options] 
 
