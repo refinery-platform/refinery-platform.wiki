@@ -1,10 +1,10 @@
-1. [General](#General)
+1. [General](#general)
   1. [Pip install fails on Mac OS X 10.10](#pip-install-fails-on-mac-os-x-1010-because-of-missing-ffih)
-2. [Virtual machine](#Virtual-machine)
-  1. [Are all services running?](#Are-all-services-running)
-  2. [Supervisorctl can't connect](#Supervisorctl-cant-connect)
-  3. [PostgreSQL server crash](#PostgreSQL-server-crash)
-  4. [Re-associate a lost VM with Vagrant](#Re-associate-a-lost-VM-with-Vagrant)
+2. [Virtual machine](#virtual-machine)
+  1. [Are all services running?](#are-all-services-running)
+  2. [Supervisorctl can't connect](#supervisorctl-cant-connect)
+  3. [PostgreSQL server crash](#postgresql-server-crash)
+  4. [Re-associate a lost VM with Vagrant](#re-associate-a-lost-vm-with-vagrant)
 
 # General
 
