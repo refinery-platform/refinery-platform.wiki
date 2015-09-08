@@ -1,4 +1,4 @@
-**[Home](.)**
+**[Home](./)**
 
 **Administration**
 * [Setting Up Galaxy](setting-up-galaxy)
@@ -15,3 +15,5 @@
 * [Solr](Solr-development)
 * [Celery](Celery-development)
 * [Resources](developer-resources)
+
+**[Troubleshooting](Troubleshooting)**
