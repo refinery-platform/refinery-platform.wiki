@@ -36,6 +36,7 @@ A typical example call would be:
 ```
 
 Verbosity levels:
+
 0. No output at all
 1. Normal output including some output from `owl2neo4j`
 2. Verbose output from `owl2neo4j`
