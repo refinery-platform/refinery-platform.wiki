@@ -1,3 +1,5 @@
+#### Import ontology into Neo4J
+
 ```
 Usage: ./manage.py import_ontology [options] 
 
@@ -39,6 +41,6 @@ Verbosity levels:
 1. Normal output including some output from `owl2neo4j`
 2. Verbose output from `owl2neo4j`
 
-# Add datasets annotation
+#### Add datasets annotation to Neo4J
 
 _Coming soon_
