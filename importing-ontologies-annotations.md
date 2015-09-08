@@ -1,0 +1,45 @@
+# Importing an OWL ontology into Neo4J
+
+```
+Usage: ./manage.py import_ontology [options] 
+
+Imports an OWL ontology into Neo4J using the Owl2neo4J converter
+    from https://github.com/flekschas/owl2neo4j.
+    
+
+Options:
+  -v VERBOSITY, --verbosity=VERBOSITY
+                        Verbosity level; 0=minimal output, 1=normal output,
+                        2=verbose output, 3=very verbose output
+  --settings=SETTINGS   The Python path to a settings module, e.g.
+                        "myproject.settings.main". If this isn't provided, the
+                        DJANGO_SETTINGS_MODULE environment variable will be
+                        used.
+  --pythonpath=PYTHONPATH
+                        A directory to add to the Python path, e.g.
+                        "/home/djangoprojects/myproject".
+  --traceback           Print traceback on exception
+  -o ONTOLOGY_FILE, --ontology=ONTOLOGY_FILE
+                        OWL ontology file, e.g. /vagrant/transfer/GO.owl
+  -n ONTOLOGY_NAME, --name=ONTOLOGY_NAME
+                        Ontology full name, e.g. Gene Ontology
+  -a ONTOLOGY_ABBR, --abbreviation=ONTOLOGY_ABBR
+                        Ontology abbreviation or prefix, e.g. go
+  --version             show program's version number and exit
+  -h, --help            show this help message and exit
+```
+
+A typical example call would be:
+
+```
+./manage.py import_ontology -o /vagrant/transfer/PIZZA.owl -a pizza -n "Pizza Ontology"
+```
+
+Verbosity levels:
+0. No output at all
+1. Normal output including some output from `owl2neo4j`
+2. Verbose output from `owl2neo4j`
+
+# Add datasets annotation
+
+_Coming soon_
