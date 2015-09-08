@@ -1,10 +1,9 @@
 1. [AngularJS](#angularjs)
   1. [Style guide](Coding-Style-Guide#javascript)
   2. [Performance profiling](#performance-profiling)
-
 2. [Grunt](#grunt)
   1. [Grunt watch](#grunt-watch)
-  2. [](#running-tests-in-major-browsers-locally)
+  2. [Running tests in major browsers locally](#running-tests-in-major-browsers-locally)
 
 # AngularJS
 
