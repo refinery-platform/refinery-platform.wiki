@@ -1,6 +1,10 @@
 1. [General](#General)
-  1. [Pip install fails on Mac OS X 10.10]()
-2. Virtual machine
+  1. [Pip install fails on Mac OS X 10.10](#pip-install-fails-on-mac-os-x-1010-because-of-missing-ffih)
+2. [Virtual machine](#Virtual-machine)
+  1. [Are all services running?](#Are-all-services-running)
+  2. [Supervisorctl can't connect](#Supervisorctl-cant-connect)
+  3. [PostgreSQL server crash](#PostgreSQL-server-crash)
+  4. [Re-associate a lost VM with Vagrant](#Re-associate-a-lost-VM-with-Vagrant)
 
 # General
 
@@ -16,7 +20,7 @@ Credits: http://stackoverflow.com/a/30453414/981933
 
 # Virtual machine
 
-### Are all services running?
+#### Are all services running?
 Check status of services:
 
 `supervisorctl status`
@@ -25,12 +29,12 @@ Restart all services at once:
 
 `supervisorctl restart all`
 
-### Supervisorctl can't connect
+#### Supervisorctl can't connect
 Start supervisord:
 
 `supervisord`
 
-### PostgreSQL server crash
+#### PostgreSQL server crash
 
 ```
 OperationalError at /
@@ -40,7 +44,7 @@ could not connect to server: No such file or directory
 ```
 Celery leaks memory when `DEBUG=True` in Django settings, so if PostgreSQL server crashes or other services fail to start, check memory use with `free -m` and if the amount of free memory is below 250M, do `supervisorctl restart celerycam` from the Refinery virtualenv and restart the PostgreSQL server with `sudo /usr/sbin/service postgresql start`.
 
-## Re-associate a lost VM with Vagrant
+#### Re-associate a lost VM with Vagrant
 
 After an unsuccessful shutdown it might be possible that Vagrant lost the association to the actual VM. This is the case if Vagrant suddenly starts to provision a fresh VM even though you have already set-up Refinery. To re-associate the lost VM follow the steps:
 
