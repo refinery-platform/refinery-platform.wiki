@@ -1,11 +1,9 @@
-# Client & UI development
-
-**[AngularJS](#angularjs)**
-* [Style guide](Coding-Style-Guide#javascript)
-* [Performance profiling](#performance-profiling)
-
-**[Grunt](#grunt)**
-* [Grunt watch](#grunt-watch)
+1. [AngularJS](#angularjs)
+  1. [Style guide](Coding-Style-Guide#javascript)
+  2. [Performance profiling](#performance-profiling)
+2.[Grunt](#grunt)
+  1. [Grunt watch](#grunt-watch)
+  2. []
 
 # AngularJS
 
@@ -69,3 +67,15 @@ Run `fab vm conf:gdev` on the host, then `cd ui`, run `grunt watch`, point Chrom
 
 ### Why are there two separate tasks for compiling and building?
 The `build` task does as little as possible that is needed to get Refinery up and running, e.g. translating `LESS` into `CSS` and copying `JS` files to their appropriate directory. These tasks is usually very fast, while computationally more challenging tasks like minimized are omitted to make `grunt watch` as responsive as possible.
+
+## Running tests in major browsers locally
+
+Currently, unit tests are executed by [PhantomJS][phantomjs], a headless WebKit browser. While PhantomJS is flexible solution, it might be good to evaluate tests in other browsers too. Run
+
+```
+$ grunt karma --local
+```
+
+to execute unit tests in PhantomJS, Chrome, Firefox and Safari.
+
+[phantomjs]: http://phantomjs.org/ 
