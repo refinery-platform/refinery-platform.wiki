@@ -4,6 +4,7 @@
 * [Setting Up Galaxy](setting-up-galaxy)
 * [Annotating Galaxy Workflows](annotating-galaxy-workflows)
 * [Importing Galaxy Workflows](importing-galaxy-workflows)
+* [Importing Ontologies and Annotations](importing-ontologies-annotations)
 
 **Development**
 * [Coding Style Guide](coding-style-guide)
