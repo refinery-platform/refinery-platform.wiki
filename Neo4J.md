@@ -25,7 +25,7 @@ Ontologies are organized according to the [OWL2Neo4J][owl2neo4j] converter. Thus
 
 ## ACL and Permissions
 
-**(User)**: Representing a Refinery user. Each _(User)_ has a unique `id` property to hold Refinery's user ID.
+**(User)**: Representing a Refinery user. Each _(User)_ has a unique `id` to hold Refinery's user ID and a `name` holding the user's name. The latter is just for convenience and to make the graph more accessible to humans.
 
 **[readAccess]**: Defines that a _(User)_ has read access to a _(DataSet)_
 
