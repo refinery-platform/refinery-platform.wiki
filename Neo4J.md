@@ -1,9 +1,17 @@
 1. [Data model](#data-model)
+  1. [Web Interface](#web-interface)
+2. [Data model](#data-model)
   1. [Ontology](#ontology)
   2. [Dataset Annotations](#dataset-annotations)
   3. [ACL and Permissions](#acl-and-permissions)
 
 ---
+
+# General
+
+## Web Interface
+
+Neo4J's web interface is accessible at http://192.168.50.50:7474.
 
 # Data model
 
