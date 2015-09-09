@@ -22,7 +22,7 @@ $ pg_dump -Fc mydb > db.dump
 ```bash
 $ pg_restore -d newdb db.dump
 ```
-
+***
 **File Store Backup:**
 
 **Compress and save:** 
@@ -33,7 +33,7 @@ $ tar -zcvf filestore_backup.tar.gz /vagrant/media/file_store
 ```bash
 $ tar -zxvf filestore_backup.tar.gz -C /vagrant/media/file_store
 ```
-
+***
 **Local Settings Backup:**
 
 **Compress and save:** 
