@@ -9,7 +9,7 @@
 
 # General
 
-## Web Interface
+### Web Interface
 
 Neo4J's web interface is accessible at http://192.168.50.50:7474.
 
@@ -17,7 +17,7 @@ Neo4J's web interface is accessible at http://192.168.50.50:7474.
 
 The following paragraphs describe the current data model implemented in Neo4J. By convention we use Cypher syntax to describe nodes with labels as `(LabelOne:LabelTwo)` and relationships as `[relationshipType]`.
 
-## Ontology
+### Ontology
 
 Ontologies are organized according to the [OWL2Neo4J][owl2neo4j] converter. Thus we have a set of nodes and relationship, representing classes and their properties, plus some meta data nodes.
 
@@ -27,11 +27,11 @@ Ontologies are organized according to the [OWL2Neo4J][owl2neo4j] converter. Thus
 
 **[rdfs:subClassOf]**: Defines class hierarchy.
 
-## Dataset Annotations
+### Dataset Annotations
 
 **(DataSet)**: Representing a Refinery dataset and has a unique `uuid` property to hold Refinery's dataset uuid.
 
-## ACL and Permissions
+### ACL and Permissions
 
 **(User)**: Representing a Refinery user. Each _(User)_ has a unique `id` to hold Refinery's user ID and a `name` holding the user's name. The latter is just for convenience and to make the graph more accessible to humans.
 
