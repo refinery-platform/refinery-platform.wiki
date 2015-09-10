@@ -44,6 +44,29 @@ Future:
 
 **[readAccess]**: Defines that a _(User)_ has read access to a _(DataSet)_
 
+The reason for directly modelling _(User)_ instead of simply labelling datasets is because this keeps the number of database hits in Neo4J low. As described on [Graphaware][graphaware] (and on [Stackoverflow][stackoverflow]) Neo4J is very efficient at following nodes first relationships. Comparing the performance, i.e. number of database accesses, between a query relationship based and a label based query yield that the relationship query only needs about 10% of database hits compared to the label based query. Below is description how to rerun the assessment.
+
+Data: Data was generated using [Neogen][neogen] and the following Cypher code.
+
+```
+(c:TClass {uri: {randomNumber: [6]}} *300)-[:subClassOf *n..n]->(c)
+(ds:TDataSet {id: {randomNumber: [6]}} *15)-[:annotatedWith *n..n]->(c)
+(p:TPerson {name: firstName} *5)-[:readAccess *n..n]->(ds)
+```
+
+Relationship-based query:
+
+```
+PROFILE MATCH (parent:TClass)<-[:subClassOf]-(child), (p:TPerson {name:'Leo'}) OPTIONAL MATCH (ds:TDataSet)-[:annotatedWith]->(child), (ds)-[:readAccess]-(p) RETURN COUNT(child);
+```
+ 
+
+Label-based query: (Make sure to label the datasets for _leo_ (or any other fake user) first.)
+
+```
+PROFILE MATCH (parent:TClass)<-[:subClassOf]-(child) OPTIONAL MATCH (ds:TDataSet:Leo)-[:annotatedWith]->(child) RETURN COUNT(child);
+```
+
 ### Constraints and Indices
 
 The following constraints are applied to Neo4J to keep the data consistent. Note that an index is automatically created for every _unique_ contraint.
@@ -71,4 +94,7 @@ CREATE CONSTRAINT ON (n:Property) ASSERT n.uri IS UNIQUE;
 CREATE CONSTRAINT ON (n:Property) ASSERT n.name IS UNIQUE;
 ```
 
+[graphaware]: http://graphaware.com/neo4j/2015/01/16/neo4j-graph-model-design-labels-versus-indexed-properties.html
+[neogen]: https://github.com/neoxygen/neo4j-neogen/tree/0.5.9
 [owl2neo4j]: https://github.com/flekschas/owl2neo4j/wiki/How-is-OWL-translated-into-a-labeled-property-graph
+[stackoverflow]: https://stackoverflow.com/questions/27956367/neo4j-label-vs-indexed-property/27968326
