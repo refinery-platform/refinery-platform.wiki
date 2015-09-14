@@ -60,6 +60,7 @@ Run `fab vm conf:gdev` on the host, then `cd ui`, run `grunt watch`, point Chrom
 
 **Options**:
 - `--autoprefix` Explicitly turns on auto-prefixing for `grunt build` and `grunt watch`. This can be useful when visual bugs are observed, e.g. Safari <= 8 doesn't support vendor-free `translate3d`.
+- `--fast` Only runs the linter on files that actually changed, making the JS-related iteration much faster.
 
 **Note**:
 - Make sure to have [Grunt's CLI installed](http://gruntjs.com/getting-started#installing-the-cli) on your host machine, which requires Node.js with NPM.
