@@ -69,3 +69,9 @@
 * Members
   1. Member links
 * Pending Invitations
+
+### Statistics
+Info display correctly
+
+### About
+Info display correctly
