@@ -1,3 +1,9 @@
+##Navbar
+* Login/Logout
+* User Name redirect to profile (should edit profile)
+* Global analysis popover should show running analyses and 10 recent analyses
+* Home/Collaboration/Statistics/About links
+
 ## Dashboard
 * Dataset search
 * Dataset - collapse / expand preview, i.e. double right pointing angle button
