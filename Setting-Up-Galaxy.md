@@ -1,3 +1,6 @@
+> ## Note
+> Currently Refinery uses a slightly modified and older version of Galaxy Central until the issues described in [#476](https://github.com/parklab/refinery-platform/issues/476) have been addressed.
+
 ## Preparations
 
 1. Install and configure a Postgresql server.
