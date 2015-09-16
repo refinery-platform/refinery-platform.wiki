@@ -34,6 +34,7 @@ galaxy-hbc=# \q
 ## Configure Host Environment for Your Galaxy Instance
 1. Create an environment variable called `GALAXY_DATABASE_DIR` on your host OS and set it to the database directory of your Galaxy instance, i.e. `<BASEPATH>/galaxy-central-hbc/database`. This directory will be mapped into the VM to give Refinery direct access to the files of your Galaxy instance.
 1. _Optional_:  Create an environment variable called `REFINERY_VM_TRANSFER_DIR` and set it to a directory of your choice. This directory will be mapped into the VM and can be used to transfer data between the host and the VM and vice versa, e.g. for bulk import of datasets that are residing on the host into your Refinery instance.
+1. Restart your VM with `vagrant reload` to make the above changes effective.
 
 # Configure Refinery and Import Workflows
 
