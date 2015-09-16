@@ -24,4 +24,8 @@
   2. Cancel an analysis (Ensure it responds and page refreshes)
   3. Ensure global analyses status shows any new analyses 
   4. Test collapse/expand for running analyses
+* Details
+  1. Fields are populated correctly
+  2. META DATA download link 
+  3. Edit button 
  
