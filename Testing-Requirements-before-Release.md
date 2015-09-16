@@ -1,15 +1,16 @@
 ## Dashboard
-* Datasets search bar
-* Dataset - Collapse/Expand details
-* Dataset/Analyses/Workflows filter
+* Dataset search
+* Dataset - collapse / expand preview, i.e. double right pointing angle button
+* Dataset, analyses and workflows filter
 * Links
-  1. Add dataset link
-  2. Dataset link
-  3. Analysis link for success, failure, and unknown
-  4. Workflow link
+  1. Add dataset
+  2. Dataset page
+  3. Successful, failed, and unknown analysis
+  4. Workflow
 
 ## File Upload 
 * Successfully upload an ISA Archive file.
+* Tabular file + custom data upload
 
 ## Dataset View: Display Table
 * Files View/Browse
