@@ -36,7 +36,11 @@
   2. Profile links 
  
 ## Dataset View: Display Matrix
-*Files/Browse
- 1. Select different rows and columns
- 2. Highlight different rows and columns by clicking on graph
- 3. Highlight different rows and columns by Attribute Filter
+* Files/Browse
+  1. Select different rows and columns
+  2. Highlight different rows and columns by clicking on graph
+  3. Highlight different rows and columns by Attribute Filter
+* Files View/Analyze
+  1. Run an analysis with type name
+* Files View/Visualize
+  1. Launch IGV
