@@ -36,7 +36,7 @@
   2. Profile links 
  
 ## Dataset View: Display Matrix
-* Files/Browse
+* Files View/Browse
   1. Select different rows and columns
   2. Highlight different rows and columns by clicking on graph
   3. Highlight different rows and columns by Attribute Filter
@@ -44,3 +44,13 @@
   1. Run an analysis with type name
 * Files View/Visualize
   1. Launch IGV
+
+## Dataset View: Display Provenance
+* Files View/Browse
+  1. Zoom in/out on graph
+  2. Drag view around
+  3. Select/Deselect nodes
+  4. Blue toolbar
+  5. Attributes Filter
+* Files View/Analyze
+* Files Views/Visualize
