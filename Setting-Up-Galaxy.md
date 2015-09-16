@@ -16,19 +16,28 @@ galaxy-hbc=# GRANT ALL PRIVILEGES ON DATABASE "galaxy-hbc" to galaxy;
 galaxy-hbc=# \q
 ```
 
+## Configure Galaxy 
 1. Create a directory named `tool-dependencies` in the root directory of your `galaxy-central-hbc` repository.
 1. Copy `universe_wsgi.ini.sample` into `universe_wsgi.ini`.
 1. Open `universe_wsgi.ini` in a text editor.
 1. Locate `database_connection`, uncomment the line and set `database_connection = postgres://galaxy:galaxy@localhost:5432/galaxy-hbc`.
 1. Locate `tool_dependency_dir`, uncomment the line and set `tool_dependency_dir = <BASEPATH>/galaxy-central-hbc/tool-dependencies`, where `<BASEPATH>` is the absolute path to your `galaxy-central-hbc` directory.
 1. Locate `host`, uncomment the line and set `host = 0.0.0.0`.
-1. Call `./run.sh` in the root directory of the `galaxy-central-hbc` repository.
 
+## Launch Galaxy and Create Account
+1. Call `./run.sh` in the root directory of the `galaxy-central-hbc` repository.
 1. Go to `http://127.0.0.1:8080` and create a new Galaxy user account using `admin@example.com` as email address and `test123` as password.
 1. Go back to `universe_wsgi.ini`, locate `admin_users`, uncomment the line and set `admin_users = admin@example.com`.
 1. Restart Galaxy.
 1. Log into your Galaxy instance with your admin user account and create an API Key in the _User_ menu. 
 
+## Configure Host Environment for Your Galaxy Instance
+1. Create an environment variable called `GALAXY_DATABASE_DIR` on your host OS and set it to the database directory of your Galaxy instance, i.e. `<BASEPATH>/galaxy-central-hbc/database`. This directory will be mapped into the VM to give Refinery direct access to the files of your Galaxy instance.
+1. _Optional_:  Create an environment variable called `REFINERY_VM_TRANSFER_DIR` and set it to a directory of your choice. This directory will be mapped into the VM and can be used to transfer data between the host and the VM and vice versa, e.g. for bulk import of datasets that are residing on the host into your Refinery instance.
+
+# Configure Refinery and Import Workflows
+
+## Configure Refinery for Your Galaxy Instance
 1. Log into the Refinery Admin interface and create a new `Instance` in the `galaxy_connector` app:
 ```
 Base URL: http://192.168.50.1:8080
@@ -37,5 +46,4 @@ Api url: api
 Api key: <APIKEY>
 Description: admin account
 ```
-Check _Local Download_ and use the API key generated in the Galaxy instance for <APIKEY>.
-1. 
+Check _Local Download_ and use the API key generated in the Galaxy instance for `<APIKEY>`.
