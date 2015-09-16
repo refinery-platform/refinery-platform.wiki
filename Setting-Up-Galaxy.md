@@ -1,11 +1,11 @@
-# Preparations
+## Preparations
 
 1. Install and configure a Postgresql server.
 1. Install and configure Mercurial (`hg` command).
 
-# Install and Configure Galaxy
+## Install and Configure Galaxy
 
-## Prepare Postgresql Database
+### Prepare Postgresql Database
 1. Clone the `galaxy-central-hbc` repository from https://bitbucket.org/hbc/galaxy-central-hbc using Mercurial: `hg clone https://bitbucket.org/hbc/galaxy-central-hbc`.
 1. Create a Postgresql database for use with Galaxy: `createdb galaxy-hbc`
 1. Create a user account for the `galaxy-hbc` database: 
@@ -16,7 +16,7 @@ galaxy-hbc=# GRANT ALL PRIVILEGES ON DATABASE "galaxy-hbc" to galaxy;
 galaxy-hbc=# \q
 ```
 
-## Configure Galaxy 
+### Configure Galaxy Settings
 1. Create a directory named `tool-dependencies` in the root directory of your `galaxy-central-hbc` repository.
 1. Copy `universe_wsgi.ini.sample` into `universe_wsgi.ini`.
 1. Open `universe_wsgi.ini` in a text editor.
@@ -24,21 +24,25 @@ galaxy-hbc=# \q
 1. Locate `tool_dependency_dir`, uncomment the line and set `tool_dependency_dir = <BASEPATH>/galaxy-central-hbc/tool-dependencies`, where `<BASEPATH>` is the absolute path to your `galaxy-central-hbc` directory.
 1. Locate `host`, uncomment the line and set `host = 0.0.0.0`.
 
-## Launch Galaxy and Create Account
+### Launch Galaxy and Create Account
 1. Call `./run.sh` in the root directory of the `galaxy-central-hbc` repository.
 1. Go to `http://127.0.0.1:8080` and create a new Galaxy user account using `admin@example.com` as email address and `test123` as password.
 1. Go back to `universe_wsgi.ini`, locate `admin_users`, uncomment the line and set `admin_users = admin@example.com`.
 1. Restart Galaxy.
 1. Log into your Galaxy instance with your admin user account and create an API Key in the _User_ menu. 
 
-## Configure Host Environment for Your Galaxy Instance
+### Install Sample Tools and Workflows
+1. Using your Galaxy admin account, install the `refinery_test` repository from the Galaxy Test Toolshed into your Galaxy instance. This repository contains a test tool and basic workflows build with this test tool.
+1. Install the workflows contained in the repository into your Galaxy instance (this step is separate from the installation of the repository).
+
+### Configure Host Environment for Your Galaxy Instance
 1. Create an environment variable called `GALAXY_DATABASE_DIR` on your host OS and set it to the database directory of your Galaxy instance, i.e. `<BASEPATH>/galaxy-central-hbc/database`. This directory will be mapped into the VM to give Refinery direct access to the files of your Galaxy instance.
 1. _Optional_:  Create an environment variable called `REFINERY_VM_TRANSFER_DIR` and set it to a directory of your choice. This directory will be mapped into the VM and can be used to transfer data between the host and the VM and vice versa, e.g. for bulk import of datasets that are residing on the host into your Refinery instance.
 1. Restart your VM with `vagrant reload` to make the above changes effective.
 
-# Configure Refinery and Import Workflows
+## Configure Refinery and Import Workflows
 
-## Configure Refinery for Your Galaxy Instance
+### Configure Refinery for Your Galaxy Instance
 1. Log into the Refinery Admin interface and create a new `Instance` in the `galaxy_connector` app:
 ```
 Base URL: http://192.168.50.1:8080
@@ -48,3 +52,7 @@ Api key: <APIKEY>
 Description: admin account
 ```
 Check _Local Download_ and use the API key generated in the Galaxy instance for `<APIKEY>`.
+
+## Annotate and Import Workflows into Refinery
+1. Now you are ready to import workflows into Refinery and execute them on data stored in the Refinery data repository. 
+1. You can either [annotate your own workflows](annotating-galaxy-workflows) or just [import the test workflows or other annotated workflows](importing-galaxy-workflows) for starters.
