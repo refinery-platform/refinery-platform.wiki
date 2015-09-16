@@ -18,6 +18,8 @@
   2. Save a dataset selection group
 * Files View/Analyze
   1. Run an analysis with type name
+* Files View/Visualize
+  1. Launch IGV
 * Attributes
   1. Select/Deselect different attributes to show
 * Analyses
