@@ -9,7 +9,7 @@
   4. Workflow link
 
 ## File Upload 
-* Successfully upload an ISA Archive file
+* Successfully upload an ISA Archive file.
 
 ## Dataset View: Display Table
 * Files View/Browse
@@ -20,6 +20,8 @@
 * Attributes
   1. Select/Deselect different attributes to show
 * Analyses
-  1. Ensure new analyses are showing up for datasets
-  2. 
+  1. Ensure new analyses are showing up for datasets and refreshing (30secs)
+  2. Cancel an analysis (Ensure it responds and page refreshes)
+  3. Ensure global analyses status shows any new analyses 
+  4. Test collapse/expand for running analyses
  
