@@ -1,4 +1,4 @@
-##Navbar
+## Navbar
 * Login/Logout
 * User Name redirect to profile (should edit profile)
 * Global analysis popover should show running analyses and 10 recent analyses
@@ -60,3 +60,12 @@
   5. Attributes Filter
 * Files View/Analyze
 * Files Views/Visualize
+
+### Collaboration 
+* Groups
+  1. Add Group
+  2. Edit Setting for group
+  3. Group links
+* Members
+  1. Member links
+* Pending Invitations
