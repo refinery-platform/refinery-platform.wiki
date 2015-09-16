@@ -1,9 +1,9 @@
 To ensure a full back up of one's Refinery instance, one must ensure that the following items are saved/copied elsewhere.
 
-* Local settings - (refinery/config/config.json)
+* Local settings
 * PostgreSQL database
-* File store - (/vagrant/media/file_store)
-* Neo4J graph database if used (/opt/neo4j/)
+* File store
+* Neo4J graph database if used
 
 Below are instructions on how to accomplish a successful backup.
 
