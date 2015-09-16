@@ -29,4 +29,13 @@ galaxy-hbc=# \q
 1. Restart Galaxy.
 1. Log into your Galaxy instance with your admin user account and create an API Key in the _User_ menu. 
 
+1. Log into the Refinery Admin interface and create a new `Instance` in the `galaxy_connector` app:
+```
+Base URL: http://192.168.50.1:8080
+Data url: datasets
+Api url: api
+Api key: <APIKEY>
+Description: admin account
+```
+Check _Local Download_ and use the API key generated in the Galaxy instance for <APIKEY>.
 1. 
