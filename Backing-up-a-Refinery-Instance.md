@@ -9,9 +9,9 @@ Below are instructions on how to accomplish a successful backup.
 
 ---
 
-# Backups:
+# Backups
 
-**Database Backup:**
+### PostgreSQL database
   
 According to: [http://www.postgresql.org/docs/9.1/static/app-pgdump.html](http://www.postgresql.org/docs/9.1/static/app-pgdump.html)
 
@@ -68,7 +68,15 @@ Refinery is using Neo4J's community server, which does not come with a dedicated
    $ supervisorctl start neo4j
    ```
 
+---
+
 # Restore
+
+Follow the instructions regarding the [installation](..#installing-and-launching-for-development) of Refinery first and make sure that you replace your backed up settings before provisioning the vm. Then restore the other data step by step.
+
+### Local settings
+
+### PostgreSQL database
 
 ### Solr's index
 
@@ -76,7 +84,7 @@ Refinery is using Neo4J's community server, which does not come with a dedicated
 $ ./manage.py update_index
 ```
 
-### Neo4J's graph db
+### Neo4J's graph database
 
 1. Shut down Neo4J
 
@@ -95,5 +103,5 @@ $ ./manage.py update_index
    ```
    $ supervisorctl start neo4j
    ```
- 
+
 [neo4j-backup]: http://stackoverflow.com/a/25569005/981933
