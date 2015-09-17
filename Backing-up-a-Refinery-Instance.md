@@ -72,6 +72,14 @@ Refinery is using Neo4J's community server, which does not come with a dedicated
 
 Follow the instructions regarding the [installation](..#installing-and-launching-for-development) of Refinery first and make sure that you replace your backed up settings before provisioning the vm. Then restore the other data step by step.
 
+If you created your backups using [our backup script](#backup), you can easily restore a backup using our restore script. Follow the instructions below.
+
+```bash
+$ vagrant ssh
+$ cd ../
+$ ./restore.sh /vagrant/transfer/20020915.tar.gz
+```
+
 ### Local settings
 
 ```bash
