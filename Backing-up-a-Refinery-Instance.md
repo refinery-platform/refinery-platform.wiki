@@ -5,11 +5,25 @@ To ensure a full back up of one's Refinery instance, one must ensure that the fo
 * File store
 * Neo4J graph database if used
 
-Below are instructions on how to accomplish a successful backup.
+Below are instructions on how to accomplish a complete backup.
 
 ---
 
 # Backup
+
+**Prerequisite:**
+
+- The environmental variable `REFINERY_VM_TRANSFER_DIR` was set before starting the VM. Needed for syncing a directory on the host with the VM.
+
+For convenience we provide a backup script, which performs each step, creates a compressed archive and moves it into Refinery's synced directory. Follow the instructions below to backup your Refinery instance.
+
+```bash
+$ vagrant ssh
+$ cd ../
+$ ./backup.sh
+```
+
+**Note:** The script does not take care of managing backups!
 
 ### Local settings
 
