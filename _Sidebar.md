@@ -18,5 +18,6 @@
 * [Celery](Celery-development)
 * [Neo4J](Neo4J)
 * [Resources](developer-resources)
+* [Release Testing Requirements](Testing-Requirements-before-Release)
 
 **[Troubleshooting](Troubleshooting)**
