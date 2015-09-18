@@ -122,6 +122,10 @@ $ rsync -azP /vagrant/transfer/backup/file_store/ /vagrant/media/file_store
 
 As we are not backing up Solr's index, it needs to be rebuild after restoring the data. Feel free to adjust (or remove) `--batch-size` depending on your server specs. Usually a batch size of 25 works fine even when developing locally.
 
+**Prerequisite:**
+
+- Make sure that the VM is running and that all services started. You can check the status of services using `supervisorctl status`.
+
 ```bash
 $ ./manage.py update_index --batch-size 25
 ```
