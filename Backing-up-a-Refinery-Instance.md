@@ -13,7 +13,7 @@ Below are instructions on how to accomplish a complete backup.
 
 **Prerequisite:**
 
-- The environmental variable `REFINERY_VM_TRANSFER_DIR` was set before starting the VM. Needed for syncing a directory on the host with the VM.
+- The [enviornmental variable](https://github.com/parklab/refinery-platform/wiki/setting-up-galaxy#configure-host-environment-for-your-galaxy-instance) `REFINERY_VM_TRANSFER_DIR` was set before starting the VM. Needed for syncing a directory on the host with the VM.
 
 For convenience we provide a backup script, which performs each step, creates a compressed archive and moves it into Refinery's synced directory. Follow the instructions below to backup your Refinery instance.
 
