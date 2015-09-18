@@ -97,11 +97,6 @@ $ pg_restore -d refinery /vagrant/transfer/backup/postgresql/refinery.dump
 ```bash
 $ rsync -azP /vagrant/transfer/backup/file_store/ /vagrant/media/file_store
 ```
-### Solr's index
-
-```bash
-$ ./manage.py update_index
-```
 
 ### Neo4J's graph database
 
@@ -122,5 +117,13 @@ $ ./manage.py update_index
    ```bash
    $ supervisorctl start neo4j
    ```
+
+### Solr's index
+
+As we are not backing up Solr's index, it needs to be rebuild after restoring the data. Feel free to adjust (or remove) `--batch-size` depending on your server specs. Usually a batch size of 25 works fine even when developing locally.
+
+```bash
+$ ./manage.py update_index --batch-size 25
+```
 
 [neo4j-backup]: http://stackoverflow.com/a/25569005/981933
