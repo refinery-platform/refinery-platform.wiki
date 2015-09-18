@@ -49,7 +49,7 @@ galaxy-hbc=# \q
 
 **Creating an Env. Variable (OSX):** 
 ```bash
-export GALAXY_DATABASE_DIR=~/Projects/galaxy-central-hbc/database/
+export GALAXY_DATABASE_DIR = <BASEPATH>/galaxy-central-hbc/database/
 ```
 
 ## Configure Refinery and Import Workflows
