@@ -19,7 +19,7 @@ For convenience we provide a backup script, which performs each step, creates a 
 
 ```bash
 $ vagrant ssh
-$ cd ../
+$ cd /vagrant
 $ ./backup.sh
 ```
 
