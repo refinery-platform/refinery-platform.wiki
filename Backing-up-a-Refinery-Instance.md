@@ -76,7 +76,7 @@ If you created your backups using [our backup script](#backup), you can easily r
 
 ```bash
 $ vagrant ssh
-$ cd ../
+$ cd /vagrant
 $ ./restore.sh /vagrant/transfer/20020915.tar.gz
 ```
 
