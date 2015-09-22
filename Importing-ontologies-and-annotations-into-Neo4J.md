@@ -33,15 +33,15 @@ Options:
   -h, --help            show this help message and exit
 ```
 
-A typical example call would be:
+**Example**:
 
 ```
 ./manage.py import_ontology -o /vagrant/transfer/PIZZA.owl -a PO -n "Pizza Ontology"
 ```
 
-Detailed descriptions of the different options can be found in the [OWL2Neo4J's wiki][wiki]
+Detailed descriptions of the different options can be found in the [OWL2Neo4J's wiki][wiki].
 
-Verbosity levels:
+**Verbosity levels**:
 
 0. No output at all
 1. Normal output including some output from `owl2neo4j`
@@ -71,5 +71,10 @@ Options:
   -h, --help            show this help message and exit
 ```
 
+**Example**:
+
+```
+./manage.py import_annotations
+```
 
 [wiki]: https://github.com/flekschas/owl2neo4j/wiki/Running-OWL2Neo4J
