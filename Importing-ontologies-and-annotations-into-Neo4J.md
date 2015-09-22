@@ -2,7 +2,7 @@ This guide describes how to import an OWL ontology into Refinery and link it wit
 
 #### Import ontology into Neo4J
 
-```
+```bash
 Usage: ./manage.py import_ontology [options] 
 
 Imports an OWL ontology into Neo4J using the Owl2neo4J converter
@@ -35,7 +35,7 @@ Options:
 
 **Example**:
 
-```
+```bash
 ./manage.py import_ontology -o /vagrant/transfer/PIZZA.owl -a PO -n "Pizza Ontology"
 ```
 
@@ -49,7 +49,7 @@ Detailed descriptions of the different options can be found in the [OWL2Neo4J's 
 
 #### Add datasets annotation to Neo4J
 
-```
+```bash
 Usage: ./manage.py import_annotations [options] 
 
 Annotate available ontology terms with datasets.
@@ -73,7 +73,7 @@ Options:
 
 **Example**:
 
-```
+```bash
 ./manage.py import_annotations
 ```
 
