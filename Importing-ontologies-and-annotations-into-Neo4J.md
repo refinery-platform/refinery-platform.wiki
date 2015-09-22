@@ -1,3 +1,5 @@
+This guide describes how to import an OWL ontology into Refinery and link it with corresponding dataset annotations.
+
 #### Import ontology into Neo4J
 
 ```
@@ -47,7 +49,27 @@ Verbosity levels:
 
 #### Add datasets annotation to Neo4J
 
-_Coming soon_
+```
+Usage: ./manage.py import_annotations [options] 
+
+Annotate available ontology terms with datasets.
+    
+
+Options:
+  -v VERBOSITY, --verbosity=VERBOSITY
+                        Verbosity level; 0=minimal output, 1=normal output,
+                        2=verbose output, 3=very verbose output
+  --settings=SETTINGS   The Python path to a settings module, e.g.
+                        "myproject.settings.main". If this isn't provided, the
+                        DJANGO_SETTINGS_MODULE environment variable will be
+                        used.
+  --pythonpath=PYTHONPATH
+                        A directory to add to the Python path, e.g.
+                        "/home/djangoprojects/myproject".
+  --traceback           Print traceback on exception
+  --version             show program's version number and exit
+  -h, --help            show this help message and exit
+```
 
 
 [wiki]: https://github.com/flekschas/owl2neo4j/wiki/Running-OWL2Neo4J
