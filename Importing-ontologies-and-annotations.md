@@ -24,7 +24,9 @@ Options:
   -n ONTOLOGY_NAME, --name=ONTOLOGY_NAME
                         Ontology full name, e.g. Gene Ontology
   -a ONTOLOGY_ABBR, --abbreviation=ONTOLOGY_ABBR
-                        Ontology abbreviation or prefix, e.g. go
+                        Ontology abbreviation or prefix, e.g. GO
+  --eqp=EQP             Existencial quantification property, e.g.
+                        http://purl.obolibrary.org/obo/RO_0002202
   --version             show program's version number and exit
   -h, --help            show this help message and exit
 ```
@@ -32,8 +34,10 @@ Options:
 A typical example call would be:
 
 ```
-./manage.py import_ontology -o /vagrant/transfer/PIZZA.owl -a pizza -n "Pizza Ontology"
+./manage.py import_ontology -o /vagrant/transfer/PIZZA.owl -a PO -n "Pizza Ontology"
 ```
+
+Detailed descriptions of the different options can be found in the [OWL2Neo4J's wiki][wiki]
 
 Verbosity levels:
 
@@ -44,3 +48,6 @@ Verbosity levels:
 #### Add datasets annotation to Neo4J
 
 _Coming soon_
+
+
+[wiki]: https://github.com/flekschas/owl2neo4j/wiki/Running-OWL2Neo4J
