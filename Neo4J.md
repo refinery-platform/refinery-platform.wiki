@@ -8,6 +8,9 @@
 
 ---
 
+> If you are looking for a guide about how to import ontologies please see here:
+> [Importing ontologies and annotations into Neo4J][import]
+
 # General
 
 ### Web Interface
@@ -95,6 +98,7 @@ CREATE CONSTRAINT ON (n:Property) ASSERT n.name IS UNIQUE;
 ```
 
 [graphaware]: http://graphaware.com/neo4j/2015/01/16/neo4j-graph-model-design-labels-versus-indexed-properties.html
+[import]: https://github.com/parklab/refinery-platform/wiki/Importing-ontologies-and-annotations
 [neogen]: https://github.com/neoxygen/neo4j-neogen/tree/0.5.9
 [owl2neo4j]: https://github.com/flekschas/owl2neo4j/wiki/How-is-OWL-translated-into-a-labeled-property-graph
 [stackoverflow]: https://stackoverflow.com/questions/27956367/neo4j-label-vs-indexed-property/27968326
