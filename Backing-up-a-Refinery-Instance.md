@@ -11,19 +11,20 @@ Below are instructions on how to accomplish a complete backup.
 
 # Backup
 
-**Prerequisite:**
-
-- The [enviornmental variable](https://github.com/parklab/refinery-platform/wiki/setting-up-galaxy#configure-host-environment-for-your-galaxy-instance) `REFINERY_VM_TRANSFER_DIR` was set before starting the VM. Needed for syncing a directory on the host with the VM.
+**Script:**
 
 For convenience we provide a backup script, which performs each step, creates a compressed archive and moves it into Refinery's synced directory. Follow the instructions below to backup your Refinery instance.
 
+Note: If the [enviornmental variable](https://github.com/parklab/refinery-platform/wiki/setting-up-galaxy#configure-host-environment-for-your-galaxy-instance) `REFINERY_VM_TRANSFER_DIR` is set up and you work with the dev vm the final tarball is moved to this transfer directory. Edit `BACKUP_FINAL` if you need to move the final tarball somewhere else.
+
 ```bash
 $ vagrant ssh
+$ workon refinery-platform
 $ cd /vagrant
 $ ./backup.sh
 ```
 
-**Note:** The script does not take care of managing backups!
+**Note:** The script does not take care of managing backup tarballs!
 
 ### Local settings
 
@@ -76,9 +77,12 @@ If you created your backups using [our backup script](#backup), you can easily r
 
 ```bash
 $ vagrant ssh
+$ workon refinery-platform
 $ cd /vagrant
-$ ./restore.sh /vagrant/transfer/20020915.tar.gz
+$ ./restore.sh /vagrant/transfer/20000101.tar.gz
 ```
+
+**Note:** Do not rename the backup tarballs created by `backup.sh`, otherwise `restore.sh` will fail.
 
 ### Local settings
 
