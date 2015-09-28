@@ -1,7 +1,7 @@
 1. [General](#general)
   1. [Pip install fails on Mac OS X 10.10](#pip-install-fails-on-mac-os-x-1010-because-of-missing-ffih)
   2. [PhantomJS fails](#phantomjs-fails)
-  3. [Select.2 is missing](#phantomjs-fails)
+  3. [Select.2 is missing](#select2-is-missing)
 2. [Virtual machine](#virtual-machine)
   1. [Are all services running?](#are-all-services-running)
   2. [Supervisorctl can't connect](#supervisorctl-cant-connect)
