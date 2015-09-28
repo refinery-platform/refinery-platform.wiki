@@ -1,6 +1,7 @@
 1. [General](#general)
   1. [Pip install fails on Mac OS X 10.10](#pip-install-fails-on-mac-os-x-1010-because-of-missing-ffih)
   2. [PhantomJS fails](#phantomjs-fails)
+  3. [Select.2 is missing](#phantomjs-fails)
 2. [Virtual machine](#virtual-machine)
   1. [Are all services running?](#are-all-services-running)
   2. [Supervisorctl can't connect](#supervisorctl-cant-connect)
@@ -22,6 +23,10 @@ Credits: http://stackoverflow.com/a/30453414/981933
 #### PhantomJS fails
 
 If PhantomJS fails to starts for whatever reason, it is most likely an issue of who called `grunt`. In general `grunt` is called by the VM and in turn downloads and triggers the compilation of PhantomJS. If you try to call PhantomJS from outside of the VM using a different OS, e.g. Mac OS X, the PhantomJS binary won't work. To get around this issue you can pass `--host` to `grunt`, which will tell karma to try to use a global installation, i.e. you should have a global `phantomjs` binary in your path. Note if you pass `--host` and have no global `phantomjs` binary Grunt will complain.
+
+#### Select.2 is missing
+
+If you see an error saying that `select.2` is missing than you need to run `grunt compile`. The Bower package of `select.2` doesn't come with a minified version, so Grunt will take care of that.
 
 # Virtual machine
 
