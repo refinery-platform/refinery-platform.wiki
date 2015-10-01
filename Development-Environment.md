@@ -17,7 +17,9 @@ Additional settings for SSH connection:
 
 Optionally, forward ports if remote host is behind a firewall, e.g.: `ssh -L18000:localhost:8000 remote-host-name`. Then connect to `http://localhost:18000/` in web browser.
 
-**Troubleshooting**: for some reason remote debugger may exit prematurely with code -1 the first time after configuration is created or changed - simply restart it and it should run successfully the second time.
+**Troubleshooting**:
+1. for some reason remote debugger may exit prematurely with code -1 the first time after configuration is created or changed - simply restart it and it should run successfully the second time.
+2. The default configuration after (re-)provisioning is `prod`
 
 
 # Django debug toolbar
@@ -26,9 +28,21 @@ To enable the [Django debug toolbar](https://github.com/django-debug-toolbar/dja
 
 **Note**: The `&debug` query parameter only works when the toolbar is enabled.
 
+
 # Database migrations
 [South docs](http://south.readthedocs.org/)  
 Usage:  
 1. make changes to Django model(s)  
 2. create a new migration: `manage.py schemamigration <app_name> --auto`  
-3. apply the migration: `manage.py syncdb --migrate` or `manage.py migrate <app_name>`  
+3. apply the migration: `manage.py syncdb --migrate` or `manage.py migrate <app_name>`
+
+
+# VM configurations
+
+**prod**: Production settings.
+
+**dev**: Development settings. Starts Django in debug mode.
+
+**djdt**: Development setting with Django debug toolbar.
+
+**gdev**: UI development settings. Uses unminimized and raw CSS. Suitable for using `grunt watch`
