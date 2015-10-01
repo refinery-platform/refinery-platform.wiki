@@ -1,7 +1,7 @@
 1. [PyCharm 4](#pycharm-4)
 2. [Django debug toolbar](#django-debug-toolbar)
 3. [Database migrations](#database-migrations)
-4. [VM configurations](#vm-configurations)
+4. [Refinery configuration modes](#refinery-configuration-modes)
 
 ---
 
@@ -44,7 +44,7 @@ Usage:
 3. apply the migration: `manage.py syncdb --migrate` or `manage.py migrate <app_name>`
 
 
-# VM configurations
+# Refinery configuration modes
 
 By default the VM starts in ?dev? settings. Also note that re-provisioning will reset the the vm to default settings.
 
