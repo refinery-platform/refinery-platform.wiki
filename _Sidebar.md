@@ -11,13 +11,15 @@
 * [Coding Style Guide](coding-style-guide)
 * [Using the Issue Tracker](Tracking-Issues-with-the-Github-Issue-Tracker)
 * [Development Environment](Development-Environment)
-* [Testing](Testing)
 * [Django](Django-development)
 * [Client & UI](Client-&-UI-development)
 * [Solr](Solr-development)
 * [Celery](Celery-development)
 * [Neo4J](Neo4J)
 * [Resources](developer-resources)
+
+**Testing**
+* [Testing](Testing)
 * [Release Testing Requirements](Testing-Requirements-before-Release)
 
 **[Troubleshooting](Troubleshooting)**
