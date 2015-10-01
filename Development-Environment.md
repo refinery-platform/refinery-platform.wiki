@@ -39,6 +39,8 @@ Usage:
 
 # VM configurations
 
+## Description
+
 **prod**: Production settings.
 
 **dev**: Development settings. Starts Django in debug mode.
@@ -46,3 +48,10 @@ Usage:
 **djdt**: Development setting with Django debug toolbar.
 
 **gdev**: UI development settings. Uses unminimized and raw CSS. Suitable for using `grunt watch`
+
+## Changing configurations
+
+```bash
+$ workon refinery-deployment
+$ fab vm conf:<CONFIG>
+```
