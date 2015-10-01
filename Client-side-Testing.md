@@ -19,4 +19,4 @@ $ grunt karma
 
 Grunt configures and executes Karma when you call `grunt karma`. To get Karma started Grunt picks up all JavaScript vendor files from `refinery/ui/config.json` and adds them to the Karma config.
 
-**Note:** It is **crucial** the the order of vendor files matches the order you would load them in HTML!
+**Note:** It is **crucial** that the order of vendor files matches the order you would load them in HTML!
