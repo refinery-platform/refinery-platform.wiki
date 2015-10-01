@@ -19,7 +19,7 @@
 * [Resources](developer-resources)
 
 **Testing**
-* [Testing](Testing)
+* [Server-side testing](Server-side-testing)
 * [Release Testing Requirements](Testing-Requirements-before-Release)
 
 **[Troubleshooting](Troubleshooting)**
