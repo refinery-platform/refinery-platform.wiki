@@ -1,7 +1,7 @@
 1. [PyCharm 4](#pycharm-4)
 2. [Django debug toolbar](#django-debug-toolbar)
 3. [Database migrations](#database-migrations)
-3. [VM configurations](#vm-configurations)
+4. [VM configurations](#vm-configurations)
 
 ---
 
