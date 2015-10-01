@@ -46,6 +46,8 @@ Usage:
 
 # VM configurations
 
+By default the VM starts in ?dev? settings. Also note that re-provisioning will reset the the vm to default settings.
+
 #### Description
 
 **prod**: Production settings.
