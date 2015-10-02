@@ -15,7 +15,7 @@ The description should be comprehensive and sufficient to allow another develope
 ### Bugs
 A bug report should include the commit SHA or the release number/code name of the Refinery version in which the problem was discovered as well as the following three sections: 
 - __Reproduce__: instructions on how to reproduce the problem.
-- __Observed__: a description of the observed problem. If possible, __screenshots__ or relevant __log messages__ should be included.
+- __Observed__: a description of the observed problem. If possible, __screenshots__ or relevant __log messages__ should be included. For Macs, [GifGrabber] (https://itunes.apple.com/us/app/gifgrabber/id668208984?mt=12/) is a popular software to make gifs, which can be helpful in showing observations.
 - __Expected__: a description of what is expected. If the source of the problem is known or suspected this should be discussed as well. 
 
 ### Features and Enhancements
