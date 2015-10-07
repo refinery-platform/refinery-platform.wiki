@@ -12,4 +12,5 @@ Database migrations are handle by South. Take a look at [South's documentation](
 
 **Trouble shooting**:
 - _The Admin interface still shows the old schema._
+
   Make sure to restart the server. E.g. in dev mode run `$ supervisorctl restart runserver`.
