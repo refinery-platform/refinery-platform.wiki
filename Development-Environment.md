@@ -37,7 +37,7 @@ To enable the [Django debug toolbar](https://github.com/django-debug-toolbar/dja
 
 # Refinery configuration modes
 
-By default the VM starts in ?dev? settings. Also note that re-provisioning will reset the the vm to default settings.
+By default the VM starts in _dev_ mode. Also note that re-provisioning will reset the the vm to default settings.
 
 #### Description
 
