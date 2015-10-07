@@ -1,7 +1,6 @@
 1. [PyCharm 4](#pycharm-4)
 2. [Django debug toolbar](#django-debug-toolbar)
-3. [Database migrations](#database-migrations)
-4. [Refinery configuration modes](#refinery-configuration-modes)
+3. [Refinery configuration modes](#refinery-configuration-modes)
 
 ---
 
@@ -34,14 +33,6 @@ Optionally, forward ports if remote host is behind a firewall, e.g.: `ssh -L1800
 To enable the [Django debug toolbar](https://github.com/django-debug-toolbar/django-debug-toolbar) run `fab vm conf:djdt` on the host. Finally, if you want to debug the API append `&debug` to your endpoint of choice, e.g. http://192.168.50.50:8000/api/v1/data_sets/?format=json&debug. This wraps the JSON output as HTML, which in turn will load the toolbar.
 
 **Note**: The `&debug` query parameter only works when the toolbar is enabled.
-
-
-# Database migrations
-[South docs](http://south.readthedocs.org/)  
-Usage:  
-1. make changes to Django model(s)  
-2. create a new migration: `manage.py schemamigration <app_name> --auto`  
-3. apply the migration: `manage.py syncdb --migrate` or `manage.py migrate <app_name>`
 
 
 # Refinery configuration modes
