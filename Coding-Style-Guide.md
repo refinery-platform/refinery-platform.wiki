@@ -109,6 +109,8 @@ logger.info("%s went %s wrong", 42, 'very')
 * [[Codenames for regular milestones|milestone-codenames]] are named after Massachusetts municipalities in lexicographical ordering, using one name per letter (if available) per cycle: `A1, B1, C1, ..., Y1, Z1, A2, B2, C2, ..., Y2, Z2, A3, B3, C3, ...`.
 
 # References
+* [U.S. Digital Services Playbook](https://playbook.cio.gov/)
+* [18F Guides](https://pages.18f.gov/guides/)
 * [Python Code Style](http://docs.python-guide.org/en/latest/writing/style/)
 * [Google Python Style Guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html)
 * [Django Coding Style](https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/coding-style/)
