@@ -1,4 +1,4 @@
-This guide describes how to import an OWL ontology into Refinery and link it with corresponding dataset annotations.
+> This guide describes how to import an OWL ontology into Refinery (i.e. Neo4J) and link currently imported datasets to its annotation terms.
 
 #### Import ontology into Neo4J
 
