@@ -1,5 +1,14 @@
 > This guide describes how to import an OWL ontology into Refinery (i.e. Neo4J) and link currently imported datasets to its annotation terms.
 
+# General procedure
+
+1. Import the ontology of your needs using `./manage.py import_ontology`.
+2. (Re-) Import annotations using `./manage.py import_annotations`.
+
+For details regarding the two steps see below.
+
+# Task description
+
 #### Import ontology into Neo4J
 
 ```bash
