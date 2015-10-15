@@ -19,7 +19,7 @@ There are two slightly different steps to take depending on whether the index mo
 ## Identical model but new data
 
 ```bash
-python manage.py update_index --using=<core> --batch-size=25
+$ ./manage.py update_index --using=<core> --batch-size=25
 ```
 
 `<core>` represents the Django app in which the `search_indexes.py` file is located. `update_index` can also just update a certain document types, e.g. to only update data sets but not projects, use the following call:
