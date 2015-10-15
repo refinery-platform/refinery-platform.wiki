@@ -25,16 +25,16 @@ python manage.py update_index --using=<core> --batch-size=25
 `<core>` represents the Django app in which the `search_indexes.py` file is located. `update_index` can also just update a certain document types, e.g. to only update data sets but not projects, use the following call:
 
 ```bash
-python manage.py update_index core.DataSet --batch-size=25
+$ ./manage.py update_index core.DataSet --batch-size=25
 ```
 
 ## Updated index model
 
 When you edited the index you need to take the following three steps.
 
-1. `python manage.py build_solr_schema --using=core > ./solr/core/conf/schema.xml`
-2. `supervisorctl restart solr`
-3. `python manage.py rebuild_index --using=core --batch-size=25`
+1. `$ ./manage.py build_solr_schema --using=core > ./solr/core/conf/schema.xml`
+2. `$ supervisorctl restart solr`
+3. `$ ./manage.py rebuild_index --using=core --batch-size=25`
 
 **Troubleshooting**:
 * You may need to increase the memory for the virtual machine to prevent accidental memory issues.
