@@ -5,6 +5,8 @@
 * [Updating indexes](#updating-indexes)
 * [Update Solr](#update-solr)
 
+---
+
 # Admin interface
 
 http://192.168.50.50:8983/solr/
@@ -44,3 +46,11 @@ When you edited the index you need to take the following three steps.
 ## Update Solr
 
 After updating Solr it's best practice to re-index everything because the version of Lucene will be updated too and these will not be incorporated until the index has been refreshed.
+
+## Start stop restart Solr
+
+To follow [best practice](https://cwiki.apache.org/confluence/display/solr/Taking+Solr+to+Production), Solr is running as a service under production settings.
+
+```bash
+$ sudo service solr (start|stop|restart|status)
+```
