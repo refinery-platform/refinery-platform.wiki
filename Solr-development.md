@@ -3,6 +3,7 @@
 * [Admin interface](#admin-interface)
 * [Location](#location)
 * [Updating indexes](#updating-indexes)
+* [Update Solr](#update-solr)
 
 # Admin interface
 
@@ -39,3 +40,7 @@ When you edited the index you need to take the following three steps.
 **Troubleshooting**:
 * You may need to increase the memory for the virtual machine to prevent accidental memory issues.
 * Another option to keep the memory usage under control is to decrease the `--batch-size`.
+
+## Update Solr
+
+After updating Solr it's best practice to re-index everything because the version of Lucene will be updated too and these will not be incorporated until the index has been refreshed.
