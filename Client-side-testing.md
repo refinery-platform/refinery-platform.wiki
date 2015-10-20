@@ -7,6 +7,10 @@ $ cd refinery/ui
 $ grunt karma
 ```
 
+#### Coverage
+
+Karma is generating a coverage report, which helps to spot untested code. The report is generated automatically when calling `grunt karma` and can be found in `refinery/ui/coverage`.
+
 # Technologies
 
 - Karma (Test runner)
