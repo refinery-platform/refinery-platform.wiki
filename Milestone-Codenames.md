@@ -8,7 +8,7 @@ Refinery uses names of Massachusetts municipalities for milestones names. The or
 - ~~Fairhaven~~
 - ~~Gardner~~
 - ~~Hadley~~
-- Ipswich
+- **Ipswich**
 - Kingston
 - Lakeville
 - Malden
