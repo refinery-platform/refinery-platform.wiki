@@ -6,8 +6,8 @@ Refinery uses names of Massachusetts municipalities for milestones names. The or
 - ~~Dalton~~
 - ~~East Bridgewater~~
 - ~~Fairhaven~~
-- Gardner
-- Hadley
+- ~~Gardner~~
+- ~~Hadley~~
 - Ipswich
 - Kingston
 - Lakeville
