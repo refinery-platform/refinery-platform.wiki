@@ -9,6 +9,7 @@
 # Source formatting
 * use only lowercase for URLs and file system paths (to avoid HTTP 404 errors)
 * [PEP 0008](https://www.python.org/dev/peps/pep-0008/ "Style Guide for Python Code") for Python
+* [The Puppet Language Style Guide](http://docs.puppetlabs.com/guides/style_guide.html)
 * line length limits:
  * 79 chars for Python (as per PEP 0008)
  * 80 chars for JavaScript
