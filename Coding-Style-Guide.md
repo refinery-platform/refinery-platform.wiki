@@ -47,6 +47,12 @@
  * organize by feature
  * keep tests with features
 
+# Deployment
+* Puppet
+ * [Style guide](http://docs.puppetlabs.com/guides/style_guide.html)
+ * [Type reference](http://docs.puppetlabs.com/references/latest/type.html)
+ * [CookBook](http://www.puppetcookbook.com/)
+
 # REST API
 * URLs should include nouns, not verbs.
 * Use plural nouns only for consistency (no singular nouns).
