@@ -1,14 +1,19 @@
 ## Refinery operations
+[Supervisor](http://supervisord.org/) (available in the `refinery-platform` virtualenv) is used to control Django development server and Celery processes. Run the following commands from the `refinery-platform` environment in Vagrant VM.
 
-[Supervisor](http://supervisord.org/) (available in the `refinery-platform` virtualenv) is used to control Django development server and Celery processes.
 To start Supervisor daemon:
 
-    (refinery-platform)vagrant@refinery:/vagrant/refinery$ supervisord
+    $ supervisord
 
 To check status of processes under its control:
 
-    (refinery-platform)vagrant@refinery:/vagrant/refinery$ supervisorctl status
+    $ supervisorctl status
 
 To manage processes:
 
-    (refinery-platform)vagrant@refinery:/vagrant/refinery$ supervisorctl <start|stop|restart> <process_name>
+    $ supervisorctl <start|stop|restart> <process_name>
+
+## Code deployment
+To deploy the latest code from Github to Vagrant VM, run the following from the `refinery-deployment` environment on the host:
+
+    $ fab vm update
