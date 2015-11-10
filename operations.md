@@ -1,3 +1,5 @@
+## Refinery operations
+
 [Supervisor](http://supervisord.org/) (available in the `refinery-platform` virtualenv) is used to control Django development server and Celery processes.
 To start Supervisor daemon:
 
