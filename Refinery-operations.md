@@ -9,4 +9,4 @@ To check status of processes under its control:
 
 To manage processes:
 
-    (refinery-platform)vagrant@refinery:/vagrant/refinery$ supervisorctl <start|stop|restart> <process_name>`
+    (refinery-platform)vagrant@refinery:/vagrant/refinery$ supervisorctl <start|stop|restart> <process_name>
