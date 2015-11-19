@@ -21,3 +21,8 @@ Once these requirements have been met, run the `import_workflows` command:
 This command will attempt to import _Workflows_ from all _Workflow Engines_ registered in your Refinery server. All Galaxy workflows that are annotated as Refinery _Workflows_ will be parsed and imported if annotated correctly. Annotation errors will be reported, as well as the total number of _Workflows_ imported from each _Workflow Engine_.
 
 Existing _Workflows_ in your Refinery server will be deactivated but not deleted. Deactivated workflows can no longer be executed but their information can be accessed through the _Analyses_ in which they were run.
+
+## Troubleshooting
+Error message: `NotUserNorGroup: User/AnonymousUser or Group instance is required`
+
+Cause: _Workflow Engine_ is not owned by any group
