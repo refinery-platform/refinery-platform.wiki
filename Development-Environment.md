@@ -1,10 +1,10 @@
-1. [PyCharm 4](#pycharm-4)
+1. [PyCharm 5](#pycharm-5)
 2. [Django debug toolbar](#django-debug-toolbar)
 3. [Refinery configuration modes](#refinery-configuration-modes)
 
 ---
 
-# PyCharm 4
+# PyCharm 5
 Enable [Django support](http://www.jetbrains.com/pycharm/webhelp/django-2.html) for the project (set `refinery-platform/refinery` directory as Django project root).
 
 #### Remote debugging with a remote virtual environment interpreter
@@ -12,6 +12,7 @@ Configure a [remote interpreter](http://www.jetbrains.com/pycharm/webhelp/config
 
 Create [debug/run configurations for Django server](http://www.jetbrains.com/pycharm/webhelp/run-debug-configuration-django-server.html):
 * set Host to `0.0.0.0`, Port to `8000`
+* uncheck "No reload" (to avoid this message from the debugger: `New process is launching (breakpoints won't work in the new process)`
 * add to Environment variables: `DJANGO_SETTINGS_MODULE=config.settings.<CONFIG>` and `PYTHONUNBUFFERED=1`
   * `<CONFIG>` is a deployment mode supported by our Fabric script (`fab vm conf:<CONFIG>`) and by default one of `dev`, `prod`, `gdev`, or `djdt`. 
   * The value of `<CONFIG>` used for the `DJANGO_SETTINGS_MODULE` has to match the value of `<CONFIG>` used when launching the VM.
@@ -24,9 +25,9 @@ Additional settings for SSH connection:
 Optionally, forward ports if remote host is behind a firewall, e.g.: `ssh -L18000:localhost:8000 remote-host-name`. Then connect to `http://localhost:18000/` in web browser.
 
 **Troubleshooting**:
-1. for some reason remote debugger may exit prematurely with code -1 the first time after configuration is created or changed - simply restart it and it should run successfully the second time.
-2. The default configuration after (re-)provisioning is `prod`
 
+1. for some reason remote debugger may exit prematurely with code -1 the first time after configuration is created or changed - simply restart it and it should run successfully the second time.
+1. The default configuration after (re-)provisioning is `prod`
 
 # Django debug toolbar
 
