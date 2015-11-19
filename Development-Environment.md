@@ -12,7 +12,6 @@ Configure a [remote interpreter](http://www.jetbrains.com/pycharm/webhelp/config
 
 Create [debug/run configurations for Django server](http://www.jetbrains.com/pycharm/webhelp/run-debug-configuration-django-server.html):
 * set Host to `0.0.0.0`, Port to `8000`
-* uncheck "No reload" (to avoid this message from the debugger: `New process is launching (breakpoints won't work in the new process)`
 * add to Environment variables: `DJANGO_SETTINGS_MODULE=config.settings.<CONFIG>` and `PYTHONUNBUFFERED=1`
   * `<CONFIG>` is a deployment mode supported by our Fabric script (`fab vm conf:<CONFIG>`) and by default one of `dev`, `prod`, `gdev`, or `djdt`. 
   * The value of `<CONFIG>` used for the `DJANGO_SETTINGS_MODULE` has to match the value of `<CONFIG>` used when launching the VM.
@@ -26,7 +25,8 @@ Optionally, forward ports if remote host is behind a firewall, e.g.: `ssh -L1800
 
 **Troubleshooting**:
 
-1. for some reason remote debugger may exit prematurely with code -1 the first time after configuration is created or changed - simply restart it and it should run successfully the second time.
+1. Remote debugger may exit prematurely with code -1 the first time after configuration is created or changed - simply restart it and it should run successfully the second time.
+1. Ignore `New process is launching (breakpoints won't work in the new process)` message from the debugger - breakpoints do work if "Attach to subprocess automatically while debugging" is enabled.
 1. The default configuration after (re-)provisioning is `prod`
 
 # Django debug toolbar
