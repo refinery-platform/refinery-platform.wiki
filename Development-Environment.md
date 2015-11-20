@@ -10,12 +10,19 @@ Enable [Django support](http://www.jetbrains.com/pycharm/webhelp/django-2.html) 
 ### Remote debugging with a remote virtual environment interpreter
 Configure a [remote interpreter](http://www.jetbrains.com/pycharm/webhelp/configuring-remote-python-interpreters.html) (Vagrant and/or SSH). Make sure to select the Python interpreter from the Refinery virtualenv on the remote host (e.g.: `/home/vagrant/.virtualenvs/refinery-platform/bin/python` - not the system default).
 
-Create [debug/run configurations for Django server](http://www.jetbrains.com/pycharm/webhelp/run-debug-configuration-django-server.html):
+#### Django dev server
+Create [run/debug configuration for Django server](http://www.jetbrains.com/pycharm/webhelp/run-debug-configuration-django-server.html):
 * set Host to `0.0.0.0`, Port to `8000`
 * add to Environment variables: `DJANGO_SETTINGS_MODULE=config.settings.<CONFIG>` and `PYTHONUNBUFFERED=1`
   * `<CONFIG>` is a deployment mode supported by our Fabric script (`fab vm conf:<CONFIG>`) and by default one of `dev`, `prod`, `gdev`, or `djdt`. 
   * The value of `<CONFIG>` used for the `DJANGO_SETTINGS_MODULE` has to match the value of `<CONFIG>` used when launching the VM.
 * choose a corresponding remote interpreter
+
+#### Celery
+Create [run/debug configuration for Python](https://www.jetbrains.com/pycharm/help/run-debug-configuration-python.html):
+* set Script to the path to of `manage.py` on the host
+* set Script parameters to run the Celery worker, for example: `celeryd -c 4 -Q celery --events`
+* set Environment variables and remote interpreter as above
 
 Additional settings for SSH connection:
 * add to Environment variables (to load packages installed into virtual environment): `PYTHONPATH=/path/to/remote/virtualenv/refinery-platform/lib/python2.7/site-packages`
