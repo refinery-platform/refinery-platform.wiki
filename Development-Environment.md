@@ -4,10 +4,10 @@
 
 ---
 
-# PyCharm 5
+## PyCharm 5
 Enable [Django support](http://www.jetbrains.com/pycharm/webhelp/django-2.html) for the project (set `refinery-platform/refinery` directory as Django project root).
 
-#### Remote debugging with a remote virtual environment interpreter
+### Remote debugging with a remote virtual environment interpreter
 Configure a [remote interpreter](http://www.jetbrains.com/pycharm/webhelp/configuring-remote-python-interpreters.html) (Vagrant and/or SSH). Make sure to select the Python interpreter from the Refinery virtualenv on the remote host (e.g.: `/home/vagrant/.virtualenvs/refinery-platform/bin/python` - not the system default).
 
 Create [debug/run configurations for Django server](http://www.jetbrains.com/pycharm/webhelp/run-debug-configuration-django-server.html):
@@ -29,14 +29,14 @@ Optionally, forward ports if remote host is behind a firewall, e.g.: `ssh -L1800
 1. Ignore `New process is launching (breakpoints won't work in the new process)` message from the debugger - breakpoints do work if "Attach to subprocess automatically while debugging" is enabled.
 1. The default configuration after (re-)provisioning is `prod`
 
-# Django debug toolbar
+## Django debug toolbar
 
 To enable the [Django debug toolbar](https://github.com/django-debug-toolbar/django-debug-toolbar) run `fab vm conf:djdt` on the host. Finally, if you want to debug the API append `&debug` to your endpoint of choice, e.g. http://192.168.50.50:8000/api/v1/data_sets/?format=json&debug. This wraps the JSON output as HTML, which in turn will load the toolbar.
 
 **Note**: The `&debug` query parameter only works when the toolbar is enabled.
 
 
-# Refinery configuration modes
+## Refinery configuration modes
 
 By default the VM starts in _dev_ mode. Also note that re-provisioning will reset the the vm to default settings.
 
@@ -50,7 +50,7 @@ By default the VM starts in _dev_ mode. Also note that re-provisioning will rese
 
 **gdev**: UI development settings. Uses unminimized and raw CSS. Suitable for using `grunt watch`
 
-#### Changing configurations
+### Changing configurations
 
 ```bash
 $ workon refinery-deployment
