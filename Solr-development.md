@@ -36,7 +36,7 @@ $ ./manage.py update_index core.DataSet --batch-size=25
 When you edited the index you need to take the following three steps.
 
 1. `$ ./manage.py build_solr_schema --using=core > ./solr/core/conf/schema.xml`
-2. `$ supervisorctl restart solr`
+2. `$ sudo service solr restart`
 3. `$ ./manage.py rebuild_index --using=core --batch-size=25`
 
 **Troubleshooting**:
