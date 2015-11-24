@@ -3,8 +3,8 @@
 
 ## Preparations
 
-1. Install and configure a Postgresql server.
-1. Install and configure Mercurial (`hg` command).
+1. Install and configure a [Postgresql](https://wiki.postgresql.org/wiki/Detailed_installation_guides) server.
+1. Install and configure [Mercurial](https://www.mercurial-scm.org/wiki/Download) (`hg` command).
 
 ## Install and Configure Galaxy
 
