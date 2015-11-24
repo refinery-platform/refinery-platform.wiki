@@ -35,8 +35,14 @@ galaxy-hbc=# \q
 1. Log into your Galaxy instance with your admin user account and create an API Key in the _User_ menu. 
 
 ### Install Sample Tools and Workflows
-1. Using your Galaxy admin account, install the `refinery_test` repository from the Galaxy Test Toolshed into your Galaxy instance. This repository contains a test tool and basic workflows build with this test tool.
-1. Install the workflows contained in the repository into your Galaxy instance (this step is separate from the installation of the repository).
+1. Open http://127.0.0.1:8080 with your web browser.
+2. Log in with your user and password.
+3. In the top menu bar click `Admin -> Search and browse tool sheds -> Galaxy test tool shed -> Browse valid repositories` <br>
+(see https://wiki.galaxyproject.org/Tool%20Shed)
+4. Search for `refinery` and click `refinery_test -> Preview and install -> Install to Galaxy`
+5. Optionally specify a new category - e.g. `Refinery Platform` and hit `Install`
+6. Click `Workflow` in the top menu bar and `Upload or import workflow`
+7. When you switch back to the home view of Galaxy, you should now see your installed tools in the left navigation bar category as well as the uploaded or imported workflows at `Workflows`.
 
 ### Configure Host Environment for Your Galaxy Instance
 > ### Note
