@@ -2,17 +2,17 @@
 [Supervisor](http://supervisord.org/) (available in the `refinery-platform` virtualenv) is used to control *Django development server* and *Celery* processes **only**. Run the following commands from the `refinery-platform` virtual environment in Vagrant VM.
 
 To start Supervisor daemon:
-
-    $ supervisord
-
+```bash
+$ supervisord
+```
 To check status of processes under its control:
-
-    $ supervisorctl status
-
+```bash
+$ supervisorctl status
+```
 To manage processes:
-
-    $ supervisorctl <start|stop|restart> <process_name>
-
+```bash
+$ supervisorctl <start|stop|restart> <process_name>
+```
 Most other service dependencies are installed using system packages and all are managed using SysV init scripts (Supervisor and virtual environment are not required):
 * PostgreSQL: `$ sudo service postgresql <start|stop|restart|status>`
 * Apache: `$ sudo service apache2 <start|stop|restart|status>`
