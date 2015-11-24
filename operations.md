@@ -13,6 +13,8 @@ To manage processes:
 ```bash
 $ supervisorctl <start|stop|restart> <process_name>
 ```
+**Please note**: Supervisor is not configured to start at boot time. It starts automatically only when VM is provisioned (either during the very first `vagrant up` or any subsequent `vagrant <reload|up> --provision`.
+
 Most other service dependencies are installed using system packages and all are managed using SysV init scripts (Supervisor and virtual environment are not required):
 * PostgreSQL: `$ sudo service postgresql <start|stop|restart|status>`
 * Apache: `$ sudo service apache2 <start|stop|restart|status>`
