@@ -13,10 +13,10 @@ The title should be a concise summary of the issue and either describe a require
 The description should be comprehensive and sufficient to allow another developer to understand what the issue is about. Code snippets should always use [syntax highlighting](https://help.github.com/articles/github-flavored-markdown/#syntax-highlighting). Use of [(Github Flavored) Markdown](https://help.github.com/articles/github-flavored-markdown/) is highly recommended. Related issues should be cross-referenced (using the '#XXX' syntax).
 
 ### Bugs
-A bug report should include the commit SHA or the release number/code name of the Refinery version in which the problem was discovered as well as the following three sections: 
-- __Reproduce__: instructions on how to reproduce the problem.
-- __Observed__: a description of the observed problem. If possible, __screenshots__ or relevant __log messages__ should be included. For Macs, [GifGrabber] (https://itunes.apple.com/us/app/gifgrabber/id668208984?mt=12/) is a popular software to make gifs, which can be helpful in showing observations.
-- __Expected__: a description of what is expected. If the source of the problem is known or suspected this should be discussed as well. 
+[How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html). A bug report should include the commit hash in which the problem was discovered as well as the following three sections: 
+- __Steps to reproduce__: detailed instructions on how to reproduce the problem.
+- __Observed behavior__: a description of the problem. If possible, __screenshots__ or relevant __log messages__ should be included. For Macs, [GifGrabber](https://itunes.apple.com/us/app/gifgrabber/id668208984?mt=12/) is a popular software to make gifs, which can be helpful in showing observations.
+- __Expected behavior__: a description of what should have happened. If the source of the problem is known or suspected this should be discussed as well.
 
 ### Features and Enhancements
 Features provide new functionality that does not yet exist in the software. Enhancements improve existing functionality and can relate to both usability and system performance. For complex new features [task lists](https://help.github.com/articles/writing-on-github/#task-lists) should be provided used.
