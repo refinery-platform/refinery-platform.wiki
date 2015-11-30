@@ -19,6 +19,8 @@ Create [run/debug configuration for Django server](http://www.jetbrains.com/pych
 * choose a corresponding remote interpreter
 
 #### Celery
+> **NOTE:** Adding [`CELERY_ALWAYS_EAGER = True`](https://github.com/parklab/refinery-platform/wiki/Celery-development#syncing-tasks) to your settings file will run Celery tasks on the main thread, making debugging much easier.
+
 Create [run/debug configuration for Python](https://www.jetbrains.com/pycharm/help/run-debug-configuration-python.html):
 * set Script to the path to of `manage.py` on the host
 * set Script parameters to run the Celery worker, for example: `celeryd -c 4 -Q celery --events`
