@@ -2,7 +2,8 @@
   1. [Pip install fails on Mac OS X 10.10](#pip-install-fails-on-mac-os-x-1010-because-of-missing-ffih)
   2. [PhantomJS fails](#phantomjs-fails)
   3. [Select.2 is missing](#select2-is-missing)
-2. [Virtual machine](#virtual-machine)
+2. [Provisioning](#provisioning)
+3. [Virtual machine](#virtual-machine)
   1. [Are all services running?](#are-all-services-running)
   2. [Supervisorctl can't connect](#supervisorctl-cant-connect)
   3. [PostgreSQL server crash](#postgresql-server-crash)
@@ -26,7 +27,19 @@ If PhantomJS fails to starts for whatever reason, it is most likely an issue of 
 
 #### Select.2 is missing
 
-If you see an error saying that `select.2` is missing than you need to run `grunt compile`. The Bower package of `select.2` doesn't come with a minified version, so Grunt will take care of that.
+If you see an error saying that `select.2` is missing than you need to run `grunt compile`. The Bower package of `select.2` doesn't come with a minified version, so Grunt will need to minify the source manually.
+
+# Provisioning
+
+#### Improperly configured config.json
+
+If you see an error saying something like:
+
+```
+ImproperlyConfigured: Missing setting 'INSTANT_PIZZA_DELIVERY_PHONE'
+```
+
+that means you're trying to update an existing VM but haven't compared `config.json` with `config.json.sample`. Every now and then settings change, get added or removed. E.g. the phone number of our instant pizza delivery service might have change, the service went bankrupt or we switched to an instant green salad delivery service because salad is more healthy. Since `config.json` can be customized we do not overwrite anything. Instead you should manually compare both files and make adjustments accordingly.
 
 # Virtual machine
 
