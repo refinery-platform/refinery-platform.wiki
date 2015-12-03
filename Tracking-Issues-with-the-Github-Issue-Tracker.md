@@ -1,6 +1,7 @@
 The Github Issue Tracker is used to track bugs, feature requests, and other issues related to the Refinery Platform codebase. Issues related to particular deployments of the platform are discussed elsewhere.
 
-Commit messages should always reference issue numbers and [commit messages should be used to close issues that have been addressed](https://help.github.com/articles/closing-issues-via-commit-messages/). 
+* Commit messages should always reference issue numbers
+* Don’t close issues until the solution is verified (all tests are passing and code review is complete); let the person who created the issue close it
 
 ## Title
 The title should be a concise summary of the issue and either describe a required action, an observed problem, or a question. Here are some good examples:
