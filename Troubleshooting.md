@@ -3,6 +3,7 @@
   2. [PhantomJS fails](#phantomjs-fails)
   3. [Select.2 is missing](#select2-is-missing)
 2. [Provisioning](#provisioning)
+  1. [Improperly configured](#improperly-configured-configjson)
 3. [Virtual machine](#virtual-machine)
   1. [Are all services running?](#are-all-services-running)
   2. [Supervisorctl can't connect](#supervisorctl-cant-connect)
@@ -39,7 +40,7 @@ If you see an error saying something like:
 ImproperlyConfigured: Missing setting 'INSTANT_PIZZA_DELIVERY_PHONE'
 ```
 
-that means you're trying to update an existing VM but haven't compared `config.json` with `config.json.sample`. Every now and then settings change, get added or removed. E.g. the phone number of our instant pizza delivery service might have change, the service went bankrupt or we switched to an instant green salad delivery service because salad is more healthy. Since `config.json` can be customized we do not overwrite anything. Instead you should manually compare both files and make adjustments accordingly.
+that means you're trying to update an existing VM but haven't compared `config.json` with `config.json.sample`. Every now and then settings change, get added or removed. E.g. the phone number of our instant pizza delivery service might have changed, the service went bankrupt or we switched to an instant green salad delivery service because salad is more healthy. Since `config.json` can be customized we do not overwrite anything. Instead you should manually compare both files and make adjustments accordingly.
 
 # Virtual machine
 
