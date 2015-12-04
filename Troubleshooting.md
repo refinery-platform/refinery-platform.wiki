@@ -7,6 +7,7 @@
 3. [Virtual machine](#virtual-machine)
   1. [Are all services running?](#are-all-services-running)
   2. [Supervisorctl can't connect](#supervisorctl-cant-connect)
+  3. [Supervisor fails starting and stoping any service](#supervisor-fails-starting-and-stoping-any-service)
   3. [PostgreSQL server crash](#postgresql-server-crash)
   4. [Re-associate a lost VM with Vagrant](#re-associate-a-lost-vm-with-vagrant)
 
@@ -58,6 +59,29 @@ Start supervisord:
 
 `supervisord`
 
+#### Supervisor fails starting and stoping any service
+Sometimes supervisor cannot get any service to run or to stop. E.g. you will see an error like:
+
+```
+$ supervisorctl status
+celerybeat                       FATAL     Exited too quickly (process log may have details)
+celerycam                        FATAL     Exited too quickly (process log may have details)
+celeryd:worker1                  FATAL     Exited too quickly (process log may have details)
+celeryd:worker2                  FATAL     Exited too quickly (process log may have details)
+runserver                        FATAL     Exited too quickly (process log may have details)
+$ supervisorctl restart all
+celerycam: ERROR (abnormal termination)
+celeryd:worker1: ERROR (abnormal termination)
+celerybeat: ERROR (abnormal termination)
+runserver: ERROR (abnormal termination)
+celeryd:worker2: ERROR (abnormal termination)
+```
+
+Try to restart supervisor:
+
+1. `$ supervisorctl shutdown`
+2. `$ supervisord`
+
 #### PostgreSQL server crash
 
 ```
@@ -75,13 +99,13 @@ After an unsuccessful shutdown it might be possible that Vagrant lost the associ
 1. Go to Refinery's root
 
     ```
-    workon refinery-deployment
+    $ workon refinery-deployment
     ```
 
 2. List all VMs
 
     ```
-    VBoxManage list vms
+    $ VBoxManage list vms
     ```
 
     You will see something like this
@@ -94,13 +118,13 @@ After an unsuccessful shutdown it might be possible that Vagrant lost the associ
 4. Go to
 
     ```
-    cd ./.vagrant/machines/default/virtualbox
+    $ cd ./.vagrant/machines/default/virtualbox
     ```
 
 5. Create or edit the file `id`
 
     ```
-    nano ./id
+    $ nano ./id
     ```
 
 6. Insert your VM's ID from step **3**
@@ -108,7 +132,7 @@ After an unsuccessful shutdown it might be possible that Vagrant lost the associ
 8. Go back to the root and start Vagrant
 
     ```
-    vagrant up
+    $ vagrant up
     ```
 
 If you see `Warning: Authentication failure. Retrying...` it is most likely that the VM's and Vagrant's public / private keys are out of sync.  To sync them manually follow [Vagrant ssh authentication failure](#vagrant-ssh-authentication-failure)
