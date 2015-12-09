@@ -2,6 +2,7 @@
   1. [Pip install fails on Mac OS X 10.10](#pip-install-fails-on-mac-os-x-1010-because-of-missing-ffih)
   2. [PhantomJS fails](#phantomjs-fails)
   3. [Select.2 is missing](#select2-is-missing)
+  4. [Empty facets](#empty-facets)
 2. [Provisioning](#provisioning)
   1. [Improperly configured](#improperly-configured-configjson)
 3. [Virtual machine](#virtual-machine)
@@ -30,6 +31,14 @@ If PhantomJS fails to starts for whatever reason, it is most likely an issue of 
 #### Select.2 is missing
 
 If you see an error saying that `select.2` is missing than you need to run `grunt compile`. The Bower package of `select.2` doesn't come with a minified version, so Grunt will need to minify the source manually.
+
+#### Empty facets
+
+If you see unrelated and empty facets and you've run `vagrant destroy` at some point then you need to rebuild Solr's node index:
+
+```
+./manage.py rebuild_index --using=data_set_manager --batch-size=25
+```
 
 # Provisioning
 
