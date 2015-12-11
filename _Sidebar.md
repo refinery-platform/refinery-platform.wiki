@@ -21,7 +21,7 @@
 * [Neo4J](Neo4J)
 * [Resources](developer-resources)
 
-**Testing**
+**[Testing](Testing)**
 * [Server-side testing](Server-side-testing)
 * [Client-side testing](Client-side-testing)
 * [Release Testing Requirements](Testing-Requirements-before-Release)
