@@ -7,8 +7,8 @@
 Database migrations are handle by South. Take a look at [South's documentation](http://south.readthedocs.org/) for detailed information.
 
 To avoid migration conflicts ([Teams and Workflow](http://south.readthedocs.org/en/latest/tutorial/part5.html)):
+* **talk to the team before creating a new migration**
 * push migrations ASAP
-* talk to the team before creating a new migration
 * don’t edit migrations by hand to resolve conflicts ([roll back](http://stackoverflow.com/questions/5814190/backwards-migration-with-django-south) and reapply)
 
 **Procedure**:  
