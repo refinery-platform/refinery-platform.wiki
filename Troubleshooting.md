@@ -30,7 +30,13 @@ If PhantomJS fails to starts for whatever reason, it is most likely an issue of 
 
 #### Select.2 is missing
 
-If you see an error saying that `select.2` is missing than you need to run `grunt compile`. The Bower package of `select.2` doesn't come with a minified version, so Grunt will need to minify the source manually.
+If you see an error saying that `select.2` is missing than you need to run re-compile and re-build your UI. The Bower package of `select.2` doesn't come with a minified version, so Grunt will need to minify the source manually.
+
+Run (in that order):
+
+```
+grunt compile && grunt build
+```
 
 #### Empty facets
 
