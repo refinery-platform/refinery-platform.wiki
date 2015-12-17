@@ -5,7 +5,7 @@
 * follow this format for bug reports: steps to reproduce, observed results, expected results (this will be very helpful if you have to work on this in 2-3 months - if you can’t reproduce the bug, you won’t be able to fix it)
 * search for an existing issue before opening a new one
 * delete unnecessary code (don't comment it out)
-* aim for Minimum Valuable Product (MVP) with each release:
+* aim for Minimum Valuable Product (MVP) with each milestone:
 
 ![Minimum Valuable Product description](https://cloud.githubusercontent.com/assets/364727/8585378/4222fd84-259e-11e5-804c-33ec952ca88d.png)
 
