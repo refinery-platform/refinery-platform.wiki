@@ -1,7 +1,6 @@
 # Meta
 * if possible, always provide a source for recommendations and rules
 * specify exact version numbers for dependencies
-* include as much of specific information as possible in Github issues (e.g., hash for the current commit)
 * delete unnecessary code (don't comment it out)
 * aim for Minimum Valuable Product ([MVP](https://github.com/cloverfield-tools/prod-module-boilerplate/blob/master/docs/contributing/versions/index.md#mvp)) with each milestone:
 
