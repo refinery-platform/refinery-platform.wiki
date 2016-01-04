@@ -119,7 +119,8 @@ For code documentation, use [js doc] (http://usejsdoc.org/).
 # Version control
 * We follow [Vincent Driessen's branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 * Smaller (more fine grained) commits are better than large ones (makes debugging and understanding changes easier)
-* [close issues via commit messages](https://help.github.com/articles/closing-issues-via-commit-messages/)
+* Commit messages should always reference issue numbers but do not close issues via commit messages
+* Provide commit message summary under 50 chars ([Writing good commit messages](https://github.com/erlang/otp/wiki/Writing-good-commit-messages))
 
 # Issues and Milestones
 * Issues describing bugs or enhancements should contain the following sections: __Reproduce__, __Observed__, __Expected__. 
