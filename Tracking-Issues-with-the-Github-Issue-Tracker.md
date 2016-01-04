@@ -1,7 +1,6 @@
 The Github Issue Tracker is used to track bugs, feature requests, and other issues related to the Refinery Platform codebase. Issues related to particular deployments of the platform are discussed elsewhere.
 
 * Search for an existing issue before opening a new one
-* Commit messages should always reference issue numbers
 * Include as much of specific information as possible in Github issues - if you can’t reproduce the bug, you won’t be able to fix it
 * Don’t close issues until the solution is verified (all tests are passing and code review is complete); let the person who created the issue close it
 
