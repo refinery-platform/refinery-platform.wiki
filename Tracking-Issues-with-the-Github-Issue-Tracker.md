@@ -5,8 +5,6 @@ The Github Issue Tracker is used to track bugs, feature requests, and other issu
 * Include as much of specific information as possible in Github issues - if you can’t reproduce the bug, you won’t be able to fix it
 * Don’t close issues until the solution is verified (all tests are passing and code review is complete); let the person who created the issue close it
 
-Reference: [Writing good commit messages](https://github.com/erlang/otp/wiki/Writing-good-commit-messages)
-
 ## Title
 The title should be a concise summary of the issue and either describe a required action, an observed problem, or a question. Here are some good examples:
 - _Longterm running CSS3 animated spinners cause drop of framerate._
