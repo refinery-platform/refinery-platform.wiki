@@ -10,8 +10,8 @@ Refinery uses names of Massachusetts municipalities for milestones names. The or
 - ~~Hadley~~
 - ~~Ipswich~~
 - ~~Kingston~~
-- Lakeville
-- Malden
+- ~~Lakeville~~
+- ~~Malden~~
 - Nahant
 - Oak Bluffs
 - Palmer
