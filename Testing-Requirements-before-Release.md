@@ -16,6 +16,7 @@
 
 ## File Upload 
 * Successfully upload an ISA Archive file.
+* Verify uploaded DataSet is shown properly on Dashboard
 * Tabular file + custom data upload
 
 ## Dataset View: Display Table
