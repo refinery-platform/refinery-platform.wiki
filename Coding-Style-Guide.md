@@ -6,7 +6,6 @@
 
 ![Minimum Valuable Product description](https://cloud.githubusercontent.com/assets/364727/8585378/4222fd84-259e-11e5-804c-33ec952ca88d.png)
 
-
 # Source formatting
 * use only lowercase for URLs and file system paths (to avoid HTTP 404 errors)
 * [PEP 0008](https://www.python.org/dev/peps/pep-0008/ "Style Guide for Python Code") for Python
@@ -135,3 +134,8 @@ For code documentation, use [js doc] (http://usejsdoc.org/).
 * [jQuery JavaScript Style Guide](http://contribute.jquery.org/style-guide/js/)
 * [Google JavaScript Style Guide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
 * [AngularJS Style Guide](https://github.com/jkmarx/angularjs-style-guide)
+* [idiomatic.js: Principles of Writing Consistent, Idiomatic JavaScript](https://github.com/rwaldron/idiomatic.js/)
+* [Pragmatic.js code style guidelines](https://github.com/madrobby/pragmatic.js)
+* [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
+* [Node.js Style Guide](https://github.com/felixge/node-style-guide)
+* [Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html)
