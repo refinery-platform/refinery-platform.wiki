@@ -120,6 +120,7 @@ For code documentation, use [js doc] (http://usejsdoc.org/).
 * Smaller (more fine grained) commits are better than large ones (makes debugging and understanding changes easier)
 * Commit messages should always reference issue numbers but do not close issues via commit messages
 * Provide commit message summary under 50 chars ([Writing good commit messages](https://github.com/erlang/otp/wiki/Writing-good-commit-messages))
+* Use `--no-ff` flag when merging branches and remember to delete feature, release and hotfix branches after they are merged.
 
 # Issues and Milestones
 * Issues describing bugs or enhancements should contain the following sections: __Reproduce__, __Observed__, __Expected__. 
