@@ -19,6 +19,7 @@
 * [Solr](Solr-development)
 * [Celery](Celery-development)
 * [Neo4J](Neo4J)
+* [Creating the Changelog](Creation-of-CHANGELOG.md)
 * [Resources](developer-resources)
 
 **[Testing](Testing)**
