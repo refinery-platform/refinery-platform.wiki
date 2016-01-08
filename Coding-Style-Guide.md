@@ -88,6 +88,7 @@ from core.views import FoodMixin
  * Modules: `lower_with_underscores.py`. (But, prefer names that don't need underscores!)
  * Constants: `UPPER_WITH_UNDERSCORES`.
  * Precompiled regular expressions: `name_re`.
+* Don't be afraid to [pick a slightly longer name](https://github.com/amontalenti/elements-of-python-style#readability-counts) because it's more descriptive. No one wins any points for shortening "response" to "rsp".
 * [Formatting strings](https://docs.python.org/2/library/stdtypes.html#str.format):
 ```python
 "Value: {}".format(value)
