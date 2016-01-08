@@ -3,6 +3,7 @@
   2. [PhantomJS fails](#phantomjs-fails)
   3. [Select.2 is missing](#select2-is-missing)
   4. [Empty facets](#empty-facets)
+  5. [WorkerLost where are you and how can I get rid of pending tasks?](#workerlost-where-are-you-and-how-can-i-get-rid-of-pending-tasks)
 2. [Provisioning](#provisioning)
   1. [Improperly configured](#improperly-configured-configjson)
 3. [Virtual machine](#virtual-machine)
@@ -45,6 +46,23 @@ If you see unrelated and empty facets and you've run `vagrant destroy` at some p
 ```
 ./manage.py rebuild_index --using=data_set_manager --batch-size=25
 ```
+
+#### WorkerLost where are you and how can I get rid of pending tasks?
+
+If a worker is lost
+
+```
+WorkerLostError: Worker exited prematurely.
+```
+
+but the VM keeps running hot then Celery is probably still working hard and will keep working hard even after the VM has been restarted. In order to clear pending tasks log into the VM's Django shall `./manage.py shell` and execute the following:
+
+```
+from celery.task.control import discard_all
+discard_all()
+```
+
+Make sure that Celery is running at execution time. Afterwards you can restart Celery `supervisorctl shutdown && supervisord` and things should work smooth again.
 
 # Provisioning
 
