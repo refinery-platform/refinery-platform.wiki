@@ -89,7 +89,7 @@ from core.views import FoodMixin
 logger.info("%s went %s wrong", 42, 'very')
 ```
 * Pass file objects instead of file paths (for code testability and portability). For example, use `FileStoreItem.get_file_object()` to get a file object.
-* Use [`urlparse.urljoin()`](https://docs.python.org/2/library/urlparse.html#urlparse.urljoin) to construct URLs
+* Use [`urlparse.urljoin()`](https://docs.python.org/2/library/urlparse.html#urlparse.urljoin) and [`'/'.join()`](https://docs.python.org/2/library/stdtypes.html#str.join) to construct URL paths
 * Use `except ValueError as e:` instead of `except ValueError, e:` (https://docs.python.org/2/tutorial/errors.html#handling-exceptions)
 * Do not use bare `except:` clause (https://docs.python.org/2/howto/doanddont.html#except)
 * [Documentation strings](https://www.python.org/dev/peps/pep-0008/#documentation-strings) in Python:
