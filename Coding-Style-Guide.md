@@ -1,4 +1,5 @@
 # Meta
+* code is read much more often than it is written
 * if possible, always provide a source for recommendations and rules
 * specify exact version numbers for dependencies
 * delete unnecessary code (don't comment it out)
