@@ -114,7 +114,7 @@ from itertools import (groupby, chain,
   * follow [PEP 0257 -- Docstring Conventions](https://www.python.org/dev/peps/pep-0257/):
     * the `"""` that ends a multiline docstring should be on a line by itself
     * for one liner docstrings, please keep the closing `"""` on the same line
-* Quick reference to using Sphinx-style reST in your function docstrings:
+* Quick reference to using Sphinx-style reST in your function [docstrings](https://github.com/amontalenti/elements-of-python-style#writing-good-docstrings):
 ```python
 def get(url, qsargs=None, timeout=5.0):
     """Send an HTTP GET request.
