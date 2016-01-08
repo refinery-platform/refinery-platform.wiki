@@ -99,6 +99,15 @@ logger.info("%s went %s wrong", 42, 'very')
 * Use [`urlparse.urljoin()`](https://docs.python.org/2/library/urlparse.html#urlparse.urljoin) and [`'/'.join()`](https://docs.python.org/2/library/stdtypes.html#str.join) to construct URL paths
 * Use `except ValueError as e:` instead of `except ValueError, e:` (https://docs.python.org/2/tutorial/errors.html#handling-exceptions)
 * Do not use bare `except:` clause (https://docs.python.org/2/howto/doanddont.html#except)
+* [Use parens (...) for continuations](https://github.com/amontalenti/elements-of-python-style#use-parens--for-continuations):
+```python
+# bad
+from itertools import groupby, chain, \
+                      izip, islice
+# good
+from itertools import (groupby, chain,
+                       izip, islice)
+```
 * [Documentation strings](https://www.python.org/dev/peps/pep-0008/#documentation-strings) in Python:
   * write docstrings for all public modules, functions, classes, and methods
   * follow [PEP 0257 -- Docstring Conventions](https://www.python.org/dev/peps/pep-0257/):
