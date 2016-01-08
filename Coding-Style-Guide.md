@@ -23,11 +23,6 @@
  * [PEP 0008](https://www.python.org/dev/peps/pep-0008/#naming-conventions) for Python
  * camelCase for JavaScript
 * [command line style checking tool](https://pypi.python.org/pypi/pep8)
-* [Documentation strings](https://www.python.org/dev/peps/pep-0008/#documentation-strings) in Python:
-  * write docstrings for all public modules, functions, classes, and methods
-  * follow [PEP 0257 -- Docstring Conventions](https://www.python.org/dev/peps/pep-0257/):
-    * the `"""` that ends a multiline docstring should be on a line by itself
-    * for one liner docstrings, please keep the closing `"""` on the same line
 
 # Design patterns
 * Follow [The Twelve-Factor App](http://12factor.net/) methods:
@@ -97,6 +92,25 @@ logger.info("%s went %s wrong", 42, 'very')
 * Use [`urlparse.urljoin()`](https://docs.python.org/2/library/urlparse.html#urlparse.urljoin) to construct URLs
 * Use `except ValueError as e:` instead of `except ValueError, e:` (https://docs.python.org/2/tutorial/errors.html#handling-exceptions)
 * Do not use bare `except:` clause (https://docs.python.org/2/howto/doanddont.html#except)
+* [Documentation strings](https://www.python.org/dev/peps/pep-0008/#documentation-strings) in Python:
+  * write docstrings for all public modules, functions, classes, and methods
+  * follow [PEP 0257 -- Docstring Conventions](https://www.python.org/dev/peps/pep-0257/):
+    * the `"""` that ends a multiline docstring should be on a line by itself
+    * for one liner docstrings, please keep the closing `"""` on the same line
+* Quick reference to using Sphinx-style reST in your function docstrings:
+```python
+def get(url, qsargs=None, timeout=5.0):
+    """Send an HTTP GET request.
+
+    :param url: URL for the new request.
+    :type url: str
+    :param qsargs: Converted to query string arguments.
+    :type qsargs: dict
+    :param timeout: In seconds.
+    :rtype: mymodule.Response
+    """
+    return request('get', url, qsargs=qsargs, timeout=timeout)
+```
 
 # JavaScript
 
