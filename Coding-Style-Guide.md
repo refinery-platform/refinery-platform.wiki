@@ -1,9 +1,10 @@
 # Meta
-* code is read much more often than it is written
-* if possible, always provide a source for recommendations and rules
-* specify exact version numbers for dependencies
-* delete unnecessary code (don't comment it out)
-* aim for Minimum Valuable Product ([MVP](https://github.com/cloverfield-tools/prod-module-boilerplate/blob/master/docs/contributing/versions/index.md#mvp)) with each milestone:
+* Code is read much more often than it is written
+* If possible, always provide a source for recommendations and rules
+* Specify exact version numbers for dependencies
+* Delete unnecessary code (don't comment it out)
+* [If implementation is hard to explain, it's probably a bad idea](https://github.com/amontalenti/elements-of-python-style#if-the-implementation-is-hard-to-explain-its-a-bad-idea). Usually you can make a hard-to-explain function easier-to-explain via "divide and conquer" -- split it into several functions.
+* Aim for Minimum Valuable Product ([MVP](https://github.com/cloverfield-tools/prod-module-boilerplate/blob/master/docs/contributing/versions/index.md#mvp)) with each milestone:
 
 ![Minimum Valuable Product description](https://cloud.githubusercontent.com/assets/364727/8585378/4222fd84-259e-11e5-804c-33ec952ca88d.png)
 
