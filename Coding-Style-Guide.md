@@ -80,6 +80,13 @@ from .forms import WaffleConeForm
 from core.views import FoodMixin
 ```
 * Avoid using 'import *'
+* Naming rules:
+ * Class names: `CamelCase`, and capitalize acronyms: `HTTPWriter`, not `HttpWriter`.
+ * Variable names: `lower_with_underscores`.
+ * Method and function names: `lower_with_underscores`.
+ * Modules: `lower_with_underscores.py`. (But, prefer names that don't need underscores!)
+ * Constants: `UPPER_WITH_UNDERSCORES`.
+ * Precompiled regular expressions: `name_re`.
 * [Formatting strings](https://docs.python.org/2/library/stdtypes.html#str.format):
 ```python
 "Value: {}".format(value)
