@@ -1,3 +1,5 @@
+**Make sure you are testing in production mode (`fab vm conf:prod`) and access the site via Apache on port 80 (http://192.168.50.50/)**
+
 ## Navbar
 * Login/Logout
 * User Name redirect to profile (should edit profile)
