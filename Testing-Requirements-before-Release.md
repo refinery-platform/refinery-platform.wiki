@@ -37,7 +37,6 @@
 * Details
   1. Fields are populated correctly
   2. META DATA download link 
-  3. Edit button 
 * Sharing
   1. Correct people are showing
   2. Profile links 
