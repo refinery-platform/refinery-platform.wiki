@@ -158,7 +158,7 @@ For code documentation, use [js doc] (http://usejsdoc.org/).
 # Issues and Milestones
 * The Next milestone should contain issues only temporarily (until the next dev meeting: issues should go into the backlog or the current milestone).
 * New issues should never go directly into the current milestone without team approval - only into the Next or the backlog.
-* Issues describing bugs or enhancements should contain the following sections: __Reproduce__, __Observed__, __Expected__. 
+* Issues describing bugs or enhancements should contain the following sections: __Steps to reproduce__, __Observed results__, __Expected results__. 
 * [[Codenames for regular milestones|milestone-codenames]] are named after Massachusetts municipalities in lexicographical ordering, using one name per letter (if available) per cycle: `A1, B1, C1, ..., Y1, Z1, A2, B2, C2, ..., Y2, Z2, A3, B3, C3, ...`.
 
 # References
