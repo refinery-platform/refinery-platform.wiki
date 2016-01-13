@@ -11,11 +11,13 @@ To avoid migration conflicts ([Teams and Workflow](http://south.readthedocs.org/
 * push migrations ASAP
 * don’t edit migrations by hand to resolve conflicts ([roll back](http://stackoverflow.com/questions/5814190/backwards-migration-with-django-south) and reapply)
 
-**Procedure**:  
-1. make changes to Django model(s)  
-2. create a new migration: `./manage.py schemamigration <app_name> --auto` 
->**Note:** that the ./manage.py schemamigration command has an --update mode that allows you to further iteratively refine your migration as such changes become necessary while working on your code.  
-3. apply the migration: `./manage.py syncdb --migrate` or `./manage.py migrate <app_name>`
+**Procedure**:
+
+1. Make changes to Django model(s)
+2. Create a new migration: `./manage.py schemamigration <app_name> --auto`
+3. Apply the migration: `./manage.py syncdb --migrate` or `./manage.py migrate <app_name>`
+
+>**Note:** that the ./manage.py schemamigration command has an --update mode that allows you to further iteratively refine your migration as such changes become necessary while working on your code.
 
 **Troubleshooting**:
 - _The Admin interface still shows the old schema._
