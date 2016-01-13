@@ -14,6 +14,7 @@
 * [Coding Style Guide](coding-style-guide)
 * [Using the Issue Tracker](Tracking-Issues-with-the-Github-Issue-Tracker)
 * [Development Environment](Development-Environment)
+* [API](API)
 * [Django](Django-development)
 * [Client & UI](Client-&-UI-development)
 * [Solr](Solr-development)
