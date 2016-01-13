@@ -14,9 +14,7 @@ _Most of the links below are outdated._
 * Evaluation
     * [Load Impact](http://loadimpact.com/): test website performance
     * [Mobitest](http://www.blaze.io/mobile/) - Free Mobile Web Performance Measurement Tool
-* Testing
-    * [Testing Django applications](https://docs.djangoproject.com/en/dev/topics/testing/)
-    * [Django Testing Docs](http://djangotesting.com/)
+#### Testing
     * [Test-Driven Django Tutorial](http://www.tdd-django-tutorial.com/) covers unit tests as well as Selenium browser tests
     * [unittest](http://docs.python.org/library/unittest.html) - Unit testing framework
     * [A Guide to Testing in Django](http://toastdriven.com/blog/2011/apr/10/guide-to-testing-in-django/)
