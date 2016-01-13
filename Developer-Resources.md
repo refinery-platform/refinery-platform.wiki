@@ -14,15 +14,16 @@ _Most of the links below are outdated._
 * Evaluation
     * [Load Impact](http://loadimpact.com/): test website performance
     * [Mobitest](http://www.blaze.io/mobile/) - Free Mobile Web Performance Measurement Tool
+
 #### Testing
-    * [Test-Driven Django Tutorial](http://www.tdd-django-tutorial.com/) covers unit tests as well as Selenium browser tests
-    * [unittest](http://docs.python.org/library/unittest.html) - Unit testing framework
-    * [A Guide to Testing in Django](http://toastdriven.com/blog/2011/apr/10/guide-to-testing-in-django/)
-    * [Measuring coverage](http://djangotesting.com/en/latest/coverage.html)
-    * [Selenium](http://seleniumhq.org/) is for automating web applications for testing purposes (can be used with [LiveServerTestCase](https://docs.djangoproject.com/en/dev/topics/testing/#django.test.LiveServerTestCase))
-    * Testing Results:
-       * Load Testing Results
-        * UI Testing Results
+* [Test-Driven Django Tutorial](http://www.tdd-django-tutorial.com/) covers unit tests as well as Selenium browser tests
+* [unittest](http://docs.python.org/library/unittest.html) - Unit testing framework
+* [A Guide to Testing in Django](http://toastdriven.com/blog/2011/apr/10/guide-to-testing-in-django/)
+* [Measuring coverage](http://djangotesting.com/en/latest/coverage.html)
+* [Selenium](http://seleniumhq.org/) is for automating web applications for testing purposes (can be used with [LiveServerTestCase](https://docs.djangoproject.com/en/dev/topics/testing/#django.test.LiveServerTestCase))
+* Testing Results:
+ * Load Testing Results
+ * UI Testing Results
 
 ### Python/Django
 * Resources
