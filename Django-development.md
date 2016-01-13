@@ -17,7 +17,7 @@ To avoid migration conflicts ([Teams and Workflow](http://south.readthedocs.org/
 2. Create a new migration: `./manage.py schemamigration <app_name> --auto`
 3. Apply the migration: `./manage.py syncdb --migrate` or `./manage.py migrate <app_name>`
 
->**Note:** that the ./manage.py schemamigration command has an --update mode that allows you to further iteratively refine your migration as such changes become necessary while working on your code.
+>**Note:** that the `./manage.py schemamigration` command has an `--update` mode that allows you to further iteratively refine your migration as such changes become necessary while working on your code. E.g. `./manage.py schemamigration <app_name> --auto --update` will update the most recent migration instead of creating a new one.
 
 **Troubleshooting**:
 - _The Admin interface still shows the old schema._
