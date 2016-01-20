@@ -1,22 +1,5 @@
 ## Deployment requirements
 
-### Components and dependencies
-* Refinery Platform:
- * Django application (EC2)
- * PostgreSQL (RDS)
- * Persistent storage (EBS and S3)
- * RabbitMQ (EC2 or SQS)
- * Celery worker nodes (EC2 or Lambda)
- * Solr (EC2 or Elasticsearch)
- * Memcached (EC2 or ElastiCache)
- * Neo4j (EC2 or GrapheneDB)
- * Mail server (EC2 or SES)
-* Galaxy CloudMan:
- * Web application (EC2)
- * Worker nodes (EC2)
- * PostgreSQL (EC2)
- * Persistent storage (EBS)
-
 ### Use cases
 
 #### Development stack
@@ -34,3 +17,20 @@
 #### Production stack
 * same as development environment
 * ability to roll back deployment (code and database schema)
+
+### Components and dependencies
+* Refinery Platform:
+ * Django application (EC2)
+ * PostgreSQL (RDS)
+ * Persistent storage (EBS and S3)
+ * RabbitMQ (EC2 or SQS)
+ * Celery worker nodes (EC2)
+ * Solr (EC2 or Elasticsearch)
+ * Memcached (EC2 or ElastiCache)
+ * Neo4j (EC2 or GrapheneDB)
+ * Mail server (EC2 or SES)
+* Galaxy CloudMan:
+ * Web application (EC2)
+ * Worker nodes (EC2)
+ * PostgreSQL (EC2)
+ * Persistent storage (EBS)
