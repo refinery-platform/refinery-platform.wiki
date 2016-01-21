@@ -23,6 +23,7 @@
 * [Creating the Changelog](Creation-of-CHANGELOG.md)
 * [Resources](developer-resources)
 * [AWS](AWS)
+* [AWS Installation](AWS-installation)
 
 **[Testing](Testing)**
 * [Server-side testing](Server-side-testing)
