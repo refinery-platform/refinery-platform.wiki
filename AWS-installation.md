@@ -34,7 +34,7 @@ pip install -r refinery-platform/deployment/requirements.txt
   grant readonly access to the RDS API. (technically it is an
   instance-profile that is used, but creating a role also creates
   an instance-profile).
-- A named RDS (PostgreSQL) must exist in the account.
+- A named RDS (PostgreSQL) must exist in the account. There must be a PostgreSQL superuser account called `root`.
 
 ## Generate JSON file and start stack:
 
