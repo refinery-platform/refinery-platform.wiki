@@ -82,6 +82,8 @@ from .forms import WaffleConeForm
 from core.views import FoodMixin
 ```
 * Avoid using 'import *'
+* [Why Import Structuring is Important!](https://github.com/parklab/refinery-platform/issues/771)
+
 * Naming rules:
  * Class names: `CamelCase`, and capitalize acronyms: `HTTPWriter`, not `HttpWriter`.
  * Variable names: `lower_with_underscores`.
@@ -90,6 +92,7 @@ from core.views import FoodMixin
  * Constants: `UPPER_WITH_UNDERSCORES`.
  * Precompiled regular expressions: `name_re`.
 * Don't be afraid to [pick a slightly longer name](https://github.com/amontalenti/elements-of-python-style#readability-counts) because it's more descriptive. No one wins any points for shortening "response" to "rsp".
+
 * [Formatting strings](https://docs.python.org/2/library/stdtypes.html#str.format):
 ```python
 "Value: {}".format(value)
