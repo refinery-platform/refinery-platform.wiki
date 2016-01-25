@@ -61,6 +61,10 @@ The name of the stack is _test-YYYYMMDDTHHMM_.
 If you want to use a different name,
 change the value after the `--stack-name` option.
 
+## Where is it?
+
+At the moment, you have to find out the IP address of the EC2 instance that the stack creates (use the EC2 panel of the AWS web console), then user a web browser to connect to that IP address.
+
 ## Stopping or Deleting a stack
 
 Stacks aren't really stopped, they're deleted.
