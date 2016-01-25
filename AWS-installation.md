@@ -55,6 +55,8 @@ cfn_py_generate aws_cfn.py deploy.json
 aws cloudformation create-stack --stack-name test-$(date +%Y%m%dT%H%M) --template-body file://deploy.json --parameters 'ParameterKey=RDSName,ParameterValue=rds-refinery'
 ```
 
+Running `cfn_py_generate` is instantaneous (< 1 second); running `create-stack` is also essentially instantaneous, but the server that it creates and configures won't be available for about 15 minutes.
+
 This creates a stack with a new name every time.
 The name of the stack is _test-YYYYMMDDTHHMM_.
 
