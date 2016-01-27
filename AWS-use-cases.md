@@ -6,6 +6,8 @@
 * deploy new code and database schema
 * terminate the whole stack
 * terminate everything except persistent storage
+* create AMI(s) to avoid potential delays and errors during provisioning
+* create the stack using the AMI(s)
 * provision CloudMan with tools, workflows and reference data
 
 #### Staging stack
