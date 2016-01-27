@@ -1,22 +1,7 @@
-## Deployment requirements
+## Deployment
 
-### Use cases
+There are a number of different use cases that will be supported for deploying to Amazon AWS (for development, staging, demonstration, supported production). Those use cases and configurations are described in more detail in the [[AWS use cases]] document.
 
-#### Development stack
-* create from scratch
-* create using existing persistent storage
-* deploy new code and database schema
-* terminate the whole stack
-* terminate everything except persistent storage
-* provision CloudMan with tools, workflows and reference data
-
-#### Staging stack
-* same as development stack
-* ability to use a copy of production data
-
-#### Production stack
-* same as development stack
-* ability to roll back deployment (code and database schema)
 
 ### Components and dependencies
 
