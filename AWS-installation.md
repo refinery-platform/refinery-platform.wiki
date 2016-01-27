@@ -36,7 +36,7 @@ Gneral AWS background: You will need to already have an AWS account, and know a 
   grant readonly access to the RDS API. (technically it is an
   instance-profile that is used, but creating a role also creates
   an instance-profile).
-- A named RDS (PostgreSQL) must exist in the account. There must be a PostgreSQL superuser account called `root`.
+- A named RDS (PostgreSQL) must exist in the account. There must be a PostgreSQL superuser account called `root`, and you must know its password (the default assumed by these scripts is `mypassword`, so if you choose that, then you won't need to specify it again).
 
 ## Generate JSON file and start stack:
 
@@ -50,6 +50,9 @@ from a Python description using `cfn-pyplates`.
 
 You should have the name of your RDS in hand.
 I use `rds-refinery` below.
+If the RDS root account has a password
+that isn't `mypassword`,
+then you will need to add the `RDSSuperuserPassword` parameter.
 
 ```shell
 cd refinery-platform/deployment
