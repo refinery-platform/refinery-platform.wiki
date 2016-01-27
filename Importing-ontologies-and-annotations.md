@@ -12,7 +12,9 @@ For details regarding the two steps see below.
 #### Import ontology into Neo4J
 
 ```bash
-Usage: ./manage.py import_ontology [options] 
+Usage: ./manage.py import_ontology [options]
+
+**Tip:** Importing ontologies can consume lots of memory due to logical consistency checks before the actual import. Hence it is important to have as much free memory as possible. In order to reduce the current memory load it can be useful to shut down supervisor via `supervisorctl shutdown` Celery and Runserver are not needed for the import.
 
 Imports an OWL ontology into Neo4J using the Owl2neo4J converter
     from https://github.com/flekschas/owl2neo4j.
