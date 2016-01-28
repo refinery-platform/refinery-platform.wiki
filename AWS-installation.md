@@ -19,7 +19,7 @@ pip install -r refinery-platform/deployment/requirements.txt
 
 ## AWS account requirements
 
-Gneral AWS background: You will need to already have an AWS account, and know a bit about how to use it: You will need to know how to add an EC2 key pair to the account; how to find and configure the default security group to allow HTTP connection; how to create an IAM account with its own Access Key ID and Secret Access Key; how to configure an RDS instance.
+General AWS background: You will need to already have an AWS account, and know a bit about how to use it: You will need to know how to add an EC2 key pair to the account; how to find and configure the default security group to allow HTTP connection; how to create an IAM account with its own Access Key ID and Secret Access Key; how to configure an RDS instance.
 
 - (The above `pip install` will install the AWS CLI tools)
 - You should configure (`aws configure`) the AWS CLI with the
