@@ -36,7 +36,7 @@ General AWS background: You will need to already have an AWS account, and know a
   grant readonly access to the RDS API. (technically it is an
   instance-profile that is used, but creating a role also creates
   an instance-profile).
-- A named RDS (PostgreSQL) must exist in the account. There must be a PostgreSQL superuser account called `root`, and you must know its password (the default assumed by these scripts is `mypassword`, so if you choose that, then you won't need to specify it again).
+- A named RDS (PostgreSQL) must exist in the account. There must be a PostgreSQL superuser account called `root`, and you must know its password (the default assumed by these scripts is `mypassword`, so if you choose that, then you won't need to specify it again). Hints on setting up a suitable RDS for testing are in thie [[AWS RDS]] document.
 
 ## Generate JSON file and start stack:
 
