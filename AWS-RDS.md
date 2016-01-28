@@ -1,22 +1,26 @@
-# Launch RDS
+# The AWS RDS instance/cluster
 
-Using the AWS web console:
+What sort of AWS RDS you need and how it is configured will depend on the eventual use case. RDS provides many features (clustering, multiple availability zones, backups, scheduled window for upgrades) that are extremely useful in an enterprise production environment, but are just distracting in a test rig.
 
-RDS Dashboard
+However, the basics are: PostgreSQL DB engine; version 9.3 (or 9.4); superuser account called `root`;
 
-Select "Launch DB Instance" button
+A walkthrough of how to create a suitable Using the AWS web console:
 
-Screen change
+Go to RDS Dashboard
+
+Select "Launch DB Instance" button.
+
+_Screen change_
 
 Select "PostgreSQL"
 
-Screen change
+_Screen change_
 
 Select Dev/Test
 
-Screen change
+_Screen change_
 
-Complicated screen
+This is a complicated screen with lots of dropdowns.
 
 DB Engine Version is preselect to 9.4.5 and that seems to be
 okay for testing.
@@ -36,24 +40,26 @@ Master Username: "root" (the scripts assume this at the moment)
 Master Password: "mypassword" (this is the default assumed by
 the scripts, but you can use anything (alphanumeric).
 
-Screem change
+_Screen change_
 
 Complicated Screen: Configure Advanced Settings
+
+It's important here that you change the `Publicly Accessible` setting to `No` (it will be placed in the same VPC and security group as the web instance, so be reachable from those instances).
 
 VPC: The "Default VPC" is okay for testing.
 
 Subnet Group: "default"
 
-Publicly Accessible: "No". IMPORTANT. Makdrj@mus:~/prj/refinery-platform$ e sure this is changed.
+Publicly Accessible: "No". IMPORTANT. Make sure this is changed.
 
 Availability Zone: "No Preference"
 
-VPC Security Group: select "default (VPC)", at least for
-testing.
+VPC Security Group: select "default (VPC)", at least for testing.
 
 (Do no create a database)
 
-Backup: Set to 0 days (no backups), for testing. Otherwise you
-will pay for daily snapshots (see the EC2 snapshots panel).
+Backup: Set to 0 days (no backups), for testing.
+Otherwise you will pay for daily snapshots
+(see the EC2 snapshots panel).
 
 The Maintenance defaults are probably OK.
