@@ -1,5 +1,9 @@
 # The AWS RDS instance/cluster
 
+There are sections here on [creating an RDS](#creating-an-aws-rds), and [debugging RDS](#debugging-RDS).
+
+## Creating an AWS RDS
+
 What sort of AWS RDS you need and how it is configured will depend on the eventual use case. RDS provides many features (clustering, multiple availability zones, backups, scheduled window for upgrades) that are extremely useful in an enterprise production environment, but are just distracting in a test rig.
 
 However, the basics are: PostgreSQL DB engine; version 9.3 (or 9.4); superuser account called `root`;
@@ -43,7 +47,7 @@ the scripts, but you can use anything (alphanumeric).
 _Screen change_
 
 Complicated Screen: Configure Advanced Settings
-
+http://www.amazon.co.uk/product-reviews/0262510871/ie=UTF8&filterByStar=one_star/ref=cm_cr_pr_hist_1?filterByStar=one_star&pageNumber=1
 It's important here that you change the `Publicly Accessible` setting to `No` (it will be placed in the same VPC and security group as the web instance, so be reachable from those instances).
 
 VPC: The "Default VPC" is okay for testing.
@@ -63,3 +67,21 @@ Otherwise you will pay for daily snapshots
 (see the EC2 snapshots panel).
 
 The Maintenance defaults are probably OK.
+
+## Debugging RDS
+
+If you've created an RDS that isn't publicly accessible (as recommended above), then you must connect to it from an EC2 instance inside the (default) security group of your AWS account. For now (2016-01) you can SSH into the web-refinery EC2 instance and connect to the RDS from there, using the `psql` tool. (or, create a dedicated "bastion" host that you can use to SSH tunnel to the RDS: not discussed here).
+
+On the web-refinery EC2 instance, if the CloudInit scripts are successful, there should be a file `/home/ubuntu/rds` containing the connection details for the RDS instance in JSON format. Here's an example:
+
+```
+{
+  "Port": 5432,
+  "Address": "rds-refinery.cxbxs51vavna.us-east-1.rds.amazonaws.com"
+}
+```
+
+This JSON file is created by the `deployment/bin/aws-rds-endpoint` script in the `refinery-platform` repo, so it can be found at `/srv/refinery-platform/deployment/bin/aws-rds-endpoint`.
+
+
+
