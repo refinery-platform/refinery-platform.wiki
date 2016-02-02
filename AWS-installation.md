@@ -54,7 +54,7 @@ If the RDS root account has a password
 that isn't `mypassword`,
 then you will need to add the `RDSSuperuserPassword` parameter.
 
-*on branch drj11/ebs* this is different: run `make web.json` to create the CloudFormation file.
+**on branch drj11/ebs** this is different: run `make web.json` to create the CloudFormation file.
 
 ```shell
 cd refinery-platform/deployment
