@@ -47,7 +47,7 @@ the scripts, but you can use anything (alphanumeric).
 _Screen change_
 
 Complicated Screen: Configure Advanced Settings
-http://www.amazon.co.uk/product-reviews/0262510871/ie=UTF8&filterByStar=one_star/ref=cm_cr_pr_hist_1?filterByStar=one_star&pageNumber=1
+
 It's important here that you change the `Publicly Accessible` setting to `No` (it will be placed in the same VPC and security group as the web instance, so be reachable from those instances).
 
 VPC: The "Default VPC" is okay for testing.
