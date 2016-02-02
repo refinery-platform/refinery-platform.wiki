@@ -36,7 +36,7 @@ If you see an error saying that `select.2` is missing than you need to run re-co
 Run (in that order):
 
 ```
-grunt compile && grunt build
+grunt make
 ```
 
 #### Empty facets
