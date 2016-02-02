@@ -34,12 +34,22 @@ In order to enable searching across synonyms, a custom query analyzer needs to b
 4. Install the plugin like so:
 
    ```
-   ./manage.py install_solr_synonyms_analyzer --jar /vagrant/transfer/hon-lucene-synonyms-2.0.0.jar
+   ./manage.py install_solr_plugin --jar /vagrant/transfer/hon-lucene-synonyms-2.0.0.jar
    ```
 
    **Expert-Tipp:** Listen to the smart Refinery Platform and restart Solr now: `sudo service solr restart`. If you plan to add synonyms right away you can wait with the restart until you're done with everything.
 
 Cheers! You've successfully installed the synonym query analyzer. Next add some fancy synonyms.
+
+#### Uninstallation
+
+In case you got annoyed by finding to many great search results, you can remove the Solr plugin like so:
+
+```
+./manage.py uninstall_solr_plugin --name hon-lucene-synonyms-2.0.0.jar
+```
+
+**Note:** Nolan will be very sad. 😢
 
 ### 2. Add, Update or Remove Synonyms
 
