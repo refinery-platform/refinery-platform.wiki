@@ -6,9 +6,10 @@
 * [Annotating Galaxy Workflows](annotating-galaxy-workflows)
 * [Importing Galaxy Workflows](importing-galaxy-workflows)
 * [Purging Galaxy Data](purging-galaxy-data)
-* [Batch import isatabs](import-isatabs)
+* [Batch Import ISA-Tabs](import-isatabs)
 * [Importing Ontologies and Annotations](Importing-ontologies-and-annotations)
 * [Backup Refinery](Backing-up-a-refinery-instance)
+* [Manage Synonyms for Search](Manage-Synonyms-for-Search)
 
 **Development**
 * [Coding Style Guide](coding-style-guide)
