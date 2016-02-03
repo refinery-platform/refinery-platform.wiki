@@ -68,6 +68,7 @@ Resources:
 
 # Python
 * [PEP 0020](https://www.python.org/dev/peps/pep-0020/) -- The Zen of Python
+* [What are the “best practices” for using import in a module?](https://docs.python.org/2/faq/programming.html#what-are-the-best-practices-for-using-import-in-a-module)
 * [Module imports](https://www.python.org/dev/peps/pep-0008/#imports) should be grouped in the following order with blocks separated by a single blank line:
  1. standard library imports
  1. imports from core Django
