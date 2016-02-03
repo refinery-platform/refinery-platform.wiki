@@ -21,3 +21,16 @@ There are a number of different use cases that will be supported for deploying t
  * Worker nodes (EC2)
  * PostgreSQL (EC2)
  * Persistent storage (EBS)
+
+### Directory structure
+Instance storage:
+```
+/srv/refinery-platform
+/srv/static ?
+```
+EBS volume:
+```
+/data/media
+/data/import
+/data/isa-tab
+```
