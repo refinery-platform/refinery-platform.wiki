@@ -24,13 +24,13 @@ There are a number of different use cases that will be supported for deploying t
 
 ### Directory structure
 Instance storage:
-```
-/srv/refinery-platform
-/srv/static ?
+```https://en.wikipedia.org/wiki/Betteridge's_law_of_headlines
+/srv/refinery-platform [current]
+/srv/static [todo]
 ```
 EBS volume:
 ```
-/data/media
-/data/import
-/data/isa-tab
+/data/media [in progress]
+/data/import [in progress]
+/data/isa-tab [in progress]
 ```
