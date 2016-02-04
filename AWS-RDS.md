@@ -1,6 +1,16 @@
 # The AWS RDS instance/cluster
 
-There are sections here on [creating an RDS](#creating-an-aws-rds), and [debugging RDS](#debugging-RDS).
+There are sections here on [the RDS requirements](#rds-requirements), [creating an RDS](#creating-an-aws-rds), and [debugging RDS](#debugging-RDS).
+
+# RDS requirements
+
+The RDS will vary according to the requirements of the installation (disk size, RAM size, instance size, and so on). There are some things that are required however:
+
+- PostgreSQL engine
+- PostgreSQL version 9.3 (9.4 seems to work okay too)
+- Master user account (superuser) must be called `root`
+- Master user account should have a password that you know. Ideally `mypassword`, which is a default assumed by later scripts.
+- The RDS is launched in the default security group, so that security group must allow access to port 5432 from with the group (normally there is nothing to change here).
 
 ## Creating an AWS RDS
 
@@ -17,10 +27,6 @@ Do not change:
 May change:
 
 `--allocated-storage` `--db-instance-class` `--availability-zone` `--backup-retention-period` `--no-multi-az` `--engine-version` `--storage-type`
-
-What sort of AWS RDS you need and how it is configured will depend on the eventual use case. RDS provides many features (clustering, multiple availability zones, backups, scheduled window for upgrades) that are extremely useful in an enterprise production environment, but are just distracting in a test rig.
-
-However, the basics are: PostgreSQL DB engine; version 9.3 (or 9.4); superuser account called `root`;
 
 ## Debugging RDS
 
