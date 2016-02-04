@@ -1,6 +1,6 @@
 # The AWS RDS instance/cluster
 
-There are sections here on [the RDS requirements](#rds-requirements), [creating an RDS](#creating-an-aws-rds), and [debugging RDS](#debugging-RDS).
+There are sections here on [the RDS requirements](#rds-requirements), [creating an RDS](#creating-an-aws-rds), and [debugging RDS](#debugging-rds).
 
 # RDS requirements
 
