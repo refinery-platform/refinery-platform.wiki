@@ -38,7 +38,8 @@ Example:
     ...
     """
 ```
-Please review the documentation for additional information: http://django-rest-swagger.readthedocs.org/en/latest/
+Please review the documentation for additional information: 
+http://django-rest-swagger.readthedocs.org/en/latest/
 
 ---
 
