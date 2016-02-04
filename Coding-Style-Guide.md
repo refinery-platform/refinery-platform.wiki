@@ -156,6 +156,8 @@ For code documentation, use [js doc] (http://usejsdoc.org/).
 * We follow [Vincent Driessen's branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 * Smaller (more fine grained) commits are better than large ones (makes debugging and understanding changes easier)
 * Commit messages should always reference issue numbers but do not close issues via commit messages
+* Create pull requests to merge feature branches into `develop` branch (merge only after changes were reviewed by at least one other team member)
+* Name feature branches as follows: `<your_github_username>/<feature_branch_name>`
 * Provide commit message summary under 50 chars ([Writing good commit messages](https://github.com/erlang/otp/wiki/Writing-good-commit-messages))
 * Use `--no-ff` flag when merging branches and remember to delete feature, release and hotfix branches after they are merged.
 
