@@ -12,6 +12,35 @@ Proposed API architectures for serving faceted contents of Dataset, Study and As
  * `GET /api/v2/files/<uuid>/` to retrieve faceted contents
 
 ---
+## Django Rest Swagger
+For the new API which uses the django-rest framework: http://192.168.50.50:8000/docs/
+
+The swagger interface can be customized. On the views, add/edit #yaml for each request type.
+Example:
+```
+"""
+    Return assay object
+
+    ---
+    #YAML
+
+    GET:
+        serializer: AssaySerializer
+        omit_serializer: false
+
+        parameters:
+            - name: uuid
+              description: Assay uuid
+              type: string
+              paramType: path
+              required: true
+
+    ...
+    """
+```
+Please review the documentation for additional information: http://django-rest-swagger.readthedocs.org/en/latest/
+
+---
 
 ## Django REST Framework Examples:
 
