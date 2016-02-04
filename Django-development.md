@@ -24,6 +24,14 @@ To avoid migration conflicts ([Teams and Workflow](http://south.readthedocs.org/
 
   Make sure to restart the server. E.g. in dev mode run `$ supervisorctl restart runserver`.
 
+-_Error in Migration_
+
+Try reverting to an earlier migration. ./manage.py migrate {your_app_name} {migration_number}
+For example:
+```
+./manage.py migrate analysis_manager 0001
+```
+
 ---
 
 # Context Processors
