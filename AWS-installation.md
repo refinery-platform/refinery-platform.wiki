@@ -37,38 +37,32 @@ General AWS background: You will need to already have an AWS account, and know a
   instance-profile that is used, but creating a role also creates
   an instance-profile).
 - A named RDS (PostgreSQL) must exist in the account. A script for creating an RDS is in the [[AWS RDS]] document.
+- An unused EBS volume must exist and you must know its volume ID.
 
 ## Generate JSON file and start stack:
 
-A CloudFormation stack is
-described by a JSON file
-(`deploy.json` below) and
-created with the AWS CLI command
-`aws cloudformation create-stack`.
-In our case we generate the JSON
-from a Python description using `cfn-pyplates`.
+This describes the procedure as implemented on the branch `drj11/ebs`.
 
-You should have the name of your RDS in hand.
-I use `rds-refinery` below.
-If the RDS root account has a password
-that isn't `mypassword`,
-then you will need to add the `RDSSuperuserPassword` parameter.
-
-**on branch drj11/ebs** this is different: run `make web.json` to create the CloudFormation file.
-
-```shell
+```
 cd refinery-platform/deployment
-cfn_py_generate web_cfn.py web.json
-aws cloudformation create-stack --stack-name test-$(date +%Y%m%dT%H%M) --template-body file://web.json --parameters 'ParameterKey=RDSName,ParameterValue=rds-refinery'
+make volume-stack
 ```
 
-Running `cfn_py_generate` is instantaneous (< 1 second); running `create-stack` is also essentially instantaneous, but the server that it creates and configures won't be available for about 15 minutes.
+This will create an EBS volume (using a stack name of _refinery-volume-YYYYMMDDTMMHH_. When it's created you will need its' volume ID. Available in either the stack's output, or in the EC2 volumes list.
+
+Copy the file `stack-config.yaml.sample` to `stack-config.yaml` and edit it, adding a `VOLUME=volume-id`, using the volume ID of the EBS.
+
+```
+make web-stack
+```
+
+Will create the stack for the web server. It takes maybe 15 minutes for the server to become available.
 
 This creates a stack with a new name every time.
-The name of the stack is _test-YYYYMMDDTHHMM_.
+The name of the stack is _refinery-web-YYYYMMDDTHHMM_.
 
-If you want to use a different name,
-change the value after the `--stack-name` option.
+The steps for creating the volume-stack and the web-stack create intermediate CloudFormation JSON files. These are available in `volume.json` and `web.json` if you want to inspect them. These JSON files are passed to the AWS CLI CloudFormation `aws cloudformation create-stack` command in order to create the stack.
+
 
 ## Where is it?
 
