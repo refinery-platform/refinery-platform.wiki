@@ -53,3 +53,24 @@ http://django-rest-swagger.readthedocs.org/en/latest/
     * `urls.py` - [Example with `<Viewset>.as_view()` & `include(router.urls)`](https://github.com/mozilla/zamboni/blob/302d024317120ff1dac96b5019100ea78e7573fb/mkt/api/v2/urls.py)
     * `views.py` - [Example with Viewsets Specifying Allowed HTTP Methods](https://github.com/mozilla/zamboni/blob/eba1c06f0e965b50adc402e09f5ef6cda3000a3a/mkt/account/views.py#L81)
     * `serializers.py` - [Example With `ModelSerializer`](https://github.com/mozilla/zamboni/blob/c21f611eb90f795eefee4c3e76e2c2c9bd8889e6/mkt/reviewers/serializers.py#L9)
+
+## Analysis API
+
+Endpoint: `/analysis_manager/<analysis_uuid>/`
+
+Returns a JSON object:
+```json
+{
+  "refineryImport":
+  [
+    {"state": "", "percent_done": ""}
+  ],
+  "galaxyImport": {"state": "", "percent_done": ""},
+  "galaxyAnalysis": {"state": "", "percent_done": ""},
+  "galaxyExport":
+  [
+    {"state": "", "percent_done": ""}
+  ]
+}
+```
+where `"state"` is `"SUCCESS", "FAILURE", "PROGRESS" or ""` and "percent_done" is an integer with values from 0 and 100.
