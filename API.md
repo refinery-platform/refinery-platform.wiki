@@ -73,4 +73,4 @@ Returns a JSON object:
   ]
 }
 ```
-where `"state"` is `"SUCCESS", "FAILURE", "PROGRESS" or ""` and "percent_done" is an integer with values from 0 and 100.
+where `"state"` is `"SUCCESS", "FAILURE", "PROGRESS" or ""` and `"percent_done"` is an integer with values from 0 and 100.
