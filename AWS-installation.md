@@ -50,13 +50,21 @@ make volume-stack
 
 This will create an EBS volume (using a stack name of _refinery-volume-YYYYMMDDTMMHH_. When it's created you will need its' volume ID. Available in either the stack's output, or in the EC2 volumes list.
 
-Copy the file `stack-config.yaml.sample` to `stack-config.yaml` and edit it, adding a `VOLUME=volume-id`, using the volume ID of the EBS.
+In the `aws-config` directory, create a file called `50local.yaml` and put the following content in it, using the Volume ID of the EBS:
+
+```
+VOLUME: volume-id
+```
+
+(If the RDS name is not `rds-refinery` or the RDS super user password is not `mypassword` then you can also put YAML entried for those in your `50local.yaml` file)
+
+The command
 
 ```
 make web-stack
 ```
 
-Will create the stack for the web server. It takes maybe 15 minutes for the server to become available.
+will create the stack for the web server. It takes maybe 15 minutes for the server to become available.
 
 This creates a stack with a new name every time.
 The name of the stack is _refinery-web-YYYYMMDDTHHMM_.
