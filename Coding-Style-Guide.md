@@ -175,7 +175,7 @@ For code documentation, use [js doc] (http://usejsdoc.org/).
 * [Django Coding Style](https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/coding-style/)
 * [JavaScript Standard Style](http://standardjs.com/)
 * [jQuery JavaScript Style Guide](http://contribute.jquery.org/style-guide/js/)
-* [Google JavaScript Style Guide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
+* [Google JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml)
 * [AngularJS Style Guide](https://github.com/jkmarx/angularjs-style-guide)
 * [idiomatic.js: Principles of Writing Consistent, Idiomatic JavaScript](https://github.com/rwaldron/idiomatic.js/)
 * [Pragmatic.js code style guidelines](https://github.com/madrobby/pragmatic.js)
