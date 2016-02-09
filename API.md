@@ -61,7 +61,7 @@ Endpoint: `/analysis_manager/<analysis_uuid>/`
 Returns a JSON object:
 ```json
 {
-  "overall": "<overall-state>",
+  "overall": "<analysis_state>",
   "refineryImport":
   [
     {"state": "", "percent_done": ""}
@@ -72,7 +72,7 @@ Returns a JSON object:
   ],
   "galaxyAnalysis":
   [
-    {"state": "", "percent_done": ""},
+    {"state": "", "percent_done": ""}
   ],
   "galaxyExport":
   [
@@ -80,4 +80,8 @@ Returns a JSON object:
   ]
 }
 ```
-where `"state"` is `"SUCCESS", "FAILURE", "PROGRESS" or ""` and `"percent_done"` is an integer with values from 0 and 100. `<overall-state>` is either `"SUCCESS"`, `"FAILURE"`, `"RUNNING"`, `"INITIALIZED"`, or `"UNKNOWN"`.
+where:
+* `"overall"` is either `"SUCCESS"`, `"FAILURE"`, `"RUNNING"`, `"INITIALIZED"` or `"UNKNOWN"`
+* `"refineryImport"`, `"galaxyImport"`, `"galaxyAnalysis"`, `"galaxyExport"` are either `[]` or contain one or more objects where:
+ * `"state"` is `"SUCCESS", "FAILURE", "PROGRESS" or "PENDING"`
+ * `"percent_done"` is an integer with values from 0 and 100
