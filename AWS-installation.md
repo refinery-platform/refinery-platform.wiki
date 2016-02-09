@@ -39,9 +39,12 @@ General AWS background: You will need to already have an AWS account, and know a
 - A named RDS (PostgreSQL) must exist in the account. A script for creating an RDS is in the [[AWS RDS]] document.
 - An unused EBS volume must exist and you must know its volume ID.
 
+## AWS Tags
+
+The resources are tagged, using tags that are in YAML files in the `aws-tags` directory. All the YAML files in this directory are used for tags. You can add more YAML files into the `aws-tags` directory to add your own tags.
+
 ## Generate JSON file and start stack:
 
-This describes the procedure as implemented on the branch `drj11/ebs`.
 
 ```
 cd refinery-platform/deployment
