@@ -74,7 +74,9 @@ If you see an error saying something like:
 ImproperlyConfigured: Missing setting 'INSTANT_PIZZA_DELIVERY_PHONE'
 ```
 
-that means you're trying to update an existing VM but haven't compared `config.json` with `config.json.sample`. Every now and then settings change, get added or removed. E.g. the phone number of our instant pizza delivery service might have changed, the service went bankrupt or we switched to an instant green salad delivery service because salad is more healthy. Since `config.json` can be customized we do not overwrite anything. Instead you should manually compare both files and make adjustments accordingly.
+that means you're trying to update an existing VM but haven't compared `config.json` with `config.json.erb`. Every now and then settings change, get added or removed. For example, the phone number of our instant pizza delivery service might have changed, the service went bankrupt or we switched to an instant green salad delivery service because salad is more healthy.
+
+The Vagrant provision scripts will not overwrite a `config.json` that already exists because it might have been customized. Instead you should manually compare both files and make adjustments accordingly. The `config.json.erb` file is a JSON file that is templated (so that various settings can different on Vagrant versus AWS). The command line tool `erb` can be used to render the template into a proper JSON file if you want to use that for comparison: `erb config.json.erb > config.json.sample`.
 
 # Virtual machine
 
