@@ -15,11 +15,12 @@ https://drive.google.com/drive/folders/0B0k9NINSuqHPa1N1bEZLVzRYUzA
 
 ## Galaxy tools and workflows
 
-### Version control
+### Version control repos
 * https://github.com/stemcellcommons
+* https://bitbucket.org/stemcellcommons
 * https://github.com/refinery-platform
 
-### Distribution
+### Distribution repos
 * https://testtoolshed.g2.bx.psu.edu/view/refinery-platform
 * https://toolshed.g2.bx.psu.edu/view/refinery-platform
 * https://testtoolshed.g2.bx.psu.edu/view/stemcellcommons
