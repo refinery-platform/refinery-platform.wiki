@@ -10,7 +10,7 @@ The RDS will vary according to the requirements of the installation (disk size, 
 - PostgreSQL version 9.3 (9.4 seems to work okay too)
 - Master user account (superuser) must be called `root`
 - Master user account should have a password that you know. Ideally `mypassword`, which is a default assumed by later scripts.
-- The RDS is launched in the default security group, so that security group must allow access to port 5432 from with the group (normally there is nothing to change here).
+- The RDS is launched in the default security group, so that security group must allow access to port 5432 from within the group (normally there is nothing to change here).
 
 ## Creating an AWS RDS
 
