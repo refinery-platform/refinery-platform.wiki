@@ -41,7 +41,14 @@ On the web-refinery EC2 instance, if the CloudInit scripts are successful, there
 }
 ```
 
-This JSON file is created by the `deployment/bin/aws-rds-endpoint` script in the `refinery-platform` repo, so it can be found at `/srv/refinery-platform/deployment/bin/aws-rds-endpoint`. If this file is empty then the script couldn't find the RDS (it could be that the RDS has the wrong name, or that the EC2 instance does not have the role permissions to access the RDS API).
+This JSON file is created by the `deployment/bin/aws-rds-endpoint` script in the `refinery-platform` repo, so it can be found at `/srv/refinery-platform/deployment/bin/aws-rds-endpoint`. If `/home/ubuntu/rds` file is empty then the script couldn't find the RDS (it could be that the RDS has the wrong name, or that the EC2 instance does not have the role permissions to access the RDS API).
+
+If you're logged onto the instance, you should be able to run the script. It needs the name of the RDS to find:
+
+```
+/srv/refinery-platform/deployment/bin/aws-rds-endpoint rds-refinery
+```
+
 
 
 
