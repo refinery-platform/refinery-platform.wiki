@@ -1,8 +1,48 @@
-1. [PyCharm 5](#pycharm-5)
-2. [Django debug toolbar](#django-debug-toolbar)
-3. [Refinery configuration modes](#refinery-configuration-modes)
+1. [Pre-commit hook](#pre-commit-hook)
+2. [PyCharm 5](#pycharm-5)
+3. [Django debug toolbar](#django-debug-toolbar)
+4. [Refinery configuration modes](#refinery-configuration-modes)
 
 ---
+
+## Pre-commit hook
+
+Prior to committing any changes to Refinery, our pre-commit hooks should be installed. Generally, pre-commit hooks are simple scripts that run automatically when calling `git commit`. We use [Pre-Commit](http://pre-commit.com) to manage our pre-commit hooks. In our case we run Flake8 and JSHint to check for simple formatting issue regarding our Python JavaScript files.
+
+### Install
+
+Pre-commit hooks need to be installed only once after a fresh `git clone` has been retrieved:
+
+```
+$ workon refinery-deployment
+$ pre-commit install
+```
+
+### Configuration
+
+The hooks themselves are configured in `.pre-commit-config.yaml`. For more information visit http://pre-commit.com/.
+
+### PyCharm Magic
+
+PyCharm enthusiasts need to create a custom bash profile to ensure that they activate Refinery's deployment environment in order to access pre-commit. Follow these steps:
+
+1. Create a new file `.pycharmrc-refinery` in your favorite location, e.g. `/my/favorite/location/`
+2. Open that file and add the following line
+
+   ```
+   source ~/.bashrc
+   workon refinery-deployment
+   ```
+
+   We are assuming that you've set up virtualenvwrapper and all the depending stuff in your `.bashrc`. If that's not the case then please source the correct bash profile; e.g. `source /where/ever/.myFancyBashProfile`.
+
+3. Open PyCharm and got to your project settings. The at _Tools -> Terminal -> Shell path_ and set it to:
+
+   ```
+   /bin/bash --rcfile /my/favorite/location/.pycharmrc-refinery
+   ```
+
+4. Next time you want to commit some nasty stuff that PEP8 doesn't like your commit will fail and an error message will enlighten you. 🖖
 
 ## PyCharm 5
 Enable [Django support](http://www.jetbrains.com/pycharm/webhelp/django-2.html) for the project (set `refinery-platform/refinery` directory as Django project root).
