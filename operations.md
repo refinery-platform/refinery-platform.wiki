@@ -25,6 +25,9 @@ Most other service dependencies are installed using system packages and all are 
 * Neo4j: `$ sudo service neo4j-service <start|stop|restart|status>`
 * Memcached: `$ sudo service memcached <start|stop|restart|status>`
 
+## Refinery configuration
+Configuration settings are stored in `refinery/config/config.json`. This file is created by Puppet from `refinery/config/config.json.erb` template during provisioning if it doesn't exist already. `config.json.erb` is populated with values set in the Puppet manifests: `deployment/manifests/default.pp` (when deploying in Vagrant environment) and `deployment/manifests/aws.pp` (when deploying in AWS environment).
+
 ## Code deployment
 To deploy the latest code from Github to Vagrant VM, run the following from the `refinery-deployment` environment on the host:
 
