@@ -18,7 +18,7 @@ aws configure ...
 ```
 Spin up an RDS instance:
 ```shell
-aws rds create-db-instance --db-instance-identifier rds-refinery --allocated-storage 5 --db-instance-class db.m1.small --engine postgres --master-username root --master-user-password mypassword --availability-zone us-east-1d --backup-retention-period 0 --port 5432 --no-multi-az --engine-version 9.3.10 --no-publicly-accessible --storage-type gp2 --copy-tags-to-snapshot
+aws rds create-db-instance --db-instance-identifier rds-refinery --allocated-storage 5 --db-instance-class db.t2.small --engine postgres --master-username root --master-user-password mypassword --availability-zone us-east-1d --backup-retention-period 0 --port 5432 --no-multi-az --engine-version 9.3.10 --no-publicly-accessible --storage-type gp2 --copy-tags-to-snapshot
 ```
 Create an EBS volume:
 ```shell
