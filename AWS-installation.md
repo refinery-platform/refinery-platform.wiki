@@ -1,5 +1,3 @@
-# Deployment on Amazon Web Services
-
 ## Quick start
 Configure the following prerequisites in your AWS account:
 - EC2 key pair named `id_rsa`
