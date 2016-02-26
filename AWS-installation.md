@@ -1,4 +1,4 @@
-# Deployment on Amazon AWS
+# Deployment on Amazon Web Services
 
 ## Quick start
 Configure the following prerequisites in your AWS account:
