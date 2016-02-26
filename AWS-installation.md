@@ -32,10 +32,6 @@ General AWS background: You will need to already have an AWS account, and know a
   inbound access on port 22 (the SSH port).
 - HTTP access only works if the default security group allows
   inbound access on port 80.
-- An IAM role called "refinery-web" must already exist and it must
-  grant readonly access to the RDS API. (technically it is an
-  instance-profile that is used, but creating a role also creates
-  an instance-profile).
 - A named RDS (PostgreSQL) must exist in the account. A script for creating an RDS is in the [[AWS RDS]] document.
 - An unused EBS volume must exist and you must know its volume ID.
 
