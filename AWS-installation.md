@@ -73,7 +73,7 @@ The steps for creating the volume-stack and the web-stack create intermediate Cl
 
 ## Where is it?
 
-At the moment, you have to find out the IP address of the EC2 instance that the stack creates (use the EC2 panel of the AWS web console), then user a web browser to connect to that IP address.
+At the moment, you have to find out the IP address of the EC2 instance that the stack creates (use the EC2 panel of the AWS web console), then use a web browser to connect to that IP address.
 
 ## Stopping or Deleting a stack
 
