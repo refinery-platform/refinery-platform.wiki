@@ -1,73 +1,91 @@
-## Quick start
-Configure the following prerequisites in your AWS account:
-- EC2 key pair named `id_rsa`
-- Inbound access on ports 80 and 22 for the default security group
-
-Clone the code:
-```shell
-git clone git@github.com:parklab/refinery-platform.git
-cd refinery-platform/deployment
-```
-Install the deployment tools:
-```shell
-pip install -r requirements.txt
-```
-Configure the AWS CLI with the Access Key ID and the Secret Access Key for the IAM account that you are going to use to create the stack:
-```shell
-aws configure ...
-```
-Spin up an RDS instance:
-```shell
-aws rds create-db-instance --db-instance-identifier rds-refinery --allocated-storage 5 --db-instance-class db.t2.small --engine postgres --master-username root --master-user-password mypassword --availability-zone us-east-1d --backup-retention-period 0 --port 5432 --no-multi-az --engine-version 9.3.10 --no-publicly-accessible --storage-type gp2 --copy-tags-to-snapshot
-```
-Create an EBS volume:
-```shell
-make volume-stack
-```
-In the `aws-config` directory, create a file called `50local.yaml` and add the ID of the EBS volume created above:
-```yaml
-VOLUME: volume-id
-```
-Start Refinery application stack (takes about 15 minutes to complete):
-```shell
-make web-stack
-```
-At the moment, you have to find out the IP address of the EC2 instance that the stack creates (use the EC2 panel of the AWS web console), then use a web browser to connect to that IP address.
+# Deployment on Amazon AWS
 
 ## Summary
 
 The overall process is:
+
 - Fetch Refinery software and dependencies
 - Configure Amazon AWS account
 - Generate AWS CloudFormation template (using `cfn-pyplates`)
 - Create CloudFormation stack
 
+## Software
+
+Clone the code and install the deployment tools:
+```shell
+git clone git@github.com:parklab/refinery-platform.git
+pip install -r refinery-platform/deployment/requirements.txt
+```
+
 ## AWS account requirements
 
-You will need to already have an AWS account, and know a bit about how to use it:
-- how to add an EC2 key pair to the account
-- how to find and configure the default security group to allow HTTP connection
-- how to create an IAM account with its own Access Key ID and Secret Access Key
-- how to configure an RDS instance
+General AWS background: You will need to already have an AWS account, and know a bit about how to use it: You will need to know how to add an EC2 key pair to the account; how to find and configure the default security group to allow HTTP connection; how to create an IAM account with its own Access Key ID and Secret Access Key; how to configure an RDS instance.
+
+- (The above `pip install` will install the AWS CLI tools)
+- You should configure (`aws configure`) the AWS CLI with the
+  Access Key ID and the Secret Access Key for the IAM account that
+  you are going to use to create the stack.
+- The AWS account must have an EC2 key pair with KeyName `id_rsa`
+  (this is for SSH; to SSH in, you will need the corresponding
+  private key).
+- SSH access only works if the default security group allows
+  inbound access on port 22 (the SSH port).
+- HTTP access only works if the default security group allows
+  inbound access on port 80.
+- A named RDS (PostgreSQL) must exist in the account. A script for creating an RDS is in the [[AWS RDS]] document.
+- An unused EBS volume must exist and you must know its volume ID.
 
 ## AWS Tags
 
 The resources are tagged, using tags that are in YAML files in the `aws-tags` directory. All the YAML files in this directory are used for tags. You can add more YAML files into the `aws-tags` directory to add your own tags.
 
-## JSON file and application stack
+## Generate JSON file and start stack:
 
-The name of the stack is `_refinery-volume-YYYYMMDDTMMHH_`. When it's created you will need its' volume ID. Available in either the stack's output, or in the EC2 volumes list.
-(If the RDS name is not `rds-refinery` or the RDS super user password is not `mypassword` then you can also put YAML entried for those in your `50local.yaml` file)
-The name of the stack is `_refinery-web-YYYYMMDDTHHMM_`.
+
+```
+cd refinery-platform/deployment
+make volume-stack
+```
+
+This will create an EBS volume (using a stack name of _refinery-volume-YYYYMMDDTMMHH_. When it's created you will need its' volume ID. Available in either the stack's output, or in the EC2 volumes list.
+
+In the `aws-config` directory there is a template file `50local.yaml.template`, copy it (to `50local.yaml` or  create a file called `50local.yaml` and put the following content in it, using the Volume ID of the EBS:
+
+```
+VOLUME: volume-id
+```
+
+(If the RDS name is not `rds-refinery` or the RDS super user password is not `mypassword` then you can also put YAML entries for those in your `50local.yaml` file)
+
+The command
+
+```
+make web-stack
+```
+
+will create the stack for the web server. It takes maybe 15 minutes for the server to become available.
+
+This creates a stack with a new name every time.
+The name of the stack is _refinery-web-YYYYMMDDTHHMM_.
 
 The steps for creating the volume-stack and the web-stack create intermediate CloudFormation JSON files. These are available in `volume.json` and `web.json` if you want to inspect them. These JSON files are passed to the AWS CLI CloudFormation `aws cloudformation create-stack` command in order to create the stack.
+
+
+## Where is it?
+
+At the moment, you have to find out the IP address of the EC2 instance that the stack creates (use the EC2 panel of the AWS web console), then use a web browser to connect to that IP address.
 
 ## Stopping or Deleting a stack
 
 Stacks aren't really stopped, they're deleted.
-You can either use the AWS Web Console (click the cube in top left, then "Cloud Formation"), or the command line tools:
+You can either
+use the AWS Web Console
+(click the cube in top left, then "Cloud Formation"),
+or the command line tools:
 
-```shell
+```
 aws cloudformation delete-stack --stack-name StackNameHere
 ```
-(`aws cloudformation describe-stacks` will show all the stacks in the AWS account)
+
+(`aws cloudformation describe-stacks` will show all the stacks
+in the AWS account)
