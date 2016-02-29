@@ -9,7 +9,9 @@
 
 ### Prepare Postgresql Database
 1. Clone the `galaxy` repository that is currently in use by CloudMan
-    * `git clone --branch v15.10 https://github.com/galaxyproject/galaxy.git`
+    * `git clone https://github.com/galaxyproject/galaxy.git`
+1. (Optional) Checkout a specific release: `git checkout release_YY.MM` 
+    * See: https://wiki.galaxyproject.org/Develop/SourceCode
 
 1. Create a Postgresql database for use with Galaxy: `createdb galaxy`
 1. Create a user account for the `galaxy` database: 
