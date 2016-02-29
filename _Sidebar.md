@@ -3,6 +3,7 @@
 **Administration**
 * [Operations](operations)
 * [Setting Up Galaxy](setting-up-galaxy)
+* [Setting Up Newer Galaxy versions (> v.15.0)](setting-up-newer-galaxy)
 * [Annotating Galaxy Workflows](annotating-galaxy-workflows)
 * [Importing Galaxy Workflows](importing-galaxy-workflows)
 * [Purging Galaxy Data](purging-galaxy-data)
