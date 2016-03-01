@@ -12,6 +12,7 @@
     * `git clone https://github.com/galaxyproject/galaxy.git`
 1. (Optional) Checkout a specific release: `git checkout release_YY.MM` 
     * See: https://wiki.galaxyproject.org/Develop/SourceCode
+
 > NOTE: CloudMan requires you to do: `git checkout release_15.10` 
 
 1. Create a Postgresql database for use with Galaxy: `createdb galaxy`
