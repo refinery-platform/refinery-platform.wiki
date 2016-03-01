@@ -8,31 +8,55 @@
 ## Install and Configure Galaxy
 
 ### Prepare Postgresql Database
-1. Clone the `galaxy` repository that is currently in use by CloudMan
-    * `git clone https://github.com/galaxyproject/galaxy.git`
-1. (Optional) Checkout a specific release: `git checkout release_YY.MM` 
-    * See: https://wiki.galaxyproject.org/Develop/SourceCode
 
-> NOTE: CloudMan requires you to do: `git checkout release_15.10` 
+1. Clone the `galaxy` repository that is currently in use by CloudMan. Make sure to choose the right release (See https://wiki.galaxyproject.org/Develop/SourceCode):
 
-1. Create a Postgresql database for use with Galaxy: `createdb galaxy`
-1. Create a user account for the `galaxy` database: 
-```bash
-$ psql galaxy
-galaxy-hbc=# CREATE USER galaxy WITH PASSWORD 'galaxy';
-galaxy-hbc=# GRANT ALL PRIVILEGES ON DATABASE "galaxy" to galaxy;
-galaxy-hbc=# \q
-```
+   ```bash
+   git clone --branch release_15.10 https://github.com/galaxyproject/galaxy
+   ```
+
+   > NOTE: CloudMan currently (Mar 1, 2016) requires _release_15.10_. 
+
+2. Create a PostgreSQL database for use with Galaxy:
+
+   ```bash
+   $ psql galaxy
+   CREATE DATABASE galaxy;
+   ```
+
+3. Create a user account for the `galaxy` database: 
+
+   ```bash
+   $ psql galaxy
+   CREATE USER galaxy WITH PASSWORD 'galaxy';
+   GRANT ALL PRIVILEGES ON DATABASE "galaxy" to galaxy;
+   ```
 
 ### Configure Galaxy Settings
-1. Create a directory named `tool-dependencies` in the root directory of your `galaxy` repository.
-1. Copy `<BASE_PATH>/galaxy/config/galaxy.ini.sample` into `galaxy.ini`.
-1. Open `galaxy.ini` in a text editor.
-1. Locate `database_connection`, uncomment the line and set `database_connection = postgres://galaxy:galaxy@localhost:5432/galaxy`.
-1. Locate `tool_dependency_dir`, uncomment the line and set `tool_dependency_dir = <BASEPATH>/galaxy/tool-dependencies`, where `<BASEPATH>` is the absolute path to your `galaxy` directory.
-1. Locate `host`, uncomment the line and set `host = 0.0.0.0`.
+
+The following steps assume that you are in your Galaxy's root directory
+
+1. Create a directory named `tool-dependencies`.
+
+   ```bash
+   $ mkdir tool-dependencies
+   ```
+2. Copy the sample configs.
+
+  ```bash
+  cp config/galaxy.ini.sample config/galaxy.ini
+  ```
+
+3. Open `galaxy.ini` in a text editor.
+
+4. Locate `database_connection`, uncomment the line and set `database_connection = postgres://galaxy:galaxy@localhost:5432/galaxy`.
+
+5. Locate `tool_dependency_dir`, uncomment the line and set `tool_dependency_dir = <BASEPATH>/galaxy/tool-dependencies`, where `<BASEPATH>` is the absolute path to your `galaxy` directory.
+
+6. Locate `host`, uncomment the line and set `host = 0.0.0.0`.
 
 ### Launch Galaxy and Create Account
+
 1. Call `./run.sh` in the root directory of the `galaxy` repository.
 1. Go to `http://127.0.0.1:8080` and create a new Galaxy user account using `admin@example.com` as email address and `test123` as password.
 1. Go back to `galaxy.ini`, locate `admin_users`, uncomment the line and set `admin_users = admin@example.com`.
