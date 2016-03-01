@@ -12,7 +12,8 @@
 1. Clone the `galaxy` repository that is currently in use by CloudMan. Make sure to choose the right release (See https://wiki.galaxyproject.org/Develop/SourceCode):
 
    ```bash
-   git clone --branch release_15.10 https://github.com/galaxyproject/galaxy
+   git clone https://github.com/galaxyproject/galaxy
+   git checkout release_15.10
    ```
 
    > NOTE: CloudMan currently (Mar 1, 2016) requires _release_15.10_. 
