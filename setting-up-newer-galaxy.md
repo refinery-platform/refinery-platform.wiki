@@ -85,6 +85,33 @@ see https://wiki.galaxyproject.org/Tool%20Shed)
 1. _Optional_:  Create an environment variable called `REFINERY_VM_TRANSFER_DIR` and set it to a directory of your choice. This directory will be mapped into the VM and can be used to transfer data between the host and the VM and vice versa, e.g. for bulk import of datasets that are residing on the host into your Refinery instance.
 1. Restart your VM with `vagrant reload` to make the above changes effective.
 
+**Pro-Tip:** If you don't want to pollute your global environmental space, you can utilize virtualenv's _postactivate_ hook.
+
+1. `workon refinery-deployment`
+2. `nano $VIRTUAL_ENV/bin/postactivate`
+3. Add the following and make sure you adjust the path to the location of your galaxy's db.
+
+   ```bash
+   if [[ -n $GALAXY_DATABASE_DIR ]]
+   then
+       export GALAXY_DATABASE_DIR_BACKUP=$GALAXY_DATABASE_DIR
+   fi
+   export GALAXY_DATABASE_DIR=/path/to/galaxy/database
+   ```
+
+4. `nano $VIRTUAL_ENV/bin/predeactivate`
+5. Add the following
+
+   ```bash
+   if [[ -n $GALAXY_DATABASE_DIR_BACKUP ]]
+   then
+       export GALAXY_DATABASE_DIR=$GALAXY_DATABASE_DIR_BACKUP
+       unset GALAXY_DATABASE_DIR_BACKUP
+   else
+       unset GALAXY_DATABASE_DIR
+   fi
+   ```
+
 **Creating an Env. Variable (OSX):** 
 ```bash
 export GALAXY_DATABASE_DIR=<BASEPATH>/galaxy/database/
