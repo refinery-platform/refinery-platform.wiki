@@ -57,7 +57,7 @@ The resources are tagged, using tags that are in YAML files in the `aws-tags` di
 ## JSON file and application stack
 
 The name of the stack is `_refinery-volume-YYYYMMDDTMMHH_`. When it's created you will need its' volume ID. Available in either the stack's output, or in the EC2 volumes list.
-(If the RDS name is not `rds-refinery` or the RDS super user password is not `mypassword` then you can also put YAML entried for those in your `50local.yaml` file)
+(If the RDS name is not `rds-refinery` or the RDS super user password is not `mypassword` then you can also put YAML entries for those in your `50local.yaml` file)
 The name of the stack is `_refinery-web-YYYYMMDDTHHMM_`.
 
 The steps for creating the volume-stack and the web-stack create intermediate CloudFormation JSON files. These are available in `volume.json` and `web.json` if you want to inspect them. These JSON files are passed to the AWS CLI CloudFormation `aws cloudformation create-stack` command in order to create the stack.
