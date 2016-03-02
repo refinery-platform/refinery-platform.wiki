@@ -24,10 +24,17 @@ Create an EBS volume:
 ```shell
 make volume-stack
 ```
-In the `aws-config` directory, create a file called `50local.yaml` and add the ID of the EBS volume created above:
+In the `aws-config` directory, create a file called `50local.yaml` (you can use the `50local.yaml.template` as a template if you like). The `VOLUME` entry should be the ID of the EBS volume created above; the `ADMIN`, `DEFAULT_FROM_EMAIL`, and `SERVER_EMAIL` entries should be an e-mail address that the AWS account is allowed to send e-mail from:
+
 ```yaml
 VOLUME: volume-id
+ADMIN: "refinery-registration@example.org"
+DEFAULT_FROM_EMAIL: "refinery-registration@example.org"
+SERVER_EMAIL: "refinery-registration@example.org"
 ```
+
+(if the AWS account is not allowed to send e-mail then the server will start but actions that involve e-mail, like user registration, will fail)
+
 Start Refinery application stack (takes about 15 minutes to complete):
 ```shell
 make web-stack
@@ -36,7 +43,7 @@ At the moment, you have to find out the IP address of the EC2 instance that the 
 
 ## Summary
 
-The overall process is:
+The overall process is:```
 - Fetch Refinery software and dependencies
 - Configure Amazon AWS account
 - Generate AWS CloudFormation template (using `cfn-pyplates`)
