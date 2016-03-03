@@ -65,8 +65,8 @@ The following steps assume that you are in your Galaxy's root directory
 1. Log into your Galaxy instance with your admin user account and create an API Key in the _User_ menu. 
 
 ### Install Sample Tools and Workflows
-1. Copy `config/tool_sheds_conf.xml.sample` into `config/tool_sheds_conf.xml`
-2. Uncomment the test toolshed located in: `config/tool_sheds_conf.xml.sample`
+1. Uncomment the test toolshed located in: `config/tool_sheds_conf.xml.sample`
+2. Copy `config/tool_sheds_conf.xml.sample` into `config/tool_sheds_conf.xml`
 3. Open http://127.0.0.1:8080 with your web browser.
 4. Log in with your user and password.
 5. In the top menu bar click `Admin -> Search Tool Shed -> Galaxy test tool shed` <br>
