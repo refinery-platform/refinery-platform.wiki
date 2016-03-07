@@ -1,3 +1,12 @@
+**Content:**
+
+1. [Backup](#backup)
+2. [Restore](#restore)
+
+---
+
+**Note:**
+
 To ensure a full back up of one's Refinery instance, one must ensure that the following items are saved/copied elsewhere.
 
 * Local settings
