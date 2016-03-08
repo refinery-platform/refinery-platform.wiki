@@ -35,7 +35,7 @@ DEFAULT_FROM_EMAIL: "refinery-registration@example.org"
 SERVER_EMAIL: "refinery-registration@example.org"
 ```
 
-(if the AWS account is not allowed to send e-mail then the server will start but actions that involve e-mail, like user registration, will fail)
+(if the AWS account is not allowed to send e-mail then the server will start but actions that involve e-mail, like user registration, will fail. To fix this you will need to verify your e-mail address with SES, and move your account out of the SES sandbox)
 
 Start Refinery application stack (takes about 15 minutes to complete):
 ```shell
