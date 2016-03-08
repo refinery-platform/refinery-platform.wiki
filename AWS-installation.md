@@ -2,6 +2,7 @@
 Configure the following prerequisites in your AWS account:
 - EC2 key pair named `id_rsa`
 - Inbound access on ports 80 and 22 for the default security group
+- an admin e-mail address (for example, `refinery-registration@your-domain.org`) that is verified with SES. AWS has [instructions for verifying e-mail addresses](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses.html)
 
 Clone the code:
 ```shell
