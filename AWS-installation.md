@@ -45,7 +45,7 @@ At the moment, you have to find out the IP address of the EC2 instance that the 
 
 ## Summary
 
-The overall process is:```
+The overall process is:
 - Fetch Refinery software and dependencies
 - Configure Amazon AWS account
 - Generate AWS CloudFormation template (using `cfn-pyplates`)
