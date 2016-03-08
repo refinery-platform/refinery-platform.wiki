@@ -15,7 +15,7 @@ Refinery uses names of Massachusetts municipalities for milestones names. The or
 - ~~Nahant~~
 - ~~Oak Bluffs~~
 - ~~Palmer~~
-- Quincy
+- ~~Quincy~~
 - Randolph
 - Salem
 - Taunton
