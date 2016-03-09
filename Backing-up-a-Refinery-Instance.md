@@ -91,7 +91,9 @@ $ cd /vagrant
 $ ./restore.sh /vagrant/transfer/20000101.tar.gz
 ```
 
-**Note:** Do not rename the backup tarballs created by `backup.sh`, otherwise `restore.sh` will fail.
+**Notes:**
+ - Do not rename the backup's tarball created by `backup.sh`, otherwise `restore.sh` will fail.
+ - Make sure that all services are running properly; e.g. Solr and Neo4J.
 
 ### Local settings
 
