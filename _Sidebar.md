@@ -9,7 +9,7 @@
 * [Purging Galaxy Data](purging-galaxy-data)
 * [Batch Import ISA-Tabs](import-isatabs)
 * [Importing Ontologies and Annotations](Importing-ontologies-and-annotations)
-* [Backup Refinery](Backing-up-a-refinery-instance)
+* [Backup & Restore](Backing-up-a-refinery-instance)
 * [Manage Synonyms for Search](Manage-Synonyms-for-Search)
 
 **Development**
