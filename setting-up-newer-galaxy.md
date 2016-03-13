@@ -131,6 +131,18 @@ Description: admin account
 ```
 Check _Local Download_ and use the API key generated in the Galaxy instance for `<APIKEY>`.
 
+**Trouble shooting:** If you have problems importing workflows using `./manage import_workflows` because the importer doesn't seem to be able to connect to Galaxy then your gateway's address (i.e. ``) might be wrong. To find out what the actual address of your gate way is run `netstat -rn`. This will print something like this:
+
+```bash
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags   MSS Window  irtt Iface
+0.0.0.0         10.0.2.2        0.0.0.0         UG        0 0          0 eth0
+10.0.2.0        0.0.0.0         255.255.255.0   U         0 0          0 eth0
+192.168.50.0    0.0.0.0         255.255.255.0   U         0 0          0 eth1
+```
+
+Look for the entry with the destination `0.0.0.0` and copy the _Gateway_ address. Next you have to edit your galaxy_connector instance's base URL. For example `http://192.168.50.1:8080` --> `http://10.0.2.2:8080`.
+
 ### Annotate and Import Workflows into Refinery
 1. Now you are ready to import workflows into Refinery and execute them on data stored in the Refinery data repository. 
 1. You can either [annotate your own workflows](annotating-galaxy-workflows) or just [import the test workflows or other annotated workflows](importing-galaxy-workflows) for starters.
