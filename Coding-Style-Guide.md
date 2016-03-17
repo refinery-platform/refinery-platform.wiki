@@ -176,7 +176,7 @@ For code documentation, use [js doc] (http://usejsdoc.org/).
 * [JavaScript Standard Style](http://standardjs.com/)
 * [jQuery JavaScript Style Guide](http://contribute.jquery.org/style-guide/js/)
 * [Google JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml)
-* [AngularJS Style Guide](https://github.com/jkmarx/angularjs-style-guide)
+* [AngularJS Style Guide](https://mgechev.github.io/angularjs-style-guide/)
 * [idiomatic.js: Principles of Writing Consistent, Idiomatic JavaScript](https://github.com/rwaldron/idiomatic.js/)
 * [Pragmatic.js code style guidelines](https://github.com/madrobby/pragmatic.js)
 * [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
