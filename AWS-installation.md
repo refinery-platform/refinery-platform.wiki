@@ -10,10 +10,6 @@ Clone the code:
 git clone git@github.com:parklab/refinery-platform.git
 cd refinery-platform/deployment
 ```
-Create a Python 2.7 virtual environment (optional but recommended, assumes virtualenvwrapper is installed, for example in Ubuntu: `apt-get install virtualenvwrapper`):
-```shell
-$ mkvirtualenv -a $(pwd) refinery-deployment
-```
 Install the deployment tools:
 ```shell
 pip install -r requirements.txt
