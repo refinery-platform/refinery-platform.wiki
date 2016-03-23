@@ -21,6 +21,7 @@
 2. Create a PostgreSQL database for use with Galaxy:
 
    ```bash
+   $ createdb galaxy
    $ psql galaxy
    CREATE DATABASE galaxy;
    ```
