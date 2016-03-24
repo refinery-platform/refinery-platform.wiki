@@ -56,6 +56,8 @@ The following steps assume that you are in your Galaxy's root directory
 
 6. Locate `host`, uncomment the line and set `host = 0.0.0.0`.
 
+7. If the purging of histories is desired, locate `allow_user_dataset_purge` uncomment the line and set `allow_user_dataset_purge` = `True`
+
 ### Launch Galaxy and Create Account
 
 1. Call `./run.sh` in the root directory of the `galaxy` repository.
