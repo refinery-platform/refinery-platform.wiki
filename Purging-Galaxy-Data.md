@@ -1,3 +1,6 @@
+###__Refinery Setting for Purging Galaxy Data:__
+https://github.com/parklab/refinery-platform/wiki/setting-up-newer-galaxy/_edit#configure-refinery-settings
+
 ###Galaxy's official documentation on removing data:###
 * [Galaxy Wiki](https://wiki.galaxyproject.org/Admin/Config/Performance/Purge%20Histories%20and%20Datasets)
 
