@@ -33,6 +33,15 @@
    GRANT ALL PRIVILEGES ON DATABASE "galaxy" to galaxy;
    ```
 
+### Configure Refinery Settings
+
+As of commit: https://github.com/parklab/refinery-platform/commit/d9d6d81b8d834daff5763d9392fe6f85d2be0f25
+there is a setting: `REFINERY_GALAXY_ANALYSIS_CLEANUP` that allows you to specify how/when galaxy libraries, histories, and workflows should be deleted/purged.
+
+The default option is: `"ON_SUCCESS"` which will perform deletion upon a successful Analysis.
+
+Other available options are: `"ALWAYS"` and `"NEVER"`.
+
 ### Configure Galaxy Settings
 
 The following steps assume that you are in your Galaxy's root directory
