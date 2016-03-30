@@ -1,5 +1,5 @@
-> ### Note
-> These instructions have only been tested with Galaxy version 15.10
+> ### Note:
+> These instructions have been tested with Galaxy version 15.10 & 16.01
 
 ## Preparations
 
@@ -15,9 +15,11 @@
    git clone https://github.com/galaxyproject/galaxy
    git checkout release_16.01
    ```
-   > NOTE: If you would like to upgrade your galaxy to a newer release, simply `git checkout release_XX.XX` and then `sh manage_db.sh upgrade`
-
-   > NOTE: CloudMan currently (Mar 28, 2016) requires _release_16.01_. 
+   > ###Note: 
+   >
+   > To update an existing galaxy instance simply `git checkout release_XX.XX` and then `sh manage_db.sh upgrade`
+   >
+   > CloudMan currently (Mar 28, 2016) requires _release_16.01_. 
 
 2. Create a PostgreSQL database for use with Galaxy:
 
