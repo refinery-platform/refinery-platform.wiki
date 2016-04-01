@@ -54,21 +54,23 @@ The following steps assume that you are in your Galaxy's root directory
    ```bash
    $ mkdir tool-dependencies
    ```
-2. Copy the sample configs.
+1. Copy the sample configs.
 
   ```bash
   cp config/galaxy.ini.sample config/galaxy.ini
   ```
 
-3. Open `galaxy.ini` in a text editor.
+1. Open `galaxy.ini` in a text editor.
 
-4. Locate `database_connection`, uncomment the line and set `database_connection = postgres://galaxy:galaxy@localhost:5432/galaxy`.
+1. Locate `database_connection`, uncomment the line and set `database_connection = postgres://galaxy:galaxy@localhost:5432/galaxy`.
 
-5. Locate `tool_dependency_dir`, uncomment the line and set `tool_dependency_dir = <BASEPATH>/galaxy/tool-dependencies`, where `<BASEPATH>` is the absolute path to your `galaxy` directory.
+1. Locate `tool_dependency_dir`, uncomment the line and set `tool_dependency_dir = <BASEPATH>/galaxy/tool-dependencies`, where `<BASEPATH>` is the absolute path to your `galaxy` directory.
 
-6. Locate `host`, uncomment the line and set `host = 0.0.0.0`.
+1. Locate `host`, uncomment the line and set `host = 0.0.0.0`.
 
-7. If the purging of histories is desired, locate `allow_user_dataset_purge` uncomment the line and set `allow_user_dataset_purge` = `True`
+1. If the purging of histories is desired, locate `allow_user_dataset_purge` uncomment the line and set `allow_user_dataset_purge` = `True`
+
+1. Optional, to help with debugging job failures: `cleanup_job = onsuccess`
 
 ### Launch Galaxy and Create Account
 
