@@ -54,10 +54,11 @@ The following steps assume that you are in your Galaxy's root directory
    ```bash
    $ mkdir tool-dependencies
    ```
-1. Copy the sample configs.
+1. Copy the sample configs:
 
   ```bash
   cp config/galaxy.ini.sample config/galaxy.ini
+  cp config/tool_sheds_conf.xml.sample config/tool_sheds_conf.xml
   ```
 
 1. Open `galaxy.ini` in a text editor.
@@ -74,7 +75,7 @@ The following steps assume that you are in your Galaxy's root directory
 
 ### Launch Galaxy and Create Account
 
-1. Call `./run.sh` in the root directory of the `galaxy` repository.
+1. Run `sh run.sh` in the root directory of the `galaxy` repository.
 1. Go to `http://127.0.0.1:8080` and create a new Galaxy user account using `admin@example.com` as email address and `test123` as password.
 1. Go back to `galaxy.ini`, locate `admin_users`, uncomment the line and set `admin_users = admin@example.com`.
 1. Restart Galaxy.
