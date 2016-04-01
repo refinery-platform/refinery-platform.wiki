@@ -17,7 +17,7 @@ The description should be comprehensive and sufficient to allow another develope
 ### Bugs
 [How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html). A bug report should include the commit hash in which the problem was discovered as well as the following three sections: 
 - __Steps to reproduce__: detailed instructions on how to reproduce the problem.
-- __Observed behavior__: a description of the problem. If possible, __screenshots__ or relevant __log messages__ should be included. For Macs, [GifGrabber](https://itunes.apple.com/us/app/gifgrabber/id668208984?mt=12/) is a popular software to make gifs, which can be helpful in showing observations.
+- __Observed behavior__: a description of the problem. Relevant __log messages__ and/or __screenshots__ should be included (*do not use screenshots for text*: image content is not searchable). For Macs, [GifGrabber](https://itunes.apple.com/us/app/gifgrabber/id668208984?mt=12/) is a popular software to make gifs, which can be helpful in showing observations.
 - __Expected behavior__: a description of what should have happened. If the source of the problem is known or suspected this should be discussed as well.
 
 ### Features and Enhancements
