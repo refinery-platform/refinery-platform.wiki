@@ -13,6 +13,8 @@
   3. [PostgreSQL server crash](#postgresql-server-crash)
   4. [Re-associate a lost VM with Vagrant](#re-associate-a-lost-vm-with-vagrant)
 
+---
+
 # General
 
 #### Pip install fails on Mac OS X 10.10 because of missing ffi.h
