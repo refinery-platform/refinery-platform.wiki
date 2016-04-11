@@ -148,7 +148,7 @@ Description: admin account
 ```
 Check _Local Download_ and use the API key generated in the Galaxy instance for `<APIKEY>`.
 
-**Trouble shooting:** If you have problems importing workflows using `./manage import_workflows` because the importer doesn't seem to be able to connect to Galaxy then your gateway's address (i.e. ``) might be wrong. To find out what the actual address of your gate way is run `netstat -rn`. This will print something like this:
+**Trouble shooting:** If you have problems importing workflows using `./manage.py import_workflows` because the importer doesn't seem to be able to connect to Galaxy then your gateway's address (i.e. ``) might be wrong. To find out what the actual address of your gate way is run `netstat -rn`. This will print something like this:
 
 ```bash
 Kernel IP routing table
