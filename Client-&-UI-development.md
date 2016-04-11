@@ -57,6 +57,10 @@ Grunt is the main task runner for Refinery's front-end application.
    Helper tasks for `grunt test` and `grunt make`.
 6. `grunt watch`
    Watches UI source files and sends a reload event to the browser is something changed.
+7. `grunt lint:custom --files='<GLOB>'`
+   Lints custom files given the globbing, e.g. `grunt lint:custom --files='source/js/global/**/*.js'`
+8. `grunt esformatter --files='<GLOB>'`
+   Auto-formats files given the globbing, e.g. `grunt esformatter --files='source/js/global/**/*.js'`
 
 **grunt compile** is the main task, which does all the heavy lifting to get the front end application ready for production use. This includes copying files to the production directory, minifying and concatenating, including source map creation, as well as translating less to CSS and adding vendor prefixes. Before reporting bugs please make sure you ran this task.
 
@@ -65,6 +69,10 @@ Grunt is the main task runner for Refinery's front-end application.
 **grunt uglify:vendorAssets** is separated from _compile_ and _build_ as it uglifies third party files only and and needs to run just once before _compile_ and _build_.
 
 **grunt watch** is the reason for _grunt build_. This tasks is watching all source files and re-runs certain parts of _grunt build_ automatically when changes are being made and triggers a page reload.
+
+**grunt lint:custom** can be used to lint a subset of files. Can be handy for batch linting. **Note:** that `grunt eslint` lints everything!
+
+**grunt esformatter** can be used to format JS files in an automated fashion. Since format will be edited in-place it might be a good idea to not run this command on the whole source code at once.
 
 ## Grunt watch
 Run `fab vm conf:gdev` on the host, then `cd ui`, run `grunt watch`, point Chrome to [192.168.50.50:8000](http://192.168.50.50:8000/) and activate the [LiveReload plugin](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei). Now every time you make a change Chrome will automatically be reload by Grunt.
