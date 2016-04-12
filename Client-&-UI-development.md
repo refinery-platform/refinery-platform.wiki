@@ -70,7 +70,9 @@ Grunt is the main task runner for Refinery's front-end application.
 
 **grunt watch** is the reason for _grunt build_. This tasks is watching all source files and re-runs certain parts of _grunt build_ automatically when changes are being made and triggers a page reload.
 
-**grunt lint:custom** can be used to lint a subset of files. Can be handy for batch linting. **Note:** that `grunt eslint` lints everything!
+**grunt test --files='<GLOB>'** can be used to run Karma against a restricted number of tests. E.g. `grunt test --files='source/js/dashboard/**/*.spec.js'`
+
+**grunt eslint:custom** can be used to lint a subset of files. Can be handy for batch linting. **Note:** that `grunt eslint` lints everything!
 
 **grunt esformatter** can be used to format JS files in an automated fashion. Since format will be edited in-place it might be a good idea to not run this command on the whole source code at once.
 
