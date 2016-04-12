@@ -39,8 +39,9 @@ Example:
     """
 ```
 Please review the [documentation](http://django-rest-swagger.readthedocs.org/) for additional information.
+* [Swagger Editor](http://editor.swagger.io/)
+* [Booknds](http://www.booknds.com/) is a graphical Swagger 2.0 / OpenAPI editor to simplify your API documentation and design process
 
-[Booknds](http://www.booknds.com/) is a graphical Swagger 2.0 / OpenAPI editor to simplify your API documentation and design process.
 ---
 
 ## Django REST Framework Examples:
