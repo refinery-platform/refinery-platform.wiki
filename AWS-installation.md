@@ -18,15 +18,25 @@ Configure the AWS CLI with the Access Key ID, the Secret Access Key for the IAM 
 ```shell
 aws configure
 ```
-Spin up an RDS instance:
+Pick a name for your RDS instance. It must not have the same name as other RDS instances in the same account.
+
+Say this is **rds-refinery-**_user_
+
+Spin up an RDS instance with that name (change `rds-refinery-user` below):
 ```shell
-aws rds create-db-instance --db-instance-identifier rds-refinery --allocated-storage 5 --db-instance-class db.t2.small --engine postgres --master-username root --master-user-password mypassword --availability-zone us-east-1d --backup-retention-period 0 --port 5432 --no-multi-az --engine-version 9.3.10 --no-publicly-accessible --storage-type gp2 --copy-tags-to-snapshot
+aws rds create-db-instance --db-instance-identifier rds-refinery-user --allocated-storage 5 --db-instance-class db.t2.small --engine postgres --master-username root --master-user-password mypassword --availability-zone us-east-1d --backup-retention-period 0 --port 5432 --no-multi-az --engine-version 9.3.10 --no-publicly-accessible --storage-type gp2 --copy-tags-to-snapshot
 ```
 Create an EBS volume:
 ```shell
 make volume-stack
 ```
-In the `aws-config` directory, create a file called `50local.yaml` (you can use the `50local.yaml.template` as a template if you like). The `VOLUME` entry should be the ID of the EBS volume created above; the `ADMIN`, `DEFAULT_FROM_EMAIL`, and `SERVER_EMAIL` entries should be an e-mail address that the AWS account is allowed to send e-mail from:
+In the `aws-config` directory, create a file called `50local.yaml` (you can use the `50local.yaml.template` as a template if you like). You will need entries for `RDS_NAME`, `VOLUME`, `ADMIN`, `DEFAULT_FROM_EMAIL`, and `SERVER_EMAIL`.
+
+`RDS_NAME` should be the name of the RDS instance that you created above.
+
+The `VOLUME` entry should be the ID of the EBS volume created above.
+
+The `ADMIN`, `DEFAULT_FROM_EMAIL`, and `SERVER_EMAIL` entries should be an e-mail address that the AWS account is allowed to send e-mail from:
 
 ```yaml
 VOLUME: volume-id
@@ -37,11 +47,12 @@ SERVER_EMAIL: "refinery-registration@example.org"
 
 (if the AWS account is not allowed to send e-mail then the server will start but actions that involve e-mail, like user registration, will fail. To fix this you will need to verify your e-mail address with SES, and move your account out of the SES sandbox)
 
-When RDS instance and EBS volume are ready start Refinery application stack (takes 15-20 minutes to complete):
+When the RDS instance and EBS volume are ready start Refinery application stack (takes 15-20 minutes to complete):
 ```shell
 make web-stack
 ```
-At the moment, you have to find out the IP address of the EC2 instance that the stack creates (use the EC2 panel of the AWS web console), then use a web browser to connect to that IP address.
+
+You can, by hand, give your instance a stable IP address by creating an Elastic IP (AWS EC2 web console) and attaching it to the EC2 instance when the instance is up. Otherwise, you have to find out the IP address of the EC2 instance that the stack creates (use the EC2 panel of the AWS web console), then use a web browser to connect to that IP address.
 
 ## Summary
 
