@@ -32,6 +32,8 @@ make volume-stack
 ```
 In the `aws-config` directory, create a file called `50local.yaml` (you can use the `50local.yaml.template` as a template if you like). You will need entries for `RDS_NAME`, `VOLUME`, `ADMIN`, `DEFAULT_FROM_EMAIL`, and `SERVER_EMAIL`.
 
+It is highly recommended that you pick a password for the Django admin user (the default one is very easy to guess); you can run `bin/random-password` which will generate one and write it to the config file `aws-config/90generated-password.yaml`, or you can add an `ADMIN_PASSWORD` to the `50local.yaml` you are creating.
+
 `RDS_NAME` should be the name of the RDS instance that you created above.
 
 The `VOLUME` entry should be the ID of the EBS volume created above.
