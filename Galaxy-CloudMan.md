@@ -17,6 +17,9 @@
 1. Add worker nodes (Number of nodes to start: `1`, Type of underlying instance(s): `Compute optimized 8xLarge`) or configure autoscaling (Minimum number of nodes to maintain: `1`, Maximum number of nodes to maintain: `1`, Type of Nodes(s): `Compute optimized 8xLarge`)
 1. Get the private IP address of the master node from the AWS console and use it to [Configure Refinery for Your Galaxy Instance](https://github.com/parklab/refinery-platform/wiki/setting-up-newer-galaxy#configure-refinery-for-your-galaxy-instance) on AWS to avoid data egress charges.
 
+## Termination
+In the CloudMan Console: click on _Shut down..._ then click on _Yes, shut down_ to confirm.
+
 ## Reference
 1. [Cloning a shared cluster](https://wiki.galaxyproject.org/CloudMan/Sharing#Cloning_a_shared_cluster)
 1. [Start your cluster](https://wiki.galaxyproject.org/CloudMan/GettingStarted#Step_1:_Start_your_cluster)
