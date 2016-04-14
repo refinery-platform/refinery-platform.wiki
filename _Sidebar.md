@@ -4,6 +4,7 @@
 * [Operations](operations)
 * [Setting Up Galaxy](setting-up-galaxy)
 * [Setting Up Newer Galaxy v15.10+](setting-up-newer-galaxy)
+* [Galaxy CloudMan](Galaxy-CloudMan)
 * [Annotating Galaxy Workflows](annotating-galaxy-workflows)
 * [Importing Galaxy Workflows](importing-galaxy-workflows)
 * [Purging Galaxy Data](purging-galaxy-data)
