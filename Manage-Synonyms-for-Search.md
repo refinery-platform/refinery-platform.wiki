@@ -4,14 +4,15 @@
 
 **Content:**
 
-1. [Enable Synonym Search](#1-enable-synonym-search)
-2. [Add, Update or Remove Synonyms](#2-add-update-or-remove-synonyms)
+1. [Install a Synonym Analyzer](#1-install-a-synonym-analyzer)
+2. [Enable Synonym Search](#2-enable-synonym-search)
+3. [Add, Update or Remove Synonyms](#3-add-update-or-remove-synonyms)
 
 ---
 
-### 1. Enable Synonym Search
+### 1. Install a Synonym Analyzer
 
-> For the sake of completeness this section still remains but you can safely ignore it because the synonym analyzer is installed by default in `/solr/lib/`. Don't waste your precious time and jump right to [Add, Update or Remove Synonyms](#2-add-update-or-remove-synonyms)! Cheers.
+> For the sake of completeness this section still remains but you can safely ignore it because the synonym analyzer is installed by default in `/solr/lib/`. Don't waste your precious time and jump right to [Enable Synonym Search](#2-enable-synonym-search)! Cheers.
 
 In order to enable searching across synonyms, a custom query analyzer needs to be installed. At the moment only [Nolan Lawson's synonym query analyzer](https://github.com/healthonnet/hon-lucene-synonyms) is supported. Follow the steps to install it.
 
@@ -53,7 +54,15 @@ In case you got annoyed by finding to many great search results, you can remove 
 
 **Note:** Nolan will be very sad. 😢
 
-### 2. Add, Update or Remove Synonyms
+### 2. Enable Synonym Search
+
+Enable or disable the synonym search like so:
+
+1. Start Vagrant, _ssh_ into the VM, _workon_ refinery-deployment, and enable synonym search by setting `SOLR_SYNONYMS` to `true` in your `config/config.json`.
+
+   **Pro-Tipp:** You need to restart runserver and Apache for the changed to take effect.
+
+### 3. Add, Update or Remove Synonyms
 
 1. Prepare a text file with synonyms in a format compatible with Solr.
 
