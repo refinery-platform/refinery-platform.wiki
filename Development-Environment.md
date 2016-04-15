@@ -18,6 +18,19 @@ $ workon refinery-deployment
 $ pre-commit install
 ```
 
+### Update
+
+When you change `.pre-commit-config.yaml` then you have to manually update _pre-commit_. Unfortunately there's no update command that just works. You have to manually uninstall, clean, and install the hook again.
+
+```bash
+$ workon refinery-deployment
+$ pre-commit uninstall
+$ pre-commit clean
+$ pre-commit install
+```
+
+**Note:** Do **not** run `pre-commit autoupdate`! This will edit `.pre-commit-config.yaml` and overwrite all version with the very latest commit hash of git, which I think (Fritz) is dangerous because the last commit might not be a stable release.
+
 ### Configuration
 
 The hooks themselves are configured in `.pre-commit-config.yaml`. For more information visit http://pre-commit.com/.
