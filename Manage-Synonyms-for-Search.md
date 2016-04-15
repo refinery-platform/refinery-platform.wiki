@@ -11,6 +11,8 @@
 
 ### 1. Enable Synonym Search
 
+> For the sake of completeness this section still remains but you can safely ignore it because the synonym analyzer is installed by default in `/solr/lib/`. Don't waste your precious time and jump right to [Add, Update or Remove Synonyms](#2-add-update-or-remove-synonyms)! Cheers.
+
 In order to enable searching across synonyms, a custom query analyzer needs to be installed. At the moment only [Nolan Lawson's synonym query analyzer](https://github.com/healthonnet/hon-lucene-synonyms) is supported. Follow the steps to install it.
 
 1. Get the source code and compile it on a unix system:
