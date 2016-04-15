@@ -32,7 +32,7 @@
 1. Get the private IP address of the master node from the AWS console and use it to [Configure Refinery for Your Galaxy Instance](https://github.com/parklab/refinery-platform/wiki/setting-up-newer-galaxy#configure-refinery-for-your-galaxy-instance) on AWS to avoid data egress charges.
 
 ## Termination
-In the CloudMan Console: click on _Shut down..._ then click on _Yes, shut down_ to confirm. The EC2 instances will be terminated but data will remain to allow relaunching.
+In the CloudMan Console: click on _Shut down..._ then click on _Yes, shut down_ to confirm. The EC2 instances will be terminated but data will remain to allow relaunching (unless you select the option to delete the cluster).
 
 ## Reference
 1. [Cloning a shared cluster](https://wiki.galaxyproject.org/CloudMan/Sharing#Cloning_a_shared_cluster)
