@@ -1,3 +1,5 @@
+Galaxy release 15.10 (AMI 15.12)
+
 ## Deployment
 
 ### Creating a new cluster
