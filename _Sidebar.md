@@ -27,6 +27,7 @@
 * [Resources](developer-resources)
 * [AWS](AWS)
 * [AWS Installation](AWS-installation)
+* [Galaxy tool development](Galaxy-tool-development)
 
 **[Testing](Testing)**
 * [Server-side testing](Server-side-testing)
