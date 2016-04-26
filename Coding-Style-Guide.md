@@ -40,7 +40,6 @@
  10. Keep development, staging, and production as similar as possible
  11. Treat logs as event streams
  12. Run admin/management tasks as one-off processes
-
 * File structure (Django and JavaScript)
  * organize by feature
  * keep tests with features
@@ -172,6 +171,10 @@ For code documentation, use [js doc] (http://usejsdoc.org/).
 * Issues describing bugs or enhancements should contain the following sections: __Steps to reproduce__, __Observed results__, __Expected results__. 
 * [[Codenames for regular milestones|milestone-codenames]] are named after Massachusetts municipalities in lexicographical ordering, using one name per letter (if available) per cycle: `A1, B1, C1, ..., Y1, Z1, A2, B2, C2, ..., Y2, Z2, A3, B3, C3, ...`.
 
+# Miscellaneous
+* Use [IANA-managed Reserved Domains](http://www.iana.org/domains/reserved) in documentation and tests (`example.com` and `example.org`).
+* Use [RFC 5737](https://tools.ietf.org/html/rfc5737) IP addresses in documentation and tests (`192.0.2.0/24 (TEST-NET-1)`, `198.51.100.0/24 (TEST-NET-2)`, and `203.0.113.0/24 (TEST-NET-3)`).
+
 # References
 * [U.S. Digital Services Playbook](https://playbook.cio.gov/)
 * [18F Guides](https://pages.18f.gov/guides/)
@@ -187,3 +190,4 @@ For code documentation, use [js doc] (http://usejsdoc.org/).
 * [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
 * [Node.js Style Guide](https://github.com/felixge/node-style-guide)
 * [Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html)
+* [Domains and IP Addresses Reserved for Documentation – and Why You Should Use Them](https://blog.pivotal.io/pivotal-cloud-foundry/products/domains-and-ip-addresses-reserved-for-documentation-and-why-you-should-use-them)
