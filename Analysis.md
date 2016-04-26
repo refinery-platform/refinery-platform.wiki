@@ -22,6 +22,11 @@ https://drive.google.com/drive/folders/0B0k9NINSuqHPa1N1bEZLVzRYUzA
 
 ### Distribution repos
 * https://testtoolshed.g2.bx.psu.edu/view/refinery-platform
+  * [Refinery test workflow](https://testtoolshed.g2.bx.psu.edu/view/refinery-platform/refinery_test_workflows) (will install the Refinery test tools automatically)
 * https://toolshed.g2.bx.psu.edu/view/refinery-platform
+  * [FastQC workflow](https://toolshed.g2.bx.psu.edu/view/stemcellcommons/fastqc_workflow) (will install the FastQC tool automatically)
 * https://testtoolshed.g2.bx.psu.edu/view/stemcellcommons
 * https://toolshed.g2.bx.psu.edu/view/stemcellcommons
+
+### Notes
+All workflows have appropriate annotations for import into Refinery.
