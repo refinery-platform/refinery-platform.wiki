@@ -36,7 +36,7 @@ It is highly recommended that you pick a password for the Django admin user (the
 
 `RDS_NAME` should be the name of the RDS instance that you created above.
 
-The `VOLUME` entry should be the ID of the EBS volume created above.
+The `VOLUME` entry should be the ID of the EBS volume created above, which needs to be obtained from the AWS EC2 console.
 
 The `ADMIN`, `DEFAULT_FROM_EMAIL`, and `SERVER_EMAIL` entries should be an e-mail address that the AWS account is allowed to send e-mail from:
 
