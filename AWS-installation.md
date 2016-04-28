@@ -14,7 +14,7 @@ Install the deployment tools:
 ```shell
 pip install -r requirements.txt
 ```
-Configure the AWS CLI with the Access Key ID, the Secret Access Key for the IAM account that you are going to use to create the stack (enter `us-east-1` for the region):
+[Install the AWS CLI as per AWS instructions](http://docs.aws.amazon.com/cli/latest/userguide/installing.html). Configure the AWS CLI with the Access Key ID, the Secret Access Key for the IAM account that you are going to use to create the stack (enter `us-east-1` for the region):
 ```shell
 aws configure
 ```
