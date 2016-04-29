@@ -40,7 +40,6 @@ Run (in that order):
 ```
 grunt make
 ```
-
 #### Empty facets
 
 If you see unrelated and empty facets and you've run `vagrant destroy` at some point then you need to rebuild Solr's node index:
@@ -48,6 +47,12 @@ If you see unrelated and empty facets and you've run `vagrant destroy` at some p
 ```
 ./manage.py rebuild_index --using=data_set_manager --batch-size=25
 ```
+
+#### Can't search for Datasets
+
+If you are unable to search for datasets on the dashboard then you need to rebuild Solr's node index:
+
+https://github.com/parklab/refinery-platform/wiki/Solr-development#updating-indexes
 
 #### WorkerLost where are you and how can I get rid of pending tasks?
 
