@@ -8,7 +8,7 @@
 
 ## Dashboard
 * Dataset search
-* Dataset - collapse / expand preview, i.e. double right pointing angle button
+* Dataset - collapse / expand preview
 * Dataset, analyses and workflows filter
 * Links
   1. Add dataset
