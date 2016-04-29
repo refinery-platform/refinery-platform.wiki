@@ -138,6 +138,9 @@ export GALAXY_DATABASE_DIR=<BASEPATH>/galaxy/database/
 ## Configure Refinery and Import Workflows
 
 ### Configure Refinery for Your Galaxy Instance
+
+> NOTE: You will not need the port `8080` as shown in these instructions if you are configuring this for a cloudman instance. Simply `http://<master_node_private_ip>` will suffice 
+
 1. Log into the Refinery Admin interface and create a new `Instance` in the `galaxy_connector` app:
 ```
 Base URL: http://192.168.50.1:8080
