@@ -13,6 +13,7 @@ https://drive.google.com/drive/folders/0B0k9NINSuqHPa1N1bEZLVzRYUzA
 * [Genome-wide maps of chromatin state in pluripotent and lineage-committed cells](http://stemcellcommons.org/node/12373) (mm10)
 
 ### RNA-Seq
+[RNA-seq HL60](http://stemcellcommons.org/node/13293)
 
 ## Galaxy tools and workflows
 
