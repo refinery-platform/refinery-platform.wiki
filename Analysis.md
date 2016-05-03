@@ -7,9 +7,10 @@ https://drive.google.com/drive/folders/0B0k9NINSuqHPa1N1bEZLVzRYUzA
 * PCBC? - tabular
 
 ### Chip-Seq
-* Small mm9 data set
-* Subsampled
-* [Genome-wide maps of binding sites of Nanog-like and Mxtx2 in blastula stage zebrafish embryos](http://stemcellcommons.org/node/13880)
+* Small mm9 data set (chr19)
+* Human (subsampled)
+* [Genome-wide maps of binding sites of Nanog-like and Mxtx2 in blastula stage zebrafish embryos](http://stemcellcommons.org/node/13880) (danRer7)
+* [Genome-wide maps of chromatin state in pluripotent and lineage-committed cells](http://stemcellcommons.org/node/12373) (mm10)
 
 ### RNA-Seq
 
