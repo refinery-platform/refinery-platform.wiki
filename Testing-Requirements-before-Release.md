@@ -72,6 +72,9 @@
   1. Member links
 * Pending Invitations
 
+### Email notifications
+Make sure email notifications go out when running on AWS
+
 ### Statistics
 Info display correctly
 
