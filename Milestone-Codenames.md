@@ -17,8 +17,8 @@ Refinery uses names of Massachusetts municipalities for milestones names. The or
 - ~~Palmer~~
 - ~~Quincy~~
 - ~~Randolph~~
-- Salem
-- Taunton
+- ~~Salem~~
+- ~~Taunton~~
 - Upton
 - Wakefield
 - Yarmouth
