@@ -36,7 +36,7 @@ Galaxy release 16.01 (AMI 16.03)
 
 ### Notes
 * **Do not start analyses** until at least one worker node becomes available (otherwise jobs will fail)
-* Reduce the minimum number of workers to `0` after at least one worker node becomes available (doing so from the start will result in failed jobs due to a [bug in CloudMan](https://github.com/galaxyproject/cloudman/issues/49))
+* Setting the minimum number of workers to `0` results in failed jobs due to a [bug in CloudMan](https://github.com/galaxyproject/cloudman/issues/49)
 
 ## Termination
 In the CloudMan Console: click on _Shut down..._ then click on _Yes, shut down_ to confirm. The EC2 instances will be terminated but data will remain to allow relaunching (unless you select the option to delete the cluster).
