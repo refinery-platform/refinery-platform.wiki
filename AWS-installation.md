@@ -18,30 +18,27 @@ pip install -r requirements.txt
 ```shell
 aws configure
 ```
-Pick a name for your RDS instance. It must not have the same name as other RDS instances in the same account.
 
-Say this is **rds-refinery-**_user_
+Check that you're AWS credentials are configured properly.
+Try running the command:
 
-Spin up an RDS instance with that name (change `rds-refinery-user` below):
-```shell
-aws rds create-db-instance --db-instance-identifier rds-refinery-user --allocated-storage 5 --db-instance-class db.t2.small --engine postgres --master-username root --master-user-password mypassword --availability-zone us-east-1d --backup-retention-period 0 --port 5432 --no-multi-az --engine-version 9.3.10 --no-publicly-accessible --storage-type gp2 --copy-tags-to-snapshot
 ```
-Create an EBS volume:
-```shell
-make volume-stack
+aws ec2 describe-regions
 ```
-In the `aws-config` directory, create a file called `50local.yaml` (you can use the `50local.yaml.template` as a template if you like). You will need entries for `RDS_NAME`, `VOLUME`, `ADMIN`, `DEFAULT_FROM_EMAIL`, and `SERVER_EMAIL`.
+
+you should see JSON output that describes the available regions.
+
+In the `aws-config` directory, create a file called `50local.yaml` (you can use the `50local.yaml.template` as a template if you like).
+You will need entries for `ADMIN`, `DEFAULT_FROM_EMAIL`, and `SERVER_EMAIL`.
+
+If you have existing RDS and EBS snapshots (from a previous launch of the refinery stack) then you can add entries for `RDS_SNAPSHOT` and `DATA_SNAPSHOT`.
+If those entries are not supplied, then an RDS and an EBS will be created from scratch.
 
 It is highly recommended that you pick a password for the Django admin user (the default one is very easy to guess); you can run `bin/random-password` which will generate one and write it to the config file `aws-config/90generated-password.yaml`, or you can add an `ADMIN_PASSWORD` entry to the `50local.yaml` you are creating.
-
-`RDS_NAME` should be the name of the RDS instance that you created above.
-
-The `VOLUME` entry should be the ID of the EBS volume created above, which needs to be obtained from the AWS EC2 console.
 
 The `ADMIN`, `DEFAULT_FROM_EMAIL`, and `SERVER_EMAIL` entries should be an e-mail address that the AWS account is allowed to send e-mail from:
 
 ```yaml
-VOLUME: volume-id
 ADMIN: "refinery-registration@example.org"
 DEFAULT_FROM_EMAIL: "refinery-registration@example.org"
 SERVER_EMAIL: "refinery-registration@example.org"
@@ -49,12 +46,25 @@ SERVER_EMAIL: "refinery-registration@example.org"
 
 (if the AWS account is not allowed to send e-mail then the server will start but actions that involve e-mail, like user registration, will fail. To fix this you will need to verify your e-mail address with SES, and move your account out of the SES sandbox)
 
-When the RDS instance and EBS volume are ready start Refinery application stack (takes 15-20 minutes to complete):
+Launch the stack:
 ```shell
 make web-stack
 ```
 
-You can, by hand, give your instance a stable IP address by creating an Elastic IP (AWS EC2 web console) and attaching it to the EC2 instance when the instance is up. Otherwise, you have to find out the IP address of the EC2 instance that the stack creates (use the EC2 panel of the AWS web console), then use a web browser to connect to that IP address.
+If you have multiple stacks in the same AWS account, it will be useful to note how you can refer to this stack again (for example, to delete it).
+Each stack has a unique and very long identifier, which is output by the `create-stack` command;
+each stack has a unique name which is `refinery-web-ISO8601DATETIME`;
+the stack can be tagged (this isn't done automatically yet).
+
+The stack generally will not have a predictable or stable IP address.
+
+You can, by hand, give your instance a stable IP address by creating an Elastic IP (AWS EC2 web console) and attaching it to the EC2 instance when the instance is up.
+Otherwise, you have to find out the IP address of the EC2 instance that the stack creates (use the EC2 panel of the AWS web console), then use a web browser to connect to that IP address.
+
+If you use an Elastic IP then you can create a DNS (A) record to give the stack a proper name (eg, drj.genometranslationcommons.org).
+
+The configuration of the stack is recorded in a single JSON file and this is stored in an S3 bucket;
+a fresh S3 object is created to store the configuration and its location is output.
 
 ## Summary
 
