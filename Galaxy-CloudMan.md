@@ -31,8 +31,12 @@ Galaxy release 16.01 (AMI 16.03)
 1. Click _Create a cluster_ button
 
 ## Configuration
-1. Add worker nodes (Number of nodes to start: `1`, Type of underlying instance(s): `Compute optimized 8xLarge`) or configure autoscaling (Minimum number of nodes to maintain: `1`, Maximum number of nodes to maintain: `1`, Type of Nodes(s): `Compute optimized 8xLarge`)
+1. Configure autoscaling (Minimum number of worker nodes to maintain: `1`, Maximum number of nodes to maintain: `2`, Type of Nodes(s): `Custom instance type`: `c4.4xlarge`).
 1. Get the private IP address of the master node from the AWS console and use it to [Configure Refinery for Your Galaxy Instance](https://github.com/parklab/refinery-platform/wiki/setting-up-newer-galaxy#configure-refinery-for-your-galaxy-instance) on AWS to avoid data egress charges.
+
+### Notes
+* **Do not start analyses** until at least one worker node becomes available (otherwise jobs will fail)
+* Reduce the minimum number of workers to `0` after at least one worker node becomes available (doing so from the start will result in failed jobs due to a [bug in CloudMan](https://github.com/galaxyproject/cloudman/issues/49))
 
 ## Termination
 In the CloudMan Console: click on _Shut down..._ then click on _Yes, shut down_ to confirm. The EC2 instances will be terminated but data will remain to allow relaunching (unless you select the option to delete the cluster).
