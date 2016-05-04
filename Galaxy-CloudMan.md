@@ -1,4 +1,4 @@
-Galaxy release 15.10 (AMI 15.12)
+Galaxy release 16.01 (AMI 16.03)
 
 ## Deployment
 
@@ -11,8 +11,9 @@ Galaxy release 15.10 (AMI 15.12)
   * Password (for access to CloudMan Admin Console)
   * Cluster type - _Do not set cluster type now_
   * Show advanced startup options:
+    * EBS-optimized: _select_
     * Key pair - _click to fetch_ (select your SSH key pair)
-    * Shared cluster string: `cm-c6d42a39947226f4727ed6a9c1c1d1fc/shared/2016-04-14--20-12`
+    * Shared cluster string: `cm-5d6fda0861ed861f28be20fb4650f576/shared/2016-05-03--19-39`
 1. Click _Create a cluster_ button
 1. On the next screen click the IP address to access the cluster when it becomes available
 1. In the new window or tab, log in with the username `ubuntu` and the password you have selected previously
@@ -32,7 +33,6 @@ Galaxy release 15.10 (AMI 15.12)
 ## Configuration
 1. Add worker nodes (Number of nodes to start: `1`, Type of underlying instance(s): `Compute optimized 8xLarge`) or configure autoscaling (Minimum number of nodes to maintain: `1`, Maximum number of nodes to maintain: `1`, Type of Nodes(s): `Compute optimized 8xLarge`)
 1. Get the private IP address of the master node from the AWS console and use it to [Configure Refinery for Your Galaxy Instance](https://github.com/parklab/refinery-platform/wiki/setting-up-newer-galaxy#configure-refinery-for-your-galaxy-instance) on AWS to avoid data egress charges.
-
 
 ## Termination
 In the CloudMan Console: click on _Shut down..._ then click on _Yes, shut down_ to confirm. The EC2 instances will be terminated but data will remain to allow relaunching (unless you select the option to delete the cluster).
