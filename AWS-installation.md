@@ -1,6 +1,6 @@
 ## Quick start
 Configure the following prerequisites in your AWS account:
-- EC2 key pair named `id_rsa`
+- EC2 key pair (by default named `id_rsa`)
 - Inbound access on ports 80 and 22 for the default security group
 - an admin e-mail address (for example, `refinery-registration@your-domain.org`) that is verified with SES. AWS has [instructions for verifying e-mail addresses](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses.html)
 - (in order to send registration emails) [move your account out of the SES sandbox](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/request-production-access.html)
@@ -61,7 +61,7 @@ The stack generally will not have a predictable or stable IP address.
 You can, by hand, give your instance a stable IP address by creating an Elastic IP (AWS EC2 web console) and attaching it to the EC2 instance when the instance is up.
 Otherwise, you have to find out the IP address of the EC2 instance that the stack creates (use the EC2 panel of the AWS web console), then use a web browser to connect to that IP address.
 
-If you use an Elastic IP then you can create a DNS (A) record to give the stack a proper name (eg, drj.genometranslationcommons.org).
+If you use an Elastic IP then you can create a DNS (A) record to give the stack a proper name (eg, myinstance.example.org).
 
 The configuration of the stack is recorded in a single JSON file and this is stored in an S3 bucket;
 a fresh S3 object is created to store the configuration and its location is output.
@@ -81,7 +81,7 @@ This are available in `web.json` if you want to inspect them.
 This JSON files are passed to the AWS CLI CloudFormation `aws cloudformation create-stack` command in
 order to create the stack.
 
-## Stopping or Deleting a stack
+## Stopping or Deleting a Stack
 
 Deleting a stack will still consume AWS resources because of the way we have configured the stack (see below).
 
@@ -94,7 +94,7 @@ aws cloudformation delete-stack --stack-name StackNameHere
 (`aws cloudformation describe-stacks` will show all the stacks in the AWS account)
 
 The `DeletionPolicy` applied to the stack means that before the RDS and the data volume EBS are destroyed, snapshots are taken.
-These snapshots persist forever and will be charged to your AWS bill.
+__These snapshots persist forever and will be charged to your AWS bill.__
 
 These snapshots can be used to "reanimate" the stack with the data in the same state that it was when the stack was destroyed.
 To do that, supply the `RDS_SNAPSHOT` and `DATA_SNAPSHOT` identifiers in the `aws-config/` files (mentioned in the quick start above).
