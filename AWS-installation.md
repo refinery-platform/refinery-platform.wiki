@@ -83,7 +83,7 @@ order to create the stack.
 
 ## Stopping or Deleting a stack
 
-Deleting a stack will still consume AWS resources because of the way we have configured the stack (see below)
+Deleting a stack will still consume AWS resources because of the way we have configured the stack (see below).
 
 Stacks aren't really stopped, they're deleted.
 You can either use the AWS Web Console (click the cube in top left, then "Cloud Formation"), or the command line tools:
@@ -94,12 +94,16 @@ aws cloudformation delete-stack --stack-name StackNameHere
 (`aws cloudformation describe-stacks` will show all the stacks in the AWS account)
 
 The `DeletionPolicy` applied to the stack means that before the RDS and the data volume EBS are destroyed, snapshots are taken.
+These snapshots persist forever and will be charged to your AWS bill.
+
 These snapshots can be used to "reanimate" the stack with the data in the same state that it was when the stack was destroyed.
 To do that, supply the `RDS_SNAPSHOT` and `DATA_SNAPSHOT` identifiers in the `aws-config/` files (mentioned in the quick start above).
 The RDS snapshot and EBS snapshot are taken automatically by the cloudformation system and
 not given very helpful names.
 Hopefully you can work out which ones you need from the snapshot section of the RDS and EC2 Web panels
 (they should be tagged).
+
+If you do not need the data then you do not need the snapshots and you should delete them to avoid being billed for them.
 
 If you used the previous iteration of the cloudformation stack system for refinery, then you will have a separate EBS volume and RDS instance.
 You can snapshot those and then supply the snapshot ids (as `RDS_SNAPSHOT` and `DATA_SNAPSHOT`).
