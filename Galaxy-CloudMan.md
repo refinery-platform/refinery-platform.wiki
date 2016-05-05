@@ -37,6 +37,7 @@ Galaxy release 16.01 (AMI 16.03)
 ### Notes
 * **Do not start analyses** until at least one worker node becomes available (otherwise jobs will fail)
 * Setting the minimum number of workers to `0` results in failed jobs due to a [bug in CloudMan](https://github.com/galaxyproject/cloudman/issues/49)
+* If you are cloning an existing shared cluster, the storage blocks on the Galaxy FS volume are restored from a snapshot and must be [initialized](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html) (pulled down from Amazon S3 and written to the volume). This can cause a significant IO performance drop when you start using the cluster for the first time. You can use the `dd` utility to read from all of the blocks on a volume: `sudo dd if=/dev/xvdf of=/dev/null bs=1M` where `/dev/xvdf` should be the Galaxy FS volume. This process could take a few hours to complete.
 
 ## Termination
 In the CloudMan Console: click on _Shut down..._ then click on _Yes, shut down_ to confirm. The EC2 instances will be terminated but data will remain to allow relaunching (unless you select the option to delete the cluster).
