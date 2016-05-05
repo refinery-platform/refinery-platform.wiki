@@ -1,4 +1,5 @@
 ## Data and metadata
+http://data.cloud.refinery-platform.org/ - Refinery sample data store on S3
 https://drive.google.com/drive/folders/0B0k9NINSuqHPa1N1bEZLVzRYUzA
 
 ### Testing
