@@ -66,35 +66,24 @@ If you use an Elastic IP then you can create a DNS (A) record to give the stack 
 The configuration of the stack is recorded in a single JSON file and this is stored in an S3 bucket;
 a fresh S3 object is created to store the configuration and its location is output.
 
-## Summary
-
-The overall process is:
-- Fetch Refinery software and dependencies
-- Configure Amazon AWS account
-- Generate AWS CloudFormation template (using `cfn-pyplates`)
-- Create CloudFormation stack
-
-## AWS account requirements
-
-You will need to already have an AWS account, and know a bit about how to use it:
-- how to add an EC2 key pair to the account
-- how to find and configure the default security group to allow HTTP connection
-- how to create an IAM account with its own Access Key ID and Secret Access Key
-- how to configure an RDS instance
-
 ## AWS Tags
+
+Tags can be used for anything, but are often used for separate billing cost-centers.
 
 The resources are tagged, using tags that are in YAML files in the `aws-tags` directory. All the YAML files in this directory are used for tags. You can add more YAML files into the `aws-tags` directory to add your own tags.
 
 ## JSON file and application stack
 
-The name of the stack is `_refinery-volume-YYYYMMDDTMMHH_`. When it's created you will need its' volume ID. Available in either the stack's output, or in the EC2 volumes list.
-(If the RDS name is not `rds-refinery` or the RDS super user password is not `mypassword` then you can also put YAML entries for those in your `50local.yaml` file)
-The name of the stack is `_refinery-web-YYYYMMDDTHHMM_`.
+The name of the stack that is created is `_refinery-web-YYYYMMDDTMMHH_`.
 
-The steps for creating the volume-stack and the web-stack create intermediate CloudFormation JSON files. These are available in `volume.json` and `web.json` if you want to inspect them. These JSON files are passed to the AWS CLI CloudFormation `aws cloudformation create-stack` command in order to create the stack.
+The steps for creating the stack create intermediate CloudFormation JSON files.
+This are available in `web.json` if you want to inspect them.
+This JSON files are passed to the AWS CLI CloudFormation `aws cloudformation create-stack` command in
+order to create the stack.
 
 ## Stopping or Deleting a stack
+
+Deleting a stack will still consume AWS resources because of the way we have configured the stack (see below)
 
 Stacks aren't really stopped, they're deleted.
 You can either use the AWS Web Console (click the cube in top left, then "Cloud Formation"), or the command line tools:
@@ -103,3 +92,22 @@ You can either use the AWS Web Console (click the cube in top left, then "Cloud 
 aws cloudformation delete-stack --stack-name StackNameHere
 ```
 (`aws cloudformation describe-stacks` will show all the stacks in the AWS account)
+
+The `DeletionPolicy` applied to the stack means that before the RDS and the data volume EBS are destroyed, snapshots are taken.
+These snapshots can be used to "reanimate" the stack with the data in the same state that it was when the stack was destroyed.
+To do that, supply the `RDS_SNAPSHOT` and `DATA_SNAPSHOT` identifiers in the `aws-config/` files (mentioned in the quick start above).
+The RDS snapshot and EBS snapshot are taken automatically by the cloudformation system and
+not given very helpful names.
+Hopefully you can work out which ones you need from the snapshot section of the RDS and EC2 Web panels
+(they should be tagged).
+
+If you used the previous iteration of the cloudformation stack system for refinery, then you will have a separate EBS volume and RDS instance.
+You can snapshot those and then supply the snapshot ids (as `RDS_SNAPSHOT` and `DATA_SNAPSHOT`).
+
+To snapshot from the CLI (deliberate syntax error because you must supply the snapshot identifier):
+
+```
+aws rds create-db-snapshot --db-instance-identifier rds-refinery --db-snapshot-identifier
+```
+
+(there are similar commands for snapshotting an EBS, but the only time I (drj) did it, I used the Web UI)
