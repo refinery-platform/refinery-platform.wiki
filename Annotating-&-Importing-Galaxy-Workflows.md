@@ -1,4 +1,4 @@
-To [_import a Galaxy workflow_](https://github.com/parklab/refinery-platform/wiki/Annotating-Galaxy-Workflows/_edit#importing-galaxy-workflows) into Refinery, you first have to annotate the workflow. The amount of annotation required is minimal and you can conveniently add the annotation for the workflow in the Galaxy workflow editor.
+To [_import a Galaxy workflow_](https://github.com/parklab/refinery-platform/wiki/Annotating-&-Importing-Galaxy-Workflows#importing-galaxy-workflows) into Refinery, you first have to annotate the workflow. The amount of annotation required is minimal and you can conveniently add the annotation for the workflow in the Galaxy workflow editor.
 
 In a nutshell, you have to provide simple Python dictionaries (see examples below if you are not familiar with Python) in the “annotation” text fields for the workflow and corresponding tools. These fields can be found on the right side of the workflow editor.
 
