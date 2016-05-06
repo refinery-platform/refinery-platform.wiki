@@ -73,4 +73,4 @@ Check _Local Download_ and use the API key generated in the Galaxy instance for 
 
 ### Annotate and Import Workflows into Refinery
 1. Now you are ready to import workflows into Refinery and execute them on data stored in the Refinery data repository. 
-1. You will need to [Annotate or Import your own workflows](https://github.com/parklab/refinery-platform/wiki/Annotating-&-Importing-Galaxy-Workflows) before being able to run an Analysis
+1. You will need to [Annotate or Import your own workflows](https://github.com/parklab/refinery-platform/wiki/Annotating-&-Importing-Galaxy-Workflows) before being able to run an Analysis within Refinery.
