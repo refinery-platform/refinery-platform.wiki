@@ -118,3 +118,4 @@ aws rds create-db-snapshot --db-instance-identifier rds-refinery --db-snapshot-i
 
 ## Troubleshooting
 * Output of deployment scripts (Bash and Puppet) is stored in `/var/log/cloud-init-output.log`
+* Puppet manifest can be (re-)applied by running: `sudo /usr/bin/puppet apply --modulepath=/srv/refinery-platform/deployment/modules /srv/refinery-platform/deployment/manifests/aws.pp`
