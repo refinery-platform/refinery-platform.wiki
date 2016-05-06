@@ -150,7 +150,7 @@ Before you can import _Workflows_ from a Galaxy installation into Refinery, the 
 
 Alternatively, you can also create a workflow engine through the admin UI, in that case, however, you have to manually assign ownership to the managers of the group that should own the workflow engine.
 
-* You have to [annotate](https://github.com/parklab/refinery-platform/wiki/annotating-galaxy-workflows) all workflows in the Galaxy installation that you want to import.
+* You have to [annotate](https://github.com/parklab/refinery-platform/wiki/Annotating-&-Importing-Galaxy-Workflows#) all workflows in the Galaxy installation that you want to import.
 
 Once these requirements have been met, run the `import_workflows` command:
     
