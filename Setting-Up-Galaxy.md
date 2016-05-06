@@ -70,6 +70,21 @@ Api key: <APIKEY>
 Description: admin account
 ```
 Check _Local Download_ and use the API key generated in the Galaxy instance for `<APIKEY>`.
+###Adding a Galaxy instance & Creating a WorkflowEngine
+
+Before you can import _Workflows_ from a Galaxy installation into Refinery, the following requirements have to be met:
+
+* You have to add a _Galaxy Instance_ for the Galaxy installation in question to Refinery through the admin UI.
+
+* You have to create a _Workflow Engine_ for this _Galaxy Instance_ using the `create_workflowengine` command, which requires a _Galaxy Instance_ id and the name of a group that should own the workflow engine, e.g. “Public”.
+
+* _Galaxy Instance_ ids can be found here:  http://192.168.50.50:8000/admin/galaxy_connector/instance/
+
+```python
+>>> python manage.py create_workflowengine <instance_id> "<group_name>"
+```
+
+Alternatively, you can also create a workflow engine through the admin UI, in that case, however, you have to manually assign ownership to the managers of the group that should own the workflow engine.
 
 ### Annotate and Import Workflows into Refinery
 1. Now you are ready to import workflows into Refinery and execute them on data stored in the Refinery data repository. 
