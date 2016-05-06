@@ -115,3 +115,6 @@ aws rds create-db-snapshot --db-instance-identifier rds-refinery --db-snapshot-i
 ```
 
 (there are similar commands for snapshotting an EBS, but the only time I (drj) did it, I used the Web UI)
+
+## Troubleshooting
+* Output of deployment scripts (Bash and Puppet) is stored in `/var/log/cloud-init-output.log`
