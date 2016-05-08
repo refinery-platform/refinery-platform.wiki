@@ -31,7 +31,10 @@ Galaxy release 16.01 (AMI 16.03)
 1. Click _Create a cluster_ button
 
 ## Configuration
-1. Configure autoscaling (Minimum number of worker nodes to maintain: `1`, Maximum number of nodes to maintain: `2`, Type of Nodes(s): `Custom instance type`: `c4.4xlarge`).
+1. Configure autoscaling:
+  * Minimum number of worker nodes to maintain: `1`
+  * Maximum number of worker nodes to maintain: `2`
+  * Type of Node(s): `Custom instance type`: `c4.4xlarge`
 1. Get the private IP address of the master node from the AWS console and use it to [Configure Refinery for Your Galaxy Instance](https://github.com/parklab/refinery-platform/wiki/setting-up-newer-galaxy#configure-refinery-for-your-galaxy-instance) on AWS to avoid data egress charges. _Note that the Galaxy instance runs on port 80, i.e. no port information needs to be added when creating a Galaxy Instance in Refinery._ Use the Galaxy API key associated with the `refinery'at'stemcellcommons.org` account when setting up the Galaxy Instance in the Refinery administrator panel.
 
 ### Notes
