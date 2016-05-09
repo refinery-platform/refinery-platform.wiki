@@ -1,12 +1,14 @@
 **Make sure you are testing in production mode (`fab vm conf:prod`) and access the site via Apache on port 80 (http://192.168.50.50/)**
 
-## Navbar
+## End-user use cases
+
+### Navbar
 * Login/Logout
 * User Name redirect to profile (should edit profile)
 * Global analysis popover should show running analyses and 10 recent analyses
 * Home/Collaboration/Statistics/About links
 
-## Dashboard
+### Dashboard
 * Dataset search
 * Dataset - collapse / expand preview
 * Dataset, analyses and workflows filter
@@ -16,12 +18,12 @@
   3. Successful, failed, and unknown analysis
   4. Workflow
 
-## File Upload 
+### File Upload 
 * Successfully upload an ISA Archive file.
 * Verify uploaded DataSet is shown properly on Dashboard
 * Tabular file + custom data upload, PCBC-mRNA-fixed-sample.txt
 
-## Dataset View: Display Table
+### Dataset View: Display Table
 * Files View/Browse
   1. Select/Deselect attribute filters
   2. Save a dataset selection group
@@ -43,7 +45,7 @@
   1. Correct people are showing
   2. Profile links 
  
-## Dataset View: Display Matrix
+### Dataset View: Display Matrix
 * Files View/Browse
   1. Select different rows and columns
   2. Highlight different rows and columns by clicking on graph
@@ -53,7 +55,7 @@
 * Files View/Visualize
   1. Launch IGV, Data Set 15416: Pseudo-temporal ordering of individual cells reveals regulators of differentiation
 
-## Dataset View: Display Provenance
+### Dataset View: Display Provenance
 * Files View/Browse
   1. Zoom in/out on graph
   2. Drag view around
@@ -80,3 +82,9 @@ Info display correctly
 
 ### About
 Info display correctly
+
+## Admin use cases
+* Provision an instance from scratch using both locally and on AWS (makes sure no error are reported)
+* Check that the following is present:
+  * AnonymousUser object in the database
+  * Guest account (disabled on AWS and enabled locally by default)
