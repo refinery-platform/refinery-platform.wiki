@@ -84,7 +84,8 @@ Info display correctly
 Info display correctly
 
 ## Admin use cases
-* Provision an instance from scratch using both locally and on AWS (makes sure no error are reported)
+* Provision an instance from scratch both locally using Vagrant and on AWS (makes sure no errors are reported)
 * Check that the following is present:
   * AnonymousUser object in the database
   * Guest account (disabled on AWS and enabled locally by default)
+* Create a Galaxy connector and a workflow engine, and import workflows from a Galaxy instance (Refinery test workflow, FastQC, ChIP-seq and RNA-seq)
