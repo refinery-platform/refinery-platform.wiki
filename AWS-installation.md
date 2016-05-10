@@ -24,32 +24,6 @@ Try running the command:
 
 ```
 aws ec2 describe-regions
-```## Quick start
-Configure the following prerequisites in your AWS account:
-- EC2 key pair (by default named `id_rsa`)
-- Inbound access on ports 80 and 22 for the default security group
-- an admin e-mail address (for example, `refinery-registration@your-domain.org`) that is verified with SES. AWS has [instructions for verifying e-mail addresses](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses.html)
-- (in order to send registration emails) [move your account out of the SES sandbox](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/request-production-access.html)
-
-Clone the code:
-```shell
-git clone git@github.com:parklab/refinery-platform.git
-cd refinery-platform/deployment
-```
-Install the deployment tools:
-```shell
-pip install -r requirements.txt
-```
-[Install the AWS CLI as per AWS instructions](http://docs.aws.amazon.com/cli/latest/userguide/installing.html). Configure the AWS CLI with the Access Key ID, the Secret Access Key for the IAM account that you are going to use to create the stack (enter `us-east-1` for the region):
-```shell
-aws configure
-```
-
-Check that you're AWS credentials are configured properly.
-Try running the command:
-
-```
-aws ec2 describe-regions
 ```
 
 you should see JSON output that describes the available regions.
