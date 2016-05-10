@@ -98,6 +98,7 @@ __These snapshots persist forever and will be charged to your AWS bill.__
 
 These snapshots can be used to "reanimate" the stack with the data in the same state that it was when the stack was destroyed.
 To do that, supply the `RDS_SNAPSHOT` and `DATA_SNAPSHOT` identifiers in the `aws-config/` files (mentioned in the quick start above).
+
 The RDS snapshot and EBS snapshot are taken automatically by the cloudformation system and
 not given very helpful names.
 It can be a little to tricky to find which ones are the right ones to use.
@@ -109,7 +110,7 @@ after the stack is deleted, you can still find the stack by switching the filter
 ![Image showing the snapshot ID when the snapshot action has its twister open](https://cloud.githubusercontent.com/assets/1215412/15146920/b0ffc152-16b5-11e6-976d-e40bb27dab21.png)
 
 Hopefully you can work out which ones you need from the snapshot section of the RDS and EC2 Web panels
-(they should be tagged).
+(EBS snapshots are tagged, but it seems that RDS snapshots cannot be tagged).
 
 If you do not need the data then you do not need the snapshots and you should delete them to avoid being billed for them.
 
