@@ -106,7 +106,7 @@ You can access the stack's events using the Web UI CloudFormation panel
 (while the stack is being deleted, it appears in the usual view;
 after the stack is deleted, you can still find the stack by switching the filter from `Active` to `Deleted`).
 
-
+![Image showing the snapshot ID when the snapshot action has its twister open](https://cloud.githubusercontent.com/assets/1215412/15146920/b0ffc152-16b5-11e6-976d-e40bb27dab21.png)
 
 Hopefully you can work out which ones you need from the snapshot section of the RDS and EC2 Web panels
 (they should be tagged).
