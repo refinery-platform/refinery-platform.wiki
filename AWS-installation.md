@@ -100,6 +100,14 @@ These snapshots can be used to "reanimate" the stack with the data in the same s
 To do that, supply the `RDS_SNAPSHOT` and `DATA_SNAPSHOT` identifiers in the `aws-config/` files (mentioned in the quick start above).
 The RDS snapshot and EBS snapshot are taken automatically by the cloudformation system and
 not given very helpful names.
+It can be a little to tricky to find which ones are the right ones to use.
+The stack events do contain the snapshot-id of the snapshot that is taken.
+You can access the stack's events using the Web UI CloudFormation panel
+(while the stack is being deleted, it appears in the usual view;
+after the stack is deleted, you can still find the stack by switching the filter from `Active` to `Deleted`).
+
+
+
 Hopefully you can work out which ones you need from the snapshot section of the RDS and EC2 Web panels
 (they should be tagged).
 
