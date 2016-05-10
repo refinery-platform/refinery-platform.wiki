@@ -125,6 +125,13 @@ aws rds create-db-snapshot --db-instance-identifier rds-refinery --db-snapshot-i
 
 (there are similar commands for snapshotting an EBS, but the only time I (drj) did it, I used the Web UI)
 
+## Updating EC2 instances
+1. Copy [`fabricrc.sample`](https://github.com/parklab/refinery-platform/blob/develop/fabricrc.sample) to your `$HOME` dir on the [host where you've configured your deployment environment](https://github.com/parklab/refinery-platform#configure-deployment-environment-on-the-host).
+1. Assign your Refinery EC2 instance public IP (or hostname) to `dev_host` (or to `prod_host`).
+1. Run `fab dev update` to update your `dev_host` or `fab prod update` to update your `prod_host`.
+
+_Note_: the `dev_host` will be updated with the latest commit from the `develop` branch on Github; the `prod_host` will be updated with the latest commit from the `master` branch on Github.
+
 ## Troubleshooting
 * Output of deployment scripts (Bash and Puppet) is stored in `/var/log/cloud-init-output.log`
 * Puppet manifest can be (re-)applied by running: `sudo /usr/bin/puppet apply --modulepath=/srv/refinery-platform/deployment/modules /srv/refinery-platform/deployment/manifests/aws.pp`
