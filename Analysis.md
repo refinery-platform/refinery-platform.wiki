@@ -4,7 +4,7 @@ https://drive.google.com/drive/folders/0B0k9NINSuqHPa1N1bEZLVzRYUzA
 
 ### Testing
 * https://github.com/refinery-platform/sample-data
-* RFC - ISA-tab
+* [rfc-test.zip](https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/sample-data/isa-tabs/rfc-test.zip) - ISA archive for testing with the Refinery test workflows
 * PCBC? - tabular
 
 ### Chip-Seq
