@@ -173,8 +173,8 @@ Before you can import _Workflows_ from a Galaxy installation into Refinery, the 
 
 * _Galaxy Instance_ ids can be found here:  http://192.168.50.50:8000/admin/galaxy_connector/instance/
 
-```python
->>> python manage.py create_workflowengine <instance_id> "<group_name>"
+```shell
+$ manage.py create_workflowengine <instance_id> "<group_name>"
 ```
 
 Alternatively, you can also create a workflow engine through the admin UI, in that case, however, you have to manually assign ownership to the managers of the group that should own the workflow engine.
