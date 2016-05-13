@@ -1,6 +1,7 @@
 ## Data and metadata
 http://data.cloud.refinery-platform.org/ - Refinery sample data store on S3
 https://drive.google.com/drive/folders/0B0k9NINSuqHPa1N1bEZLVzRYUzA
+https://s3.amazonaws.com/biodata (reference data)
 
 ### Testing
 * https://github.com/refinery-platform/sample-data
