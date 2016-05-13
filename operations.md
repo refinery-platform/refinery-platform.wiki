@@ -37,3 +37,4 @@ To deploy the latest code from Github to Vagrant VM, run the following from the 
 
 ### CloudMan
 Create Refinery user and API key then disable account registrations
+Set system timezone to Eastern Time
