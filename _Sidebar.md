@@ -1,5 +1,8 @@
 **[Home](./)**
 
+**User guide**
+* [Getting started](Getting-started)
+
 **Administration**
 * [Operations](operations)
 * [Setting Up Galaxy](setting-up-galaxy)
