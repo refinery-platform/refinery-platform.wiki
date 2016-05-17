@@ -28,13 +28,22 @@ aws ec2 describe-regions
 
 you should see JSON output that describes the available regions.
 
-In the `aws-config` directory, create a file called `50local.yaml` (you can use the `50local.yaml.template` as a template if you like).
-You will need entries for `ADMIN`, `DEFAULT_FROM_EMAIL`, and `SERVER_EMAIL`.
+### Configuration
 
-If you have existing RDS and EBS snapshots (from a previous launch of the refinery stack) then you can add entries for `RDS_SNAPSHOT` and `DATA_SNAPSHOT`.
-If those entries are not supplied, then an RDS and an EBS will be created from scratch.
+In the `aws-config` directory,
+you will find the file `config.yaml.template`.
+Copy this to `config.yaml` and edit it to create a configuration.
 
-It is highly recommended that you pick a password for the Django admin user (the default one is very easy to guess); you can run `bin/random-password` which will generate one and write it to the config file `aws-config/90generated-password.yaml`, or you can add an `ADMIN_PASSWORD` entry to the `50local.yaml` you are creating.
+If you have existing RDS and EBS snapshots
+(from a previous launch of the refinery stack)
+then you can add entries for `RDS_SNAPSHOT` and `DATA_SNAPSHOT`.
+If those entries are not supplied,
+then an RDS and an EBS will be created from scratch.
+
+You will need a password for the Django admin user;
+set the `ADMIN_PASSWORD` entry in `config.yaml`.
+If not set, a reasonably secure password will be generated
+and placed in `aws-config/auto-config.yaml`.
 
 The `ADMIN`, `DEFAULT_FROM_EMAIL`, and `SERVER_EMAIL` entries should be an e-mail address that the AWS account is allowed to send e-mail from:
 
@@ -44,7 +53,19 @@ DEFAULT_FROM_EMAIL: "refinery-registration@example.org"
 SERVER_EMAIL: "refinery-registration@example.org"
 ```
 
-(if the AWS account is not allowed to send e-mail then the server will start but actions that involve e-mail, like user registration, will fail. To fix this you will need to verify your e-mail address with SES, and move your account out of the SES sandbox)
+Refinery Platform uses AWS SES (Simple Email Service) to send e-mail.
+For this to work,
+you need to request that your AWS account be moved out of the
+SES sandbox:
+http://docs.aws.amazon.com/ses/latest/DeveloperGuide/request-production-access.html
+
+For testing purposes you can proceed
+by using a small number of manually verified e-mail address.
+
+User registration needs working e-mail (an e-mail is sent to a
+prospective account).
+
+### Launching
 
 Launch the stack:
 ```shell
