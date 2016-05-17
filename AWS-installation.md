@@ -118,7 +118,9 @@ The `DeletionPolicy` applied to the stack means that before the RDS and the data
 __These snapshots persist forever and will be charged to your AWS bill.__
 
 These snapshots can be used to "reanimate" the stack with the data in the same state that it was when the stack was destroyed.
-To do that, supply the `RDS_SNAPSHOT` and `DATA_SNAPSHOT` identifiers in the `aws-config/` files (mentioned in the quick start above).
+To do that, supply the `RDS_SNAPSHOT` and `DATA_SNAPSHOT` identifiers
+in the `aws-config/config.yaml` file
+(mentioned in the quick start above).
 
 The RDS snapshot and EBS snapshot are taken automatically by the cloudformation system and
 not given very helpful names.
