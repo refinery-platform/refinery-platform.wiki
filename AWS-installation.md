@@ -166,3 +166,54 @@ _Notes_:
 * Puppet manifest can be (re-)applied by running: `sudo /usr/bin/puppet apply --modulepath=/srv/refinery-platform/deployment/modules /srv/refinery-platform/deployment/manifests/aws.pp`
 * The configuration used by the instance is stored in an S3 object; a copy of that configuration is placed in `/home/ubuntu/s3-config`
 * Various other file are create in `/home/ubuntu` to record state that the instance "discovers": `rds` the RDS connection details (derived from the RDS name); `region` the AWS region (derived from CloudFormation Template); `s3-config` the configuration (mentioned above); `smtp-iam` (IAM credentials, converted from IAM User Secret Key)
+
+## Temp
+Workaround for running behind ELB that terminates HTTPS:
+```
+# Generated from apache.erb.conf
+# by refinery-modules/refinery/manifests/init.pp
+
+WSGIPythonHome /home/ubuntu/.virtualenvs/refinery-platform
+
+<VirtualHost *:80>
+
+ServerName dev.stemcellcommons.org
+
+RewriteEngine On
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^.*$ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+<Directory /srv/refinery-platform/refinery/config>
+    <Files wsgi.py>
+        Order deny,allow
+        Require all granted
+    </Files>
+</Directory>
+WSGIScriptAlias / /srv/refinery-platform/refinery/config/wsgi.py
+
+SetEnv DJANGO_SETTINGS_MODULE config.settings.aws
+
+WSGIDaemonProcess refinery user=ubuntu group=ubuntu \
+    python-path=/srv/refinery-platform/refinery:/home/ubuntu/.virtualenvs/refinery-platform/lib/python2.7/site-packages
+WSGIProcessGroup refinery
+
+#Alias /robots.txt /vagrant/refinery/static/robots.txt
+#Alias /favicon.ico /vagrant/refinery/static/favicon.ico
+
+AliasMatch ^/([^/]*\.css) /srv/refinery-platform/refinery/static/styles/$1
+
+Alias /static/ /srv/refinery-platform/static/
+Alias /media/ /data/media/
+
+<Directory /srv/refinery-platform/static>
+    Order deny,allow
+    Require all granted
+</Directory>
+
+<Directory /data/media>
+    Order deny,allow
+    Require all granted
+</Directory>
+
+</VirtualHost>
+```
