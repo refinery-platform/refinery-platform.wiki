@@ -13,6 +13,7 @@ https://s3.amazonaws.com/biodata (reference data)
 * [Transcription Factor Binding of p42 Isoform of C/EBPa](http://stemcellcommons.org/node/9283) (human)
 * [Genome-wide maps of chromatin state in pluripotent and lineage-committed cells](http://stemcellcommons.org/node/12373) (mouse)
 * [Genome-wide maps of binding sites of Nanog-like and Mxtx2 in blastula stage zebrafish embryos](http://stemcellcommons.org/node/13880) (zebrafish)
+* [Transcription factor binding during intestinal cell differentiation [TFB]](http://stemcellcommons.org/node/11610) (human)
 
 ### RNA-Seq
 [RNA-seq HL60](http://stemcellcommons.org/node/13293)
