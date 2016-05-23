@@ -9,4 +9,5 @@ This page describes how to create a release of the Refinery Platform.
 1. Deploy new master commit into production on AWS
 
 ### Notes
-Use `v` for versions and tag numbers (e.g., `v1.2.0`).
+* Use `v` for versions and tag numbers (e.g., `v1.2.0`)
+* To share tags created locally: `git push --tags`
