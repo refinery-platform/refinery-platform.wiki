@@ -6,7 +6,7 @@ This page describes how to create a release of the Refinery Platform.
 1. [Run tests](Testing-Requirements-before-Release) on the release branch (*apply bug fixes in this branch rather than on the develop branch but adding large new features here is strictly prohibited*)
 1. [Create a changelog](Creation-of-CHANGELOG.md) and commit the changes
 1. [Finish release branch](http://nvie.com/posts/a-successful-git-branching-model/#finishing-a-release-branch)
-1. Create a new Github release based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding release title and notes (copy markdown from the relevant portion of `CHANGELOG.md`)
+1. Create a new Github release based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding release title and notes (summarize changes from the relevant portion of `CHANGELOG.md`)
 1. Deploy new master commit into production on AWS
 
 ### Notes
