@@ -7,3 +7,6 @@ This page describes how to create a release of the Refinery Platform.
 1. [Create a changelog](Creation-of-CHANGELOG.md) and commit the changes
 1. [Finish release branch](http://nvie.com/posts/a-successful-git-branching-model/#finishing-a-release-branch)
 1. Deploy new master commit into production on AWS
+
+### Notes
+Use `v` for versions and tag numbers (e.g., `v1.2.0`).
