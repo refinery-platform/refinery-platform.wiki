@@ -30,6 +30,7 @@
 * [AWS](AWS)
 * [AWS Installation](AWS-installation)
 * [Galaxy tool development](Galaxy-tool-development)
+* [Release](Release)
 
 **[Testing](Testing)**
 * [Server-side testing](Server-side-testing)
