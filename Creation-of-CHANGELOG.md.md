@@ -1,18 +1,15 @@
 # Creation of CHANGELOG.md
+Using [GitHub Changelog Generator](https://skywinder.github.io/github-changelog-generator/)
 
-https://github.com/skywinder/github-changelog-generator
-
-## Installation:
-
-`[sudo] gem install github_changelog_generator`
+## Installation
+Run in Vagrant VM:
+```shell
+sudo gem install github_changelog_generator
+```
+Create a [GITHUB_TOKEN](https://github.com/settings/tokens/new?description=GitHub%20Changelog%20Generator%20token) (accept default options)
 
 ## Usage:
-* **Pre-req**: Create a Github token: [GITHUB_TOKEN](https://github.com/settings/tokens/new?description=GitHub%20Changelog%20Generator%20token)
-
+```shell
+cd /vagrant && github_changelog_generator -t <GITHUB_TOKEN>
 ```
-github_changelog_generator -u parklab -p refinery-platform -t <GITHUB_TOKEN>
-```
-
-## Output:
-
-https://github.com/parklab/refinery-platform/blob/develop/CHANGELOG.md
+This will create `CHANGELOG.md` in the current directory
