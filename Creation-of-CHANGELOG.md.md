@@ -1,4 +1,3 @@
-# Creation of CHANGELOG.md
 Using [GitHub Changelog Generator](https://skywinder.github.io/github-changelog-generator/)
 
 ## Installation
