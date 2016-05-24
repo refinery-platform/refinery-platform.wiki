@@ -12,3 +12,6 @@ This page describes how to create a release of the Refinery Platform.
 ### Notes
 * Use `v` for versions and tag numbers (e.g., `v1.2.0`)
 * To share tags created locally: `git push --tags`
+
+#### Manual steps required for configuration of beta.stemcellcommons.org
+1.
