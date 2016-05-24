@@ -19,8 +19,8 @@ Refinery uses names of Massachusetts municipalities for milestones names. The or
 - ~~Randolph~~
 - ~~Salem~~
 - ~~Taunton~~
-- Upton
-- Wakefield
+- ~~Upton~~
+- ~~Wakefield~~
 - Yarmouth
 - Acton
 - Barre
