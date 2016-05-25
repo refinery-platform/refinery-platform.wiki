@@ -1,6 +1,7 @@
 1. [Database migrations](#database-migrations)
 2. [Context Processors](#context-processors)
 3. [Generate Model Dependency Diagram](#generating-django-model-diagram)
+
 ---
 
 # Database migrations
@@ -52,5 +53,7 @@ PyCharm includes a nifty feature that allows you to generate diagrams of your Dj
 
 Instructions here: https://www.jetbrains.com/help/pycharm/2016.1/viewing-model-dependency-diagram.html
 
-Model diagram generated from commit: https://github.com/parklab/refinery-platform/commit/c107ba15029d30215e3a379448329a91a8911b1c
+Model diagram generated from commit: 
+https://github.com/parklab/refinery-platform/commit/c107ba15029d30215e3a379448329a91a8911b1c
+
 ![model_diagram_5-24-16](https://cloud.githubusercontent.com/assets/5629547/15549646/8fecb39a-227b-11e6-97e8-0578e9f53360.png)
