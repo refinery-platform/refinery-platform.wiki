@@ -23,4 +23,15 @@ There is an example here of how to achieve this with Neo4J:
 
 ---
 
-###Helpful commands
+###Helpful commands:
+
+in the Neo4J interface there is an input field at the top where you can run some helpful commands:
+
+- `MATCH (n:Ontology) RETURN n;` Tells you what ontologies have been imported
+
+> **NOTE:** Scott is not entirely sure what the commands below do, but Fritz definitely does!
+- `MATCH (n:Ontology) RETURN n.uri;`
+- `MERGE (u:User {id:{user_id}, name:{user_name}})`
+- `MATCH (u:User {name:{user_name}})-[]-(o) RETURN u, o;`
+- `MATCH (ds:DataSet {id:{dataset_id}})-[]-(o) RETURN ds, o;`
+- `MATCH (ds:AnnotationSetsFritz) RETURN ds;`
