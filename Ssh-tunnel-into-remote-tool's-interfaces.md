@@ -7,4 +7,4 @@ To access the interfaces of tools such as Solr, Neo4J etc. that exist on an inst
 For example, one would access a remote instance of Neo4J like so:
 
 - In a terminal: `ssh ubuntu@<ec2_instance_IP> -L 17474:localhost:7474`
-- Then in a browser: `localhost:17474`
+- Then in a browser: `http://localhost:17474/``
