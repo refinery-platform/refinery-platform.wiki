@@ -30,6 +30,7 @@
 * [Resources](developer-resources)
 * [AWS](AWS)
 * [AWS Installation](AWS-installation)
+* [Ssh tunnel into remote tool's interfaces](Ssh-tunnel-into-remote-tool's-interfaces)
 * [Galaxy tool development](Galaxy-tool-development)
 * [Release](Release)
 
