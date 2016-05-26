@@ -1,3 +1,26 @@
-Why is this useful?
+##Why is this technique useful?
 
-- Some of the ontology imports, when done manually, are memory hoggers and require at least 8G of ram to successfully import. This is troublesome on our EC2 instances on AWS since they are normally configured with 4G. Whereas when we are importing from a pre-imported Neo4J database this issue does not arise.
+- Some of the [ontology imports](https://github.com/refinery-platform/ontology-imports), when done manually, are memory hogs and require at least 8G to successfully import. This is troublesome on our EC2 instances since they are normally configured with 4G and upping this value just for the means of importing ontologies is a hassle. When we are importing from a pre-imported Neo4J database this issue does not arise.
+
+- Manually importing ontologies/annotations can take a very long time (hours). Using the pre-imported Neo4J DB is super speedy 🏃.
+
+##Steps to install:
+
+1. Download the Neo4J DB backup located in our `data.cloud.refinery-platform.org` S3 bucket: `data.cloud.refinery-platform.org/data/stem-cell-commons/neo4J/2015/graph.db.zip`
+2. Unzip `graph.db.zip`-> `graph.db`
+3. Use SFTP or some other file transfer protocol to upload `graph.db` to the EC2 instance under the path: `/var/lib/neo4j/data/`
+4. Stop the Neo4J service: `sudo service neo4j-service stop`
+5. Change the ownership of `graph.db`: `sudo chown -R neo4j:nogroup /var/lib/neo4j/data/graph.db`
+6. Start the Neo4J service again: `sudo service neo4j-service start`
+7. Import the annotations (using the -c "clear" flag): `./manage.py import_annotations -c`
+
+Now (if there are datasets already existing within the instance) you should be able to click the `Explore` button on the dashboard and see the [Satori](http://satori.refinery-platform.org/) data visualization tool in action!
+
+> **NOTE:** During local development you can access Neo4J's interface at `192.168.50.50:7474`, but you'll need to utilize ssh tunneling to view the Neo4J instance that exists on EC2
+
+There is an example here of how to achieve this with Neo4J:
+[Ssh tunnel into remote tool's interface](https://github.com/parklab/refinery-platform/wiki/Ssh-tunnel-into-remote-tool's-interfaces)
+
+---
+
+###Helpful commands
