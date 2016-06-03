@@ -6,10 +6,11 @@
 
 ##Steps to install:
 
-1. Download the Neo4J DB backup located in our `data.cloud.refinery-platform.org` S3 bucket: `data.cloud.refinery-platform.org/data/stem-cell-commons/neo4J/2015/graph.db.zip`
+1. Log into the EC2 instance.
+2. Download the Neo4J DB backup located in our `data.cloud.refinery-platform.org` S3 bucket: `data.cloud.refinery-platform.org/data/stem-cell-commons/neo4J/2015/graph.db.zip` to `/var/lib/neo4j/data/`.
+3. Stop the Neo4J service: `sudo service neo4j-service stop`.
+4. Remove the current (empty) database. `rm -rf graph.db`. (Assuming you cd'ed into `/var/lib/neo4j/data/`)
 2. Unzip `graph.db.zip`-> `graph.db`
-3. Use SFTP or some other file transfer protocol to upload `graph.db` to the EC2 instance under the path: `/var/lib/neo4j/data/`
-4. Stop the Neo4J service: `sudo service neo4j-service stop`
 5. Change the ownership of `graph.db`: `sudo chown -R neo4j:nogroup /var/lib/neo4j/data/graph.db`
 6. Start the Neo4J service again: `sudo service neo4j-service start`
 7. Import the annotations (using the -c "clear" flag): `./manage.py import_annotations -c`
