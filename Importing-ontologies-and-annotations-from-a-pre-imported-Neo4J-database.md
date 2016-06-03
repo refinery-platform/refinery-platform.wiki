@@ -24,15 +24,12 @@ There is an example here of how to achieve this with Neo4J:
 
 ---
 
-###Helpful commands:
+###Helpful commands (i.e. Cypher queries):
 
-in the Neo4J interface there is an input field at the top where you can run some helpful commands:
+in the Neo4J interface there is an input field at the top where you can run some helpful Cypher queries:
 
-- `MATCH (n:Ontology) RETURN n;` Tells you what ontologies have been imported
-
-> **NOTE:** Scott is not entirely sure what the commands below do, but Fritz definitely does!
-- `MATCH (n:Ontology) RETURN n.uri;`
-- `MERGE (u:User {id:{user_id}, name:{user_name}})`
-- `MATCH (u:User {name:{user_name}})-[]-(o) RETURN u, o;`
-- `MATCH (ds:DataSet {id:{dataset_id}})-[]-(o) RETURN ds, o;`
-- `MATCH (ds:AnnotationSetsFritz) RETURN ds;`
+- `MATCH (o:Ontology) RETURN o;` Tells you what ontologies have been imported into Neo4J (not Refinery!)
+- `MATCH (o:Ontology) RETURN o.uri;` Returns the URI of all available ontologies in Neo4J
+- `MATCH (u:User {name:<USER_NAME>})-[]-(ds) RETURN u, ds;` Returns the user with user name <USER_NAME> and all data sets that the user has read access to.
+- `MATCH (ds:DataSet {id:<DATASET_DB_ID>})-[]-(t) RETURN ds, t;` Returns the data set with the database ID <DATASET_DB_ID> and all ontology terms that have been used for annotation.
+- `MATCH (as:AnnotationSetsUsername) RETURN as;` Returns the annotation of the user _Username_. Note that Neo4J always capitalizes user names, hence user with the user name _username_, _uSeEnAmE_, or _USERNAME_ are all treaty as one user with an annotation set called _AnnotationSetsUsername_. If this returns nothing the exploration won't work.
