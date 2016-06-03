@@ -7,13 +7,14 @@
 ##Steps to install:
 
 1. Log into the EC2 instance.
-2. Download the Neo4J DB backup located in our `data.cloud.refinery-platform.org` S3 bucket: `data.cloud.refinery-platform.org/data/stem-cell-commons/neo4J/2015/graph.db.zip` to `/var/lib/neo4j/data/`.
+2. Download the Neo4J DB backup located in our `data.cloud.refinery-platform.org` S3 bucket: `http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/stem-cell-commons/neo4j/2015/graph.db.zip` to `/var/lib/neo4j/data/`.
 3. Stop the Neo4J service: `sudo service neo4j-service stop`.
 4. Remove the current (empty) database. `rm -rf graph.db`. (Assuming you cd'ed into `/var/lib/neo4j/data/`)
 2. Unzip `graph.db.zip`-> `graph.db`
 5. Change the ownership of `graph.db`: `sudo chown -R neo4j:nogroup /var/lib/neo4j/data/graph.db`
 6. Start the Neo4J service again: `sudo service neo4j-service start`
-7. Import the annotations (using the -c "clear" flag): `./manage.py import_annotations -c`
+7. Download the ontology fixtures at `https://github.com/refinery-platform/ontology-imports/blob/master/django-fixure-stemcellcommons.json` and load the fixture via `./manage.py loaddata <PATH_TO_FIXTURE/django-fixure-stemcellcommons.json>`.
+8. Import the annotations (using the -c "clear" flag): `./manage.py import_annotations -c`
 
 Now (if there are datasets already existing within the instance) you should be able to click the `Explore` button on the dashboard and see the [Satori](http://satori.refinery-platform.org/) data visualization tool in action!
 
