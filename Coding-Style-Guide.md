@@ -163,7 +163,21 @@ For code documentation, use [js doc] (http://usejsdoc.org/).
 * Create pull requests to merge feature branches into `develop` branch (merge only after changes were reviewed by at least one other team member)
 * Name feature branches as follows: `<your_github_username>/<feature_branch_name>`
 * Provide commit message summary under 50 chars ([Writing good commit messages](https://github.com/erlang/otp/wiki/Writing-good-commit-messages))
-* Use `--no-ff` flag when merging branches and remember to delete feature, release and hotfix branches after they are merged.
+
+## Merging via command line:
+Step 1: From your project repository, bring in the changes and test.
+```shell
+git fetch origin
+git checkout -b <your_github_username>/<feature_branch_name> origin/<your_github_username>/<feature_branch_name>
+git merge develop
+```
+Step 2: Merge the changes and update on GitHub.
+```shell
+git checkout develop
+git merge --no-ff <your_github_username>/<feature_branch_name>
+git push origin develop
+```
+Remember to delete feature, release and hotfix branches after they are merged - locally and on GitHub.
 
 # Issues and Milestones
 * The Next milestone should contain issues only temporarily (until the next dev meeting: issues should go into the backlog or the current milestone).
