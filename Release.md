@@ -14,5 +14,11 @@ This page describes how to create a release of the Refinery Platform and to depl
 * Use `v` for versions and tag numbers (e.g., `v1.2.0`)
 * To share tags created locally: `git push --tags`
 
-#### Manual steps required for configuration of beta.stemcellcommons.org
-1. 
+#### Manual steps required for production deployment of beta.stemcellcommons.org
+1. Import data sets (if necessary)
+1. Import ontologies for exploration tools (if necessary)
+
+### CloudMan
+* Create Refinery user and API key then disable account registrations
+* Set system timezone to Eastern Time
+* Configure autoscaling (min: 1, max: 2, custom type: m4.2xlarge)
