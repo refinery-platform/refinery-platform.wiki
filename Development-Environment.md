@@ -99,22 +99,19 @@ To enable the [Django debug toolbar](https://github.com/django-debug-toolbar/dja
 
 
 ## Refinery configuration modes
-
 By default the VM starts in _dev_ mode. Also note that re-provisioning will reset the the vm to default settings.
 
-#### Description
-
+### Description
 **prod**: Production settings.
-
 **dev**: Development settings. Starts Django in debug mode.
-
-**djdt**: Development setting with Django debug toolbar.
-
-**gdev**: UI development settings. Uses unminimized and raw CSS. Suitable for using `grunt watch`
+**djdt**: Development settings for Django Debug Toolbar.
+**gdev**: UI development settings. Uses unminimized and raw CSS. Suitable for using `grunt watch`.
 
 ### Changing configurations
-
+Run the following commands on the host:
 ```bash
 $ workon refinery-deployment
-$ fab vm conf:<CONFIG>
+$ fab vm conf:<mode>
 ```
+Then remove port 8000 from domain name of the Site object.
+Note: Django dev server will not serve static files when prod mode is enabled (`DEBUG=False`).
