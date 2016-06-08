@@ -32,10 +32,3 @@ Configuration settings are stored in `refinery/config/config.json`. This file is
 To deploy the latest code from Github to Vagrant VM, run the following from the `refinery-deployment` environment on the host:
 
     $ fab vm update
-
-## Deployment in production
-
-### CloudMan
-* Create Refinery user and API key then disable account registrations
-* Set system timezone to Eastern Time
-* Configure autoscaling (min: 1, max: 2, custom type: m4.2xlarge)
