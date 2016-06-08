@@ -10,15 +10,18 @@ This page describes how to create a release of the Refinery Platform and to depl
 1. Create a new Github release based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding release title and notes (summarize changes from the relevant portion of `CHANGELOG.md`)
 1. Deploy new master commit into production on AWS
 
-### Notes
+## Notes
 * Use `v` for versions and tag numbers (e.g., `v1.2.0`)
 * To share tags created locally: `git push --tags`
 
-#### Manual steps required for production deployment of beta.stemcellcommons.org
+### Manual steps required for production deployment
+Based on beta.stemcellcommons.org.
+
+#### Refinery
 1. Import data sets (if necessary)
 1. Import ontologies for exploration tools (if necessary)
 
-### CloudMan
+#### CloudMan
 * Create Refinery user and API key then disable account registrations
 * Set system timezone to Eastern Time
 * Configure autoscaling (min: 1, max: 2, custom type: m4.2xlarge)
