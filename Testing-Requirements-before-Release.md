@@ -1,4 +1,4 @@
-**Make sure you are testing in production mode (`fab vm conf:prod`) and access the site via Apache on port 80 (http://192.168.50.50/)**
+**Make sure you are testing in [production mode](https://github.com/parklab/refinery-platform/wiki/Development-Environment#refinery-configuration-modes) and access the site via Apache on port 80 (http://192.168.50.50/)**
 
 ## End-user use cases
 
