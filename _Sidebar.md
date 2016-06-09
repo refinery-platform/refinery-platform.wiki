@@ -33,6 +33,7 @@
 * [Ssh tunnel into remote tool's interfaces](Ssh-tunnel-into-remote-tool's-interfaces)
 * [Galaxy tool development](Galaxy-tool-development)
 * [Release](Release)
+* [Security](Security)
 
 **[Testing](Testing)**
 * [Server-side testing](Server-side-testing)
