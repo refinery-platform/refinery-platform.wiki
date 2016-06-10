@@ -8,7 +8,7 @@
 * Data sets can be made completely public (accessible by unauthenticated users)
 * Separate access controls must exist for data files and metadata
 
-### Permission model
+### Access control model
 
 ## Reference
 * [File system permissions](https://en.wikipedia.org/wiki/File_system_permissions)
