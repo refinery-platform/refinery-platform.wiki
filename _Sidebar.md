@@ -9,7 +9,6 @@
 * [Setting Up Newer Galaxy v15.10+](setting-up-newer-galaxy)
 * [Galaxy CloudMan](Galaxy-CloudMan)
 * [Annotating & Importing Galaxy Workflows](Annotating-&-Importing-Galaxy-Workflows)
-* [Purging Galaxy Data](purging-galaxy-data)
 * [Batch Import ISA-Tabs](import-isatabs)
 * [Importing Ontologies and Annotations](Importing-ontologies-and-annotations)
 * [Importing Ontologies and Annotations from a pre-imported Neo4J database](Importing-ontologies-and-annotations-from-a-pre-imported-Neo4J-database)
