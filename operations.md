@@ -30,5 +30,31 @@ Configuration settings are stored in `refinery/config/config.json`. This file is
 
 ## Code deployment
 To deploy the latest code from Github to Vagrant VM, run the following from the `refinery-deployment` environment on the host:
+```bash
+$ fab vm update
+```
 
-    $ fab vm update
+## Galaxy cleanup
+[Purge Histories and Datasets](https://wiki.galaxyproject.org/Admin/Config/Performance/Purge%20Histories%20and%20Datasets) in Galaxy wiki says the preferred order is:
+
+1. delete_userless_histories.sh
+1. purge_histories.sh
+1. purge_libraries.sh
+1. purge_folders.sh
+1. purge_datasets.sh
+
+CloudMan instructions:
+```bash
+$ sudo su - galaxy
+$ cd /mnt/galaxy/galaxy-app
+$ source .venv/bin/activate
+```
+to purge histories and libraries (does not remove datasets from disk):
+```bash
+$ ./scripts/cleanup_datasets/cleanup_datasets.py ./config/galaxy.ini -d 0 -r --purge_histories
+$ ./scripts/cleanup_datasets/cleanup_datasets.py ./config/galaxy.ini -d 0 -r --purge_libraries
+```
+to remove datasets from disk:
+```bash
+$ ./scripts/cleanup_datasets/cleanup_datasets.py ./config/galaxy.ini -d 0 -r --purge_datasets
+```
