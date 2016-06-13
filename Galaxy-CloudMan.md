@@ -27,6 +27,7 @@ Galaxy release 16.01 (AMI 16.03)
   * Cluster name - _Choose a saved cluster_ (select the name of a cluster you've created previously)
   * Password (for access to CloudMan Admin Console)
   * Show advanced startup options:
+    * EBS-optimized: _select_
     * Key pair - _click to fetch_ (select your SSH key pair)
 1. Click _Create a cluster_ button
 
