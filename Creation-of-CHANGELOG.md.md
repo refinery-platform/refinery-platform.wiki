@@ -9,6 +9,6 @@ sudo gem install github_changelog_generator
 ```shell
 cd /vagrant && github_changelog_generator --future-release <version> -t <github_token>
 ```
-where `<version>` is the tag to be used for the next release (for example: `v1.2.0`) and `<github_token>` is a [new](https://github.com/settings/tokens/new?description=GitHub%20Changelog%20Generator%20token) (accept default options) or [existing](https://github.com/settings/tokens) GitHub API token.
+where `<version>` is the tag to be used for the next release (for example: `v1.2.0`) and `<github_token>` is a [new](https://github.com/settings/tokens/new?description=GitHub%20Changelog%20Generator%20token) (accept default options) or [existing](https://github.com/settings/tokens) personal access token.
 
 This will create/overwrite `CHANGELOG.md` in the current directory containing all the closed issues and pull requests on Github *as of today*. If you are creating a release from a commit that's not current, you may have to edit the changelog file to remove the items created after the release commit date.
