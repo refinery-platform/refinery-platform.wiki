@@ -19,8 +19,8 @@ This page describes how to create a release of the Refinery Platform and to depl
 Based on beta.stemcellcommons.org.
 
 #### Refinery
-1. Import data sets (if necessary)
-1. Import ontologies for exploration tools (if necessary)
+1. [Import data sets](https://github.com/parklab/refinery-platform/wiki/import-isatabs) (if necessary)
+1. [Import ontologies for exploration tools](https://github.com/parklab/refinery-platform/wiki/Importing-ontologies-and-annotations-from-a-pre-imported-Neo4J-database) (if necessary)
 
 #### CloudMan
 * Create Refinery user and API key then disable account registrations
