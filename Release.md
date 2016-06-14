@@ -17,6 +17,8 @@ This page describes how to create a release of the Refinery Platform and to depl
 Based on beta.stemcellcommons.org.
 
 #### Refinery
+1. [Spin up Refinery stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-installation)
+1. Set up ELB with the SSL certificate and add Refinery EC2 instance to it
 1. [Import data sets](https://github.com/parklab/refinery-platform/wiki/import-isatabs) (if necessary)
 1. [Import ontologies for exploration tools](https://github.com/parklab/refinery-platform/wiki/Importing-ontologies-and-annotations-from-a-pre-imported-Neo4J-database) (if necessary)
 1. Apply branding: logo and About page (`/admin/flatblocks/flatblock/`)
