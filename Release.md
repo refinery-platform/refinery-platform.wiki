@@ -16,6 +16,12 @@ This page describes how to create a release of the Refinery Platform and to depl
 ### Manual steps required for production deployment
 Based on beta.stemcellcommons.org.
 
+#### CloudMan
+* Create Refinery user and API key then disable account registrations
+* Set system timezone to Eastern Time
+* Configure autoscaling (min: 1, max: 2, custom type: m4.2xlarge)
+* Associate Elastic IP for `galaxy-prod.aws.stemcellcommons.org` with the master node
+
 #### Refinery
 1. [Spin up Refinery stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-installation)
 1. Configure HTTPS:
@@ -24,8 +30,4 @@ Based on beta.stemcellcommons.org.
 1. [Import data sets](https://github.com/parklab/refinery-platform/wiki/import-isatabs) (if necessary)
 1. [Import ontologies for exploration tools](https://github.com/parklab/refinery-platform/wiki/Importing-ontologies-and-annotations-from-a-pre-imported-Neo4J-database) (if necessary)
 1. Apply branding: logo and About page (`/admin/flatblocks/flatblock/`)
-
-#### CloudMan
-* Create Refinery user and API key then disable account registrations
-* Set system timezone to Eastern Time
-* Configure autoscaling (min: 1, max: 2, custom type: m4.2xlarge)
+1. Connect to `galaxy-prod.aws.stemcellcommons.org`
