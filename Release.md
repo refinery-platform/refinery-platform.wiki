@@ -20,6 +20,7 @@ Based on beta.stemcellcommons.org.
 1. [Import data sets](https://github.com/parklab/refinery-platform/wiki/import-isatabs) (if necessary)
 1. [Import ontologies for exploration tools](https://github.com/parklab/refinery-platform/wiki/Importing-ontologies-and-annotations-from-a-pre-imported-Neo4J-database) (if necessary)
 1. Tag the stack ([sample tags](https://github.com/parklab/refinery-platform/blob/develop/deployment/aws-tags/hms.yaml))
+1. Apply branding (logo and About page)
 
 #### CloudMan
 * Create Refinery user and API key then disable account registrations
