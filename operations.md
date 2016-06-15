@@ -38,7 +38,7 @@ $ fab vm update
 
 Logs for Django dev server and Celery can be accessed using Supervisor:
 ```bash
-$ supervisorctl tail [-f] <runserver|celeryd-worker1|celeryd-worker2>
+$ supervisorctl tail [-f] <runserver|celeryd:worker1|celeryd:worker2|celerybeat|celerycam>
 ```
 Actual log file locations:
 
