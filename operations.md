@@ -34,6 +34,22 @@ To deploy the latest code from Github to Vagrant VM, run the following from the 
 $ fab vm update
 ```
 
+## Logs
+
+Logs for Django dev server and Celery can be accessed using Supervisor:
+```bash
+$ supervisorctl tail [-f] <runserver|celeryd-worker1|celeryd-worker2>
+```
+Actual log file locations:
+
+### Vagrant VM
+* `/vagrant/refinery/log` - Django dev server, Celery, Solr, Supervisor
+* `/var/log/apache2` - Apache/mod_wsgi
+
+### AWS
+* `/vagrant/refinery/log` - Django dev server, Celery, Solr, Supervisor
+* `/var/log/apache2` - Apache/mod_wsgi
+
 ## Galaxy cleanup
 [Purge Histories and Datasets](https://wiki.galaxyproject.org/Admin/Config/Performance/Purge%20Histories%20and%20Datasets) in Galaxy wiki says the preferred order is:
 
