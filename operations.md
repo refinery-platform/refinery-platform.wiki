@@ -47,7 +47,7 @@ Actual log file locations:
 * `/var/log/apache2` - Apache/mod_wsgi
 
 ### AWS
-* `/vagrant/refinery/log` - Django dev server, Celery, Solr, Supervisor
+* `/srv/refinery-platform/refinery/log` - Django dev server, Celery, Solr, Supervisor
 * `/var/log/apache2` - Apache/mod_wsgi
 
 ## Galaxy cleanup
