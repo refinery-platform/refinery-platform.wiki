@@ -86,7 +86,7 @@ from .models import WaffleCone
 from .forms import WaffleConeForm
 from core.views import FoodMixin
 ```
-* Avoid using 'import *'
+* Avoid using 'import *'. It can cause name collisions that are tedious to track down.
 * [Why Import Structuring is Important!](https://github.com/parklab/refinery-platform/issues/771)
 
 * Naming rules:
@@ -205,3 +205,4 @@ Remember to delete feature, release and hotfix branches after they are merged - 
 * [Node.js Style Guide](https://github.com/felixge/node-style-guide)
 * [Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html)
 * [Domains and IP Addresses Reserved for Documentation – and Why You Should Use Them](https://blog.pivotal.io/pivotal-cloud-foundry/products/domains-and-ip-addresses-reserved-for-documentation-and-why-you-should-use-them)
+* [Galaxy Software Development Best Practices](https://toolshed.g2.bx.psu.edu/view/scottx611x/tophat2_with_gene_annotations)
