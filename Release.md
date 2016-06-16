@@ -17,10 +17,10 @@ This page describes how to create a release of the Refinery Platform and to depl
 Based on beta.stemcellcommons.org.
 
 #### CloudMan
-* Create Refinery user and API key then disable account registrations
-* Set system timezone to Eastern Time
-* Configure autoscaling (min: 1, max: 2, custom type: m4.2xlarge)
-* Associate Elastic IP for `galaxy-prod.aws.stemcellcommons.org` with the master node
+1. Follow [CloudMan deployment instructions](https://github.com/parklab/refinery-platform/wiki/Galaxy-CloudMan)
+1. Create Refinery user and API key then disable account registrations
+1. Set system timezone to Eastern Time
+1. Associate Elastic IP for `galaxy-prod.aws.stemcellcommons.org` with the master node
 
 #### Refinery
 1. [Spin up Refinery stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-installation)
