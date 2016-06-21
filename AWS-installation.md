@@ -45,10 +45,14 @@ set the `ADMIN_PASSWORD` entry in `config.yaml`.
 If not set, a reasonably secure password will be generated
 and placed in `aws-config/auto-config.yaml`.
 
-You can configure a list of users that are able to SSH in (they will have the equivalent of full admin access!).
-Users are identified by their `github.com` user names.
-The `SSH_USERS` key in the config file is a space-separated list of users to allow.
-Each user's public SSH key (keys, if there are multiple) is fetched from `github.com` using the public API.
+*SSH*. There are two ways to configure SSH access to the EC2 instance.
+The first is that the AWS EC2 key-pair that the instance is configured to be initialised with can be specified with the `KEY_NAME` configuration variable.
+This key-pair must already exist in the AWS account.
+The second is a list of users identified by their `github.com` user names.
+The `SSH_USERS` key in the config file is a space-separated list of users to allow;
+each user's public SSH key (keys, if there are multiple) is fetched from `github.com` using the public API.
+
+Note: anyone who can SSH in will have the equivalent of full admin access to the refinery instance.
 
 The `ADMIN`, `DEFAULT_FROM_EMAIL`, and `SERVER_EMAIL` entries should be an e-mail address that the AWS account is allowed to send e-mail from:
 
