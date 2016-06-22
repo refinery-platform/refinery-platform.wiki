@@ -54,6 +54,9 @@ each user's public SSH key (keys, if there are multiple) is fetched from `github
 
 Note: anyone who can SSH in will have the equivalent of full admin access to the refinery instance.
 
+Ex: 
+`SSH_USERS: scottx611x ngehlenborg`
+
 The `ADMIN`, `DEFAULT_FROM_EMAIL`, and `SERVER_EMAIL` entries should be an e-mail address that the AWS account is allowed to send e-mail from:
 
 ```yaml
