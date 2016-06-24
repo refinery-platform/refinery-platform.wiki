@@ -33,7 +33,7 @@ Development and production. To switch the Vagrant VM:
 ```bash
 fab vm conf:<dev|prod>
 ```
-Also, update the port (8000 in dev to 8000 in prod and vice versa) in the domain name of the Site object and restart all services.
+Also, update the port in the domain name of the Site object and restart all services (8000 in dev to 80 in prod and vice versa).
 Switching the site modes on AWS is not automated currently.
 
 ## Code deployment
