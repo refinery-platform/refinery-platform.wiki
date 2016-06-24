@@ -28,13 +28,23 @@ Most other service dependencies are installed using system packages and all are 
 ## Refinery configuration
 Configuration settings are stored in `refinery/config/config.json`. This file is created by Puppet from `refinery/config/config.json.erb` template during provisioning if it doesn't exist already. `config.json.erb` is populated with values set in the Puppet manifests: `deployment/manifests/default.pp` (when deploying in Vagrant environment) and `deployment/manifests/aws.pp` (when deploying in AWS environment).
 
-### Site modes
-Development and production. To switch the Vagrant VM:
+### Site configuration modes
+By default the VM starts in _dev_ mode. Also note that re-provisioning will reset the the VM to default settings.
+
+#### Description
+* **prod**: Production settings.
+* **dev**: Development settings. Starts Django in debug mode.
+* **djdt**: Development settings for Django Debug Toolbar.
+* **gdev**: UI development settings. Uses unminimized and raw CSS. Suitable for using `grunt watch`.
+
+#### Changing configurations
+Run the following commands on the host:
 ```bash
-fab vm conf:<dev|prod>
+$ workon refinery-deployment
+$ fab vm conf:<mode>
 ```
-Also, update the port in the domain name of the Site object and restart all services (8000 in dev to 80 in prod and vice versa).
-Switching the site modes on AWS is not automated currently.
+Then remove port 8000 from the domain name of the Site object.
+Note: Django dev server will not serve static files when prod mode is enabled (`DEBUG=False`).
 
 ## Code deployment
 To deploy the latest code from Github to Vagrant VM, run the following from the `refinery-deployment` environment on the host:
