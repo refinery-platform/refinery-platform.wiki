@@ -28,6 +28,14 @@ Most other service dependencies are installed using system packages and all are 
 ## Refinery configuration
 Configuration settings are stored in `refinery/config/config.json`. This file is created by Puppet from `refinery/config/config.json.erb` template during provisioning if it doesn't exist already. `config.json.erb` is populated with values set in the Puppet manifests: `deployment/manifests/default.pp` (when deploying in Vagrant environment) and `deployment/manifests/aws.pp` (when deploying in AWS environment).
 
+### Site modes
+Development and production. To switch the Vagrant VM:
+```bash
+fab vm conf:<dev|prod>
+```
+Also, update the port (8000 in dev to 8000 in prod and vice versa) in the domain name of the Site object and restart all services.
+Switching the site modes on AWS is not automated currently.
+
 ## Code deployment
 To deploy the latest code from Github to Vagrant VM, run the following from the `refinery-deployment` environment on the host:
 ```bash
