@@ -16,7 +16,11 @@ https://s3.amazonaws.com/biodata (reference data)
 * [Transcription factor binding during intestinal cell differentiation [TFB]](http://stemcellcommons.org/node/11610) (human)
 
 ### RNA-Seq
-[RNA-seq HL60](http://stemcellcommons.org/node/13293)
+
+#### Human
+* [E-MTAB-3766](https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-3766/) - Simulation-based assessment of differential transcript usage using RNA-seq data: a matter of counting
+* [E-MTAB-4119](https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-4119/) - Differential analyses for RNA-seq: transcript-level estimates improve gene-level inferences (chr1 only)
+* [RNA-seq HL60](http://stemcellcommons.org/node/13293) - private
 
 ## Galaxy tools and workflows
 
