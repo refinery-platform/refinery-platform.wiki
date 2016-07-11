@@ -156,7 +156,7 @@ parameters:
   type: string
 ```
 
-**Returns** a JSON object: *
+**Returns** a JSON object: 
    - facet_field_count: obj of attributes containing an array of fields and field counts
    - node_count: total nodes
    - attributes: array of attributes with interal_name, display_name, file_ext, and attribute type
@@ -166,8 +166,8 @@ parameters:
   "facet_field_counts": {
     "Month_Characteristics_10_5_s": [
       {
-        "count": 1,
-        "name": "April"
+        "count": "<integer>",
+        "name": "<string>"
       },
     ]
   },
@@ -202,6 +202,8 @@ parameters:
   description: assay uuid
   type: string
 
+**Returns** a JSON object: 
+```
 [
   {
     "assay": "<integer>",
@@ -214,4 +216,6 @@ parameters:
     "is_internal": "<boolean>",
     "id": "<integer>",
     "display_name": "Month"
-  },
+  }
+]
+```
