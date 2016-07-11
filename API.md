@@ -83,11 +83,11 @@ where:
 Endpoint: `api/v2/assays/`
 parameters: 
 * name: uuid
-- description: assay uuid
-- type: string
+    - description: assay uuid
+    - type: string
 * name: study
-- description: study uuid
-- type: string
+    - description: study uuid
+    - type: string
 
 Returns a JSON object:
 ```json
