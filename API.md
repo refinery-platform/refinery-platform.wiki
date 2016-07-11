@@ -203,7 +203,7 @@ parameters:
   type: string
 ```
 
-**Returns** a JSON object: 
+**Returns** an array: 
 
 ```
 [
@@ -270,4 +270,49 @@ parameters:
   "id": "<integer>",
   "display_name": "Month"
 }
+```
+
+## Node Group API V2
+Endpoint: `/api/v2/node_groups/`
+```
+GET
+parameters: 
+
+  name: uuid
+  description: node group uuid
+  type: string
+
+  name: assay
+  description: assay uuid
+  type: string
+```
+
+**Returns** a JSON object if Node Group Uuid is passed:
+```json
+{
+  "uuid": "<string>",
+  "node_count": "<integer>",
+  "is_implicit": "<boolean>",
+  "study": "<string>",
+  "assay": "<string>",
+  "is_current": "<boolean>",
+  "nodes": ["<string>","<string>"],
+  "name": "<string>"
+}
+```
+
+**Returns** an Array if Assay Uuid is passed:
+```json
+[
+ {
+   "uuid": "<string>",
+   "node_count": "<integer>",
+   "is_implicit": "<boolean>",
+   "study": "<string>",
+   "assay": "<string>",
+   "is_current": "<boolean>",
+   "nodes": ["<string>","<string>"],
+   "name": "<string>"
+ }
+]
 ```
