@@ -82,6 +82,7 @@ where:
 ## Assays API V2
 Endpoint: `/api/v2/assays/`
 ```
+**GET**
 parameters: 
 
   name: uuid
@@ -93,7 +94,7 @@ parameters:
   type: string
 ```
 
-Returns a JSON object:
+**Returns** a JSON object:
 ```json
 {
   "uuid": "<string>",
@@ -111,6 +112,7 @@ Returns a JSON object:
 
 Endpoint: `/api/v2/assays/:uuid/files/`
 ```
+**GET**
 parameters: 
 
   name: uuid
@@ -154,7 +156,7 @@ parameters:
   type: string
 ```
 
-Returns a JSON object: *
+**Returns** a JSON object: *
    - facet_field_count: obj of attributes containing an array of fields and field counts
    - node_count: total nodes
    - attributes: array of attributes with interal_name, display_name, file_ext, and attribute type
@@ -190,3 +192,26 @@ Returns a JSON object: *
   ]
 }
 ```
+
+## Assays API V2
+Endpoint: `/api/v2/assays/:uuid/attributes/`
+```
+**GET**
+parameters: 
+  name: uuid
+  description: assay uuid
+  type: string
+
+[
+  {
+    "assay": "<integer>",
+    "study": "<integer>",
+    "solr_field": "Month_Characteristics_10_5_s",
+    "rank": "<integer>",
+    "is_exposed": "<boolean>",
+    "is_facet": "<boolean>",
+    "is_active": "<boolean>",
+    "is_internal": "<boolean>",
+    "id": "<integer>",
+    "display_name": "Month"
+  },
