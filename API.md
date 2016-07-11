@@ -82,7 +82,7 @@ where:
 ## Assays API V2
 Endpoint: `/api/v2/assays/`
 ```
-**GET**
+GET
 parameters: 
 
   name: uuid
@@ -112,7 +112,7 @@ parameters:
 
 Endpoint: `/api/v2/assays/:uuid/files/`
 ```
-**GET**
+GET
 parameters: 
 
   name: uuid
@@ -196,7 +196,7 @@ parameters:
 ## Assays API V2
 Endpoint: `/api/v2/assays/:uuid/attributes/`
 ```
-**GET**
+GET
 parameters: 
   name: uuid
   description: assay uuid
@@ -220,4 +220,54 @@ parameters:
     "display_name": "Month"
   }
 ]
+```
+```
+PUT
+parameters: 
+
+    name: uuid
+    description: Assay uuid used as an identifier
+    type: string
+             
+    name: solr_field
+    description: Title of solr field used as an identifier
+    type: string
+            
+    name: rank
+    description: Position of the attribute in facet list and table
+    type: integer
+             
+    name: is_exposed
+    description: Show to non-owner users
+    type: boolean
+              
+    name: is_facet
+    description: Attribute used as facet
+    type: boolean
+              
+    name: is_active
+    description: Shown in table by default
+    type: boolean
+              
+    name: id
+    description: Attribute ID used as an identifier
+    type: integer
+             
+```
+
+**Returns** a JSON object: 
+
+```
+{
+  "assay": "<integer>",
+  "study": "<integer>",
+  "solr_field": "Month_Characteristics_10_5_s",
+  "rank": "<integer>",
+  "is_exposed": "<boolean>",
+  "is_facet": "<boolean>",
+  "is_active": "<boolean>",
+  "is_internal": "<boolean>",
+  "id": "<integer>",
+  "display_name": "Month"
+}
 ```
