@@ -78,3 +78,29 @@ where:
 where:
  * `"state"` is `"SUCCESS", "FAILURE", "PROGRESS" or "PENDING"`
  * `"percent_done"` is an integer with values 0 - 100
+
+## Assays API V2
+Endpoint: `api/v2/assays/`
+parameters: 
+- name: uuid
+  description: assay uuid
+  type: string
+- name: study
+  description: study uuid
+  type: string
+
+Returns a JSON object:
+```json
+{
+  "uuid": "<string>",
+  "study": "<integer>",
+  "measurement": "<string>",
+  "measurement_accession": "<string>",
+  "measurement_source": "<string>",
+  "technology": "<string>",
+  "technology_accession": "<string>",
+  "technology_source": "<string>",
+  "platform": "<string>",
+  "file_name": "<string>"
+}
+```
