@@ -80,7 +80,7 @@ where:
  * `"percent_done"` is an integer with values 0 - 100
 
 ## Assays API V2
-Endpoint: `api/v2/assays/`
+Endpoint: `/api/v2/assays/`
 ```
 parameters: 
 
@@ -106,5 +106,87 @@ Returns a JSON object:
   "technology_source": "<string>",
   "platform": "<string>",
   "file_name": "<string>"
+}
+```
+
+Endpoint: `/api/v2/assays/:uuid/files/`
+```
+parameters: 
+
+  name: uuid
+  description: assay uuid
+  type: string
+
+  name: is_annotation
+  description: Metadata
+  type: boolean
+         
+  name: filter_attribute
+  description: Filters for attributes fields
+  type: string
+         
+  name: include_facet_count
+  description: Enables facet counts in query response
+  type: boolean
+        
+  name: offset
+  description: Paginate offset response
+  type: integer
+              
+  name: limit
+  description: Maximum number of documents returned
+  type: integer
+            
+  name: attributes
+  description: Set of attributes to return separated by a comma
+  type: string
+            
+  name: facets
+  description: Specify facet fields separated by a comma
+  type: string
+        
+  name: pivots
+  description: List of fields to pivot separated by a comma
+  type: string
+            
+  name: sort
+  description: Order node response with field name asc/desc
+  type: string
+```
+
+Returns a JSON object: *
+   - facet_field_count: obj of attributes containing an array of fields and field counts
+   - node_count: total nodes
+   - attributes: array of attributes with interal_name, display_name, file_ext, and attribute type
+   - nodes: Array of all node objects
+```json
+{
+  "facet_field_counts": {
+    "Month_Characteristics_10_5_s": [
+      {
+        "count": 1,
+        "name": "April"
+      },
+    ]
+  },
+  "nodes_count": "<integer>",
+  "attributes": [
+    {
+      "display_name": "uuid",
+      "internal_name": "uuid"
+    },
+    {
+      "attribute_type": "Characteristics",
+      "file_ext": "s",
+      "display_name": "Month",
+      "internal_name": "Month_Characteristics_10_5_s"
+    }
+  ],
+  "nodes": [
+    {
+      "uuid": "<string>",
+      "Month_Characteristics_10_5_s": "<string>"
+    },
+  ]
 }
 ```
