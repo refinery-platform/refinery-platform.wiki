@@ -82,10 +82,10 @@ where:
 ## Assays API V2
 Endpoint: `api/v2/assays/`
 parameters: 
-- name: uuid
+* name: uuid
 - description: assay uuid
 - type: string
-- name: study
+* name: study
 - description: study uuid
 - type: string
 
