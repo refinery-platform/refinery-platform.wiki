@@ -201,8 +201,10 @@ parameters:
   name: uuid
   description: assay uuid
   type: string
+```
 
 **Returns** a JSON object: 
+
 ```
 [
   {
