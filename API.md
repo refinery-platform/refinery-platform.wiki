@@ -348,7 +348,7 @@ parameters:
    type: boolean
 ```
 
-**Returns** a JSON object if Node Group Uuid is passed:
+**Returns** a JSON object:
 ```json
 {
   "uuid": "<string>",
@@ -383,7 +383,7 @@ parameters:
    description: True will subtract nodes from all assay file nodes
    type: boolean
 ```
-**Returns** a JSON object if Node Group Uuid is passed:
+**Returns** a JSON object:
 ```json
 {
   "uuid": "<string>",
