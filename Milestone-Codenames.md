@@ -22,7 +22,7 @@ Refinery uses names of Massachusetts municipalities for milestones names. The or
 - ~~Upton~~
 - ~~Wakefield~~
 - ~~Yarmouth~~
-- Acton
+- ~~Acton~~
 - Barre
 - Canton
 - Danvers
