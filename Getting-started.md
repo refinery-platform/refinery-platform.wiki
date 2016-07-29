@@ -1,1 +1,1 @@
-Welcome to the Stem Cell Commons.
+Welcome to the Refinery Platform.
