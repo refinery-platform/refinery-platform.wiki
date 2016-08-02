@@ -3,3 +3,10 @@
 * Focus on unit tests. Write A LOT of these. These tests are much easier to write and debug vs. integration tests, and the more you have, the less integration tests you will need.
 
 [Testing in Django (Part 1) - Best Practices and Examples](https://realpython.com/blog/python/testing-in-django-part-1-best-practices-and-examples/)
+
+### Acceptance testing tools
+* [Selenium](http://docs.seleniumhq.org/) is a suite of tools specifically for automating web browsers ([Introduction to Django Selenium Testing](https://lincolnloop.com/blog/introduction-django-selenium-testing/))
+* [SeleniumBase](https://github.com/seleniumbase/SeleniumBase) - an open-source Python framework for jump-starting your browser automation and testing goals
+* [Splinter](https://github.com/cobrateam/splinter) - Python test framework for web applications
+* [Ghost Inspector](https://ghostinspector.com/) - automated UI testing made easy (100 tests per month free; more tests per month if you sign up for https://www.runscope.com/ ?)
+
