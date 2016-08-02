@@ -1,6 +1,9 @@
-**Make sure you are testing in production [mode](https://github.com/parklab/refinery-platform/wiki/operations#site-configuration-modes) and access the site via Apache on port 80 (http://192.168.50.50/)**
+* Test in [production mode](https://github.com/parklab/refinery-platform/wiki/operations#site-configuration-modes):
+ * on port 80 in Vagrant VM (http://192.168.50.50/)
+ * on port 443 in AWS (https://test.stemcellcommons.org)
+* Test in all [supported browsers](https://github.com/parklab/refinery-platform/blob/develop/README.md)
 
-## End-user use cases
+## Use cases
 
 ### Navbar
 * Login/Logout
