@@ -21,10 +21,16 @@
   3. Successful, failed, and unknown analysis
   4. Workflow
 
-### File Upload 
-* Successfully upload an ISA Archive file.
-* Verify uploaded DataSet is shown properly on Dashboard
+### Data set import
+* Successfully upload an ISA archive file
 * Tabular file + custom data upload, PCBC-mRNA-fixed-sample.txt
+* Verify that uploaded data sets are shown properly on the Dashboard
+
+### File Upload
+Upload data files:
+* smaller and larger than [`chunkSize`](https://github.com/parklab/refinery-platform/blob/2982a0ebd78db01bbb679647622fd601dda27173/refinery/ui/source/js/data-set-import/settings.js#L11)
+* one by one and several at once
+* test canceling uploads
 
 ### Dataset View: Display Table
 * Files View/Browse
