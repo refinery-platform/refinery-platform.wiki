@@ -161,7 +161,7 @@ aws rds create-db-snapshot --db-instance-identifier rds-refinery --db-snapshot-i
 (there are similar commands for snapshotting an EBS, but the only time I (drj) did it, I used the Web UI)
 
 ## Updating the stack
-1. Copy [`fabricrc.sample`](https://github.com/parklab/refinery-platform/blob/develop/fabricrc.sample) to your `$HOME` dir on the [host where you've configured your deployment environment](https://github.com/parklab/refinery-platform#configure-deployment-environment-on-the-host).
+1. Copy [`fabricrc.sample`](https://github.com/parklab/refinery-platform/blob/develop/fabricrc.sample) to your `$HOME` dir on the [host where you've configured your deployment environment](https://github.com/parklab/refinery-platform#configure-deployment-environment-on-the-host); set `test_branch` to the actual release branch (for example: `release-1.3.0`).
 1. Assign your Refinery EC2 instance public IP to `test_host` (and so on for other hosts).
 1. Run `fab test update` to update the `test_host` (from `refinery-deployment` virtual environment).
 
