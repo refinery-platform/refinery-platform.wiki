@@ -1,7 +1,7 @@
 This page describes how to create a release of the Refinery Platform and to deploy in production.
 
 1. Merge all features that are targeted for the release-to-be-built in to develop (from feature branches)
-1. [Create a release branch](http://nvie.com/posts/a-successful-git-branching-model/#creating-a-release-branch)
+1. [Create a release branch](http://nvie.com/posts/a-successful-git-branching-model/#creating-a-release-branch) (for example: `git checkout -b release-1.3.0 develop`)
 1. Bump up version number in `version.txt`, [create a changelog](Creation-of-CHANGELOG.md) and commit the changes
 1. Deploy release branch to AWS testing stack (a mirror of the production stack, including ELB)
 1. [Run tests](Testing-Requirements-before-Release) on AWS testing stack (*apply bug fixes in this branch rather than on the develop branch but adding large new features here is strictly prohibited*)
