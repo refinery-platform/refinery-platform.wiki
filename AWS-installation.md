@@ -162,7 +162,7 @@ aws rds create-db-snapshot --db-instance-identifier rds-refinery --db-snapshot-i
 
 ## Updating the stack
 1. Copy [`fabricrc.sample`](https://github.com/parklab/refinery-platform/blob/develop/fabricrc.sample) to your `$HOME` dir on the [host where you've configured your deployment environment](https://github.com/parklab/refinery-platform#configure-deployment-environment-on-the-host); set `test_branch` to the actual release branch (for example: `release-1.3.0`).
-1. Assign your Refinery EC2 instance public IP to `test_host` (and so on for other hosts).
+1. Obtain Refinery EC2 test instance public IP and assign it to `test_host` (and so on for other hosts if necessary).
 1. Run `fab test update` to update the `test_host` (from `refinery-deployment` virtual environment).
 
 _Notes_:
