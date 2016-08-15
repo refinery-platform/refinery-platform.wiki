@@ -128,6 +128,8 @@ aws cloudformation delete-stack --stack-name StackNameHere
 
 The `DeletionPolicy` applied to the stack means that before the RDS and the data volume EBS are destroyed, snapshots are taken.
 __These snapshots persist forever and will be charged to your AWS bill.__
+There are limits to the number of manual (RDS) snapshots an account can have, and these snapshots are counted as manual.
+If you reach this limit you will not be able to fully delete the stack; delete some snapshots and you should be able to proceed.
 
 These snapshots can be used to "reanimate" the stack with the data in the same state that it was when the stack was destroyed.
 To do that, supply the `RDS_SNAPSHOT` and `DATA_SNAPSHOT` identifiers
