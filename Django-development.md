@@ -57,3 +57,32 @@ Model diagram generated from commit:
 https://github.com/parklab/refinery-platform/commit/c107ba15029d30215e3a379448329a91a8911b1c
 
 ![model_diagram_5-24-16](https://cloud.githubusercontent.com/assets/5629547/15549646/8fecb39a-227b-11e6-97e8-0578e9f53360.png)
+
+# Adding new FileTypes/FileExtensions to Refinery:
+
+Sometimes we run into FileTypes & FileExtensions that Refinery doesn't know about. To combat this, we can add new types & extensions to our [fixture](https://github.com/parklab/refinery-platform/blob/develop/refinery/file_store/fixtures/initial_data.json)
+
+Any additions to this file should follow this style:
+
+ > NOTE: All file extensions that get added should be lowercase!
+
+``` json
+[
+  {
+    "model": "file_store.FileType",
+    "pk": 1,
+    "fields": {
+      "description": "Binary compressed SAM",
+      "name": "BAM"
+    }
+  },
+  {
+    "model": "file_store.FileExtension",
+    "pk": 1,
+    "fields": {
+      "name": "bam",
+      "filetype": 1
+    }
+  }
+]
+```
