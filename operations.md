@@ -79,16 +79,16 @@ Actual log file locations:
 
 CloudMan instructions:
 ```bash
-$ sudo su - galaxy
-$ cd /mnt/galaxy/galaxy-app
-$ source .venv/bin/activate
+sudo su - galaxy
+cd /mnt/galaxy/galaxy-app
+source .venv/bin/activate
 ```
 to purge histories and libraries (does not remove datasets from disk):
 ```bash
-$ ./scripts/cleanup_datasets/cleanup_datasets.py ./config/galaxy.ini -d 0 -r --purge_histories
-$ ./scripts/cleanup_datasets/cleanup_datasets.py ./config/galaxy.ini -d 0 -r --purge_libraries
+./scripts/cleanup_datasets/cleanup_datasets.py ./config/galaxy.ini -d 0 -r --purge_histories
+./scripts/cleanup_datasets/cleanup_datasets.py ./config/galaxy.ini -d 0 -r --purge_libraries
 ```
 to remove datasets from disk:
 ```bash
-$ ./scripts/cleanup_datasets/cleanup_datasets.py ./config/galaxy.ini -d 0 -r --purge_datasets
+./scripts/cleanup_datasets/cleanup_datasets.py ./config/galaxy.ini -d 0 -r --purge_datasets
 ```
