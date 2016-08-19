@@ -5,6 +5,7 @@
 
 ### Testing
 * https://github.com/refinery-platform/sample-data
+* https://github.com/parklab/refinery-platform/blob/develop/refinery/ui/source/sample-files/refinery-sample-metadata.tsv - tabular metadata sample
 * [rfc-test.zip](https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/sample-data/isa-tabs/rfc-test.zip) - ISA archive for testing with the Refinery test workflows
 * PCBC? - tabular
 
