@@ -3,15 +3,15 @@
 
 To start Supervisor daemon:
 ```bash
-$ supervisord
+supervisord
 ```
 To check status of processes under its control:
 ```bash
-$ supervisorctl status
+supervisorctl status
 ```
 To manage processes:
 ```bash
-$ supervisorctl <start|stop|restart> <process_name>
+supervisorctl <start|stop|restart> <process_name>
 ```
 **Please note**: Supervisor is not configured to start at boot time. It starts automatically only when VM is provisioned:
 * during the very first `vagrant up`
@@ -40,8 +40,8 @@ By default the VM starts in _dev_ mode. Also note that re-provisioning will rese
 #### Changing configurations
 Run the following commands on the host:
 ```bash
-$ workon refinery-deployment
-$ fab vm conf:<mode>
+workon refinery-deployment
+fab vm conf:<mode>
 ```
 Then remove port 8000 from the domain name of the Site object.
 Note: Django dev server will not serve static files when prod mode is enabled (`DEBUG=False`).
@@ -49,14 +49,14 @@ Note: Django dev server will not serve static files when prod mode is enabled (`
 ## Code deployment
 To deploy the latest code from Github to Vagrant VM, run the following from the `refinery-deployment` environment on the host:
 ```bash
-$ fab vm update
+fab vm update
 ```
 
 ## Logs
 
 Logs for Django dev server and Celery can be accessed using Supervisor:
 ```bash
-$ supervisorctl tail [-f] <runserver|celeryd:worker1|celeryd:worker2|celerybeat|celerycam>
+supervisorctl tail [-f] <runserver|celeryd:worker1|celeryd:worker2|celerybeat|celerycam>
 ```
 Actual log file locations:
 
