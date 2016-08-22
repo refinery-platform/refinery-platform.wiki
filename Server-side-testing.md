@@ -1,7 +1,9 @@
 ## Running tests
-```shell
+```bash
 workon refinery-platform
 ./manage.py test [--with-coverage]
+./manage.py test file_store/tests.py:FileStoreModuleTest
+./manage.py test file_store/tests.py:FileStoreModuleTest.test_file_path_parens
 ```
 
 ## Resources
