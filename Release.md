@@ -7,7 +7,7 @@ This page describes how to create a release of the Refinery Platform and to depl
 1. Deploy release branch to AWS testing stack (a mirror of the production stack, including ELB)
 1. [Run tests](Testing-Requirements-before-Release) on AWS testing stack (*apply bug fixes in this branch rather than on the develop branch but adding large new features here is strictly prohibited*)
 1. [Finish release branch](http://nvie.com/posts/a-successful-git-branching-model/#finishing-a-release-branch)
-1. Create a new Github release based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding release title and notes (summarize changes from the relevant portion of `CHANGELOG.md`)
+1. Create a new Github release based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding release title and notes (summarize changes from the relevant portion of `CHANGELOG.md`); for example: `git pull`, `git checkout master`, `git merge --no-ff release-1.3.0`, `git tag -a v1.3.0 -m "Release version 1.3.0"`, `git push --tags`
 1. [Deploy new master commit into production on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-installation#updating-the-stack)
 
 ## Notes
