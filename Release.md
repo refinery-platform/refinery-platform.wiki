@@ -9,6 +9,8 @@ This page describes how to create a release of the Refinery Platform and to depl
 1. [Finish release branch](http://nvie.com/posts/a-successful-git-branching-model/#finishing-a-release-branch)
 1. Create a new Github release based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding release title and notes (summarize changes from the relevant portion of `CHANGELOG.md`); for example: `git pull`, `git checkout master`, `git merge --no-ff release-1.3.0`, `git tag -a v1.3.0 -m "Release version 1.3.0"`, `git push --tags`
 1. [Deploy new master commit into production on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-installation#updating-the-stack)
+1. Merge bug fixes from the release branch back into develop: `git checkout develop`, `git merge --no-ff release-1.3.0`
+1. Delete release branch: `git branch -d release-1.3.0` (and on Github)
 
 ## Notes
 * Use `v` for versions and tag numbers (e.g., `v1.2.0`)
