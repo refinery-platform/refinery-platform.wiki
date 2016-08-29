@@ -10,3 +10,5 @@
 * [Splinter](https://github.com/cobrateam/splinter) - Python test framework for web applications
 * [Ghost Inspector](https://ghostinspector.com/) - automated UI testing made easy (100 tests per month free; more tests per month if you sign up for https://www.runscope.com/ghostinspector ?)
 * [UI Testing with Ghost Inspector](http://www.slideshare.net/harvardwww/ui-testing-with-ghost-inspector)
+* [Zombie.js](http://zombie.js.org/) - insanely fast, full-stack, headless browser testing using node.js
+* [PhantomJS](http://phantomjs.org/) is a headless WebKit scriptable with a JavaScript API
