@@ -24,7 +24,7 @@ Refinery uses names of Massachusetts municipalities for milestones names. The or
 - ~~Yarmouth~~
 - ~~Acton~~
 - ~~Barre~~
-- Canton
+- ~~Canton~~
 - Danvers
 - East Brookfield
 - Fall River
