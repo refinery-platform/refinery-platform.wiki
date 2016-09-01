@@ -86,6 +86,9 @@ by using a small number of manually verified e-mail address.
 User registration needs working e-mail (an e-mail is sent to a
 prospective account).
 
+If you have a TLS certificate, specify its ARN in the `TLS_CERTIFICATE` key of this config file.
+The ELB will be configured to accept HTTPS requests, and will redirect HTTP to HTTPS.
+
 ### Launching
 
 Launch the stack:
