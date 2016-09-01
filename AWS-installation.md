@@ -5,6 +5,15 @@ Configure the following prerequisites in your AWS account:
 - an admin e-mail address (for example, `refinery-registration@your-domain.org`) that is verified with SES. AWS has [instructions for verifying e-mail addresses](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses.html)
 - (in order to send registration emails) [move your account out of the SES sandbox](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/request-production-access.html)
 
+For production sites we recommend that you use HTTPS (TLS).
+In which case you will need a domain and a TLS certificate for that domain.
+Certificates can be obtained from Amazon Web Services;
+they are free of charge,
+but the domain administrator must approve the request.
+See [AWS Certificate Manager documentation](https://aws.amazon.com/certificate-manager/) for details.
+Note: if you already have a TLS certificate, that's okay too.
+You do not need to obtain your TLS certificate from Amazon, but it must be registered in the AWS Certificate Manager.
+
 Clone the code:
 ```shell
 git clone git@github.com:parklab/refinery-platform.git
