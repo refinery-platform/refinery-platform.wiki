@@ -101,6 +101,13 @@ Info display correctly
 ### About
 Info display correctly
 
+### IGV
+Make sure that Web-based and standalone IGV are functioning properly
+Make sure `.bam` files that have been imported into Refinery can be visualized in both IGVs at the most zoomed-in level
+
+### Tutorials
+Make sure you can run through each of the tutorials from `Help ?` in the navbar
+
 ## Admin use cases
 * Provision an instance from scratch both locally using Vagrant and on AWS (makes sure no errors are reported)
 * Check that the following is present:
