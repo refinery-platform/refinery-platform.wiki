@@ -32,6 +32,7 @@
       * http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s7_EV_E2_45min.subsample.fastq
 
 * Verify that uploaded data sets are shown properly on the Dashboard
+* Verify that references to remote files in the tabular file are only imported into Refinery when the `Make Import Permanent` box is checked
 * Verify that if one uploads a subset of the files referenced in a Tabular file that:
     * a: The subset of referenced files are automatically imported into Refinery
     * b: The rest of the files whose data files weren't manually uploaded have lightning bolts next to them (Which indicates their non-imported status)
