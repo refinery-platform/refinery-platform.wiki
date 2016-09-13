@@ -6,10 +6,11 @@ This page describes how to create a release of the Refinery Platform and to depl
    ```shell
    git checkout -b release-1.3.0 develop
    ```
-1. Bump up version number in `version.txt`, [create a changelog](Creation-of-CHANGELOG.md) and commit the changes
-1. Push release branch to Github, for example:
+1. Bump up version number in `version.txt` and [create a changelog](Creation-of-CHANGELOG.md)
+1. Commit the changes and push the release branch to Github, for example:
 
    ```shell
+   git commit -a -m "Bump version to 1.3.0"
    git push --set-upstream origin release-1.3.0
    ```
 1. [Spin up a testing stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-installation) using the new release branch, as well as EBS data volume and RDS snapshots from the production stack
