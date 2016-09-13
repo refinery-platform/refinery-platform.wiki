@@ -88,6 +88,7 @@ prospective account).
 
 If you have a TLS certificate, specify its ARN in the `TLS_CERTIFICATE` key of this config file.
 The ELB will be configured to accept HTTPS requests, and will redirect HTTP to HTTPS.
+If your certificate was provided by AWS you can get its ARN from ACM: `aws acm list-certificates`. Otherwise, you can get its ARN from IAM: `aws iam list-server-certificates`.
 
 ### Launching
 
