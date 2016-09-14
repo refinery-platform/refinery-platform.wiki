@@ -32,6 +32,7 @@
       * http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s7_EV_E2_45min.fastq.gz
       * http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s7_EV_E2_45min.subsample.fastq
 
+* Verify that the `Check Datafile Availability` button seems to be performing properly
 * Verify that uploaded data sets are shown properly on the Dashboard
 * Verify that references to remote files in the tabular file (hg19-metadata-s3.txt) are only imported into Refinery when the `Make Import Permanent` box is checked
 * Verify that if one uploads a subset of the files referenced in a Tabular file that:
