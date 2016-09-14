@@ -13,7 +13,7 @@
 2. Unzip `graph.db.zip`-> `graph.db`
 5. Change the ownership of `graph.db`: `sudo chown -R neo4j:nogroup /var/lib/neo4j/data/graph.db`
 6. Start the Neo4J service again: `sudo service neo4j-service start`
-7. Download the ontology fixtures at `https://github.com/refinery-platform/ontology-imports/blob/master/django-fixure-stemcellcommons.json` and load the fixture via `./manage.py loaddata <PATH_TO_FIXTURE/django-fixure-stemcellcommons.json>`.
+7. Download the ontology fixtures at `https://raw.githubusercontent.com/refinery-platform/ontology-imports/master/django-fixure-stemcellcommons.json` and load the fixture via `./manage.py loaddata <PATH_TO_FIXTURE/django-fixure-stemcellcommons.json>`.
 8. Import the annotations (using the -c "clear" flag): `./manage.py import_annotations -c`
 
 Now (if there are datasets already existing within the instance) you should be able to click the `Explore` button on the dashboard and see the [Satori](http://satori.refinery-platform.org/) data visualization tool in action!
