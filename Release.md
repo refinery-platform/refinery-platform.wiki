@@ -22,7 +22,7 @@ This page describes how to create a release of the Refinery Platform and to depl
    git checkout master
    git merge --no-ff release-1.3.0
    git tag -a v1.3.0 -m "Release version 1.3.0"
-   git push --tags
+   git push && git push --tags
    ```
 1. Create a new Github release based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding release title and notes (optional: summarize changes from the relevant portion of `CHANGELOG.md`)
 1. Publish the release on Github
@@ -38,8 +38,7 @@ This page describes how to create a release of the Refinery Platform and to depl
 1. [Deploy new master commit into production](https://github.com/parklab/refinery-platform/wiki/AWS-installation#updating-the-stack)
 
 ## Notes
-* Use `v` for versions and tag numbers (e.g., `v1.2.0`)
-* To share tags created locally: `git push --tags`
+Use `v` for versions and tag numbers (e.g., `v1.2.0`) but not for release branch names
 
 ### Manual steps required for production deployment
 Based on beta.stemcellcommons.org.
