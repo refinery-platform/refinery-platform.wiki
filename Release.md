@@ -26,7 +26,6 @@ This page describes how to create a release of the Refinery Platform and to depl
    git tag -a v1.3.0 -m "Release version 1.3.0"
    git push --tags
    ```
-1. [Deploy new master commit into production](https://github.com/parklab/refinery-platform/wiki/AWS-installation#updating-the-stack)
 1. Publish the release on Github
 1. Merge bug fixes from the release branch back into develop, for example:
 
@@ -37,6 +36,7 @@ This page describes how to create a release of the Refinery Platform and to depl
 1. Delete release branch locally (for example: `git branch -d release-1.3.0`) and on Github
 1. Delete test stack along with its EBS and RDS snapshots
 1. Delete production stack snapshots that were used to create the test stack
+1. [Deploy new master commit into production](https://github.com/parklab/refinery-platform/wiki/AWS-installation#updating-the-stack)
 
 ## Notes
 * Use `v` for versions and tag numbers (e.g., `v1.2.0`)
