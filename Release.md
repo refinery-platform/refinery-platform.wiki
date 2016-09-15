@@ -16,16 +16,15 @@ This page describes how to create a release of the Refinery Platform and to depl
 1. [Spin up a testing stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-installation) using the new release branch, as well as EBS data volume and RDS snapshots from the production stack
 1. Change site name and site domain in the Django admin to match the testing stack configuration and to avoid confusion with the production site
 1. [Run tests](Testing-Requirements-before-Release) on AWS testing stack (*apply bug fixes in this branch rather than on the develop branch but adding new features here is strictly prohibited*)
-1. [Finish release branch](http://nvie.com/posts/a-successful-git-branching-model/#finishing-a-release-branch)
-1. Create a new Github release based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding release title and notes (optional: summarize changes from the relevant portion of `CHANGELOG.md`), for example:
+1. [Finish release branch](http://nvie.com/posts/a-successful-git-branching-model/#finishing-a-release-branch):
 
    ```shell
-   git pull
    git checkout master
    git merge --no-ff release-1.3.0
    git tag -a v1.3.0 -m "Release version 1.3.0"
    git push --tags
    ```
+1. Create a new Github release based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding release title and notes (optional: summarize changes from the relevant portion of `CHANGELOG.md`)
 1. Publish the release on Github
 1. Merge bug fixes from the release branch back into develop, for example:
 
