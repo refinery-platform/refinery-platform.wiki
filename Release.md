@@ -24,8 +24,7 @@ This page describes how to create a release of the Refinery Platform and to depl
    git tag -a v1.3.0 -m "Release version 1.3.0"
    git push && git push --tags
    ```
-1. Create a new Github release based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding release title and notes (optional: summarize changes from the relevant portion of `CHANGELOG.md`)
-1. Publish the release on Github
+1. Publish the new release on Github based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding release title and notes (optional: summarize changes from the relevant portion of `CHANGELOG.md`)
 1. Merge bug fixes from the release branch back into develop, for example:
 
    ```shell
