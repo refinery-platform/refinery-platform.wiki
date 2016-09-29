@@ -156,6 +156,11 @@ For code documentation, use [js doc] (http://usejsdoc.org/).
  * For filenames, use . notation for file types or other identifies which are not the actual name. (example-file-name.spec.js)
  * For filenames, refrain from using the .tpls.html notation instead use .html. 
 
+# HTML/CSS
+ * Separate words in ID and class names by a hyphen
+ * Avoid qualifying ID and class names with type selectors
+ * When quoting attributes values, use double quotation marks.
+
 # Version control
 * We follow [Vincent Driessen's branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 * Smaller (more fine grained) commits are better than large ones (makes debugging and understanding changes easier)
@@ -199,6 +204,7 @@ Remember to delete feature, release and hotfix branches after they are merged - 
 * [jQuery JavaScript Style Guide](http://contribute.jquery.org/style-guide/js/)
 * [Google JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml)
 * [AngularJS Style Guide](https://mgechev.github.io/angularjs-style-guide/)
+* [Google HTM/CSS Style Guide] (https://google.github.io/styleguide/htmlcssguide.xml/)
 * [idiomatic.js: Principles of Writing Consistent, Idiomatic JavaScript](https://github.com/rwaldron/idiomatic.js/)
 * [Pragmatic.js code style guidelines](https://github.com/madrobby/pragmatic.js)
 * [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
