@@ -12,6 +12,7 @@
 ### Chip-Seq
 * Small mm9 data set (chr19)
 * [Transcription Factor Binding of p42 Isoform of C/EBPa](http://stemcellcommons.org/node/9283) (human)
+* [ChIP-Seq of C/EBPalpha 45 minutes post-induction with estradiol](http://stemcellcommons.org/node/13270) (human)
 * [Genome-wide maps of chromatin state in pluripotent and lineage-committed cells](http://stemcellcommons.org/node/12373) (mouse)
 * [Genome-wide maps of binding sites of Nanog-like and Mxtx2 in blastula stage zebrafish embryos](http://stemcellcommons.org/node/13880) (zebrafish)
 * [Transcription factor binding during intestinal cell differentiation [TFB]](http://stemcellcommons.org/node/11610) (human)
