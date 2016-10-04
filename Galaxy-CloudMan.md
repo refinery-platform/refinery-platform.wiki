@@ -42,7 +42,7 @@ Galaxy release 16.01 (AMI 16.03)
 * **Do not start analyses** until at least one worker node becomes available (otherwise jobs will fail)
 * Setting the minimum number of workers to `0` results in failed jobs due to a [bug in CloudMan](https://github.com/galaxyproject/cloudman/issues/49)
 * If you are cloning an existing shared cluster, the storage blocks on the Galaxy FS volume are restored from a snapshot and must be [initialized](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html) (pulled down from Amazon S3 and written to the volume). This can cause a significant IO performance drop when you start using the cluster for the first time. You can use the `dd` utility to read from all of the blocks on a volume: `sudo dd if=/dev/xvdf of=/dev/null bs=1M` where `/dev/xvdf` should be the Galaxy FS volume. This process could take a few hours to complete.
-* **Upon a restart of the cluster:** within Galaxy 16.04, the `api_key` of the Galaxy instance gets cleared and the `require_login` option in `galaxy.ini` reverts to `True`. To be able to run analyses again, a new `api_key` should be generated and used to [configure Refinery for Your Galaxy Instance](https://github.com/parklab/refinery-platform/wiki/setting-up-newer-galaxy#configure-refinery-for-your-galaxy-instance) and the `require_login` option should be set back to `False`
+* Do not restart clusters using "Reboot the cluster" option in the Admin console. This results in strange behavior. Shut down the cluster and then bring it up using Cloud Launch instead.
 
 ## Termination
 In the CloudMan Console:
