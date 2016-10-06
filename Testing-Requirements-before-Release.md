@@ -6,24 +6,28 @@
 ## Use cases
 
 ### Navbar
-* Login/Logout
 * User Name redirect to profile (should edit profile)
 * Global analysis popover should show running analyses and 10 recent analyses
-* Home/Collaboration/Statistics/About links
-
+* Selenium Tests (optional for manual testing)
+  * Registration
+  * Login/Logout
+  * Home/Collaboration/Statistics/About links
+  
 ### Dashboard
 * Dataset search
 * Dataset - collapse / expand preview
-* Dataset, analyses and workflows filter
+* Dataset, analyses, and workflows filter
 * Links
-  1. Add dataset
-  2. Dataset page
+  1. Upload dataset
+  2. Dataset page (open File Browser)
   3. Successful, failed, and unknown analysis
   4. Workflow
+* Preview
+  * Import shared ISA-Tab-based data set into user space
 
 ### Data set import
-* Successfully upload an ISA archive file
-* Tabular file + custom data upload 
+* Successfully upload an ISA archive file (use one from http://stemcellcommons.org/search/all-experiments)
+* Tabular file + custom data upload
    * Sample Tabular file (pointing to remote files): http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/hg19-metadata-s3.txt
    * Sample Tabular file (pointing to local files): http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/hg19-metadata-local.txt
    * Sample Data Files (for hg19-metadata-local.txt): 
@@ -32,12 +36,14 @@
       * http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s7_EV_E2_45min.fastq.gz
       * http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s7_EV_E2_45min.subsample.fastq
 
-* Verify that the `Check Datafile Availability` button seems to be performing properly
+* Confirm that sample data file can be downloaded
+* Verify that the `Check Availability of Datafiles` button is performing properly
+* Verify that navigating away from file upload tab will trigger alert (once meta data file has been selected)
 * Verify that uploaded data sets are shown properly on the Dashboard
 * Verify that references to remote files in the tabular file (hg19-metadata-s3.txt) are only imported into Refinery when the `Make Import Permanent` box is checked
 * Verify that if one uploads a subset of the files referenced in a Tabular file that:
     * a: The subset of referenced files are automatically imported into Refinery
-    * b: The rest of the files whose data files weren't manually uploaded have lightning bolts next to them (Which indicates their non-imported status)
+    * b: The rest of the files whose data files weren't manually uploaded have lightning bolts next to them (which indicates their non-imported status)
 
 ### File Upload
 Upload data files:
@@ -72,6 +78,7 @@ Upload data files:
 * Details
   1. Fields are populated correctly
   2. META DATA download link 
+  3. Import shared ISA-Tab-based data set into user space
 * Sharing
   1. Correct people are showing
   2. Profile links 
@@ -91,12 +98,12 @@ Upload data files:
   1. Zoom in/out on graph
   2. Drag view around
   3. Select/Deselect nodes
-  4. Blue toolbar
+  4. Are the layer/analysis/analysis group/workflow buttons working?
   5. Attributes Filter
-* Files View/Analyze
-* Files Views/Visualize
+* Does going to Files View/Analyze work?
+* Does going to Files Views/Visualize?
 
-### Collaboration 
+### Collaboration
 * Groups
   1. Add Group
   2. Edit Setting for group
@@ -115,11 +122,12 @@ Info display correctly
 Info display correctly
 
 ### IGV
-Make sure that Web-based and standalone IGV are functioning properly
-Make sure `.bam` files that have been imported into Refinery can be visualized in both IGVs at the most zoomed-in level
+* Make sure that Web-based and standalone IGV are functioning properly
+* Make sure `.bam` files that have been imported into Refinery can be visualized in both IGVs at the most zoomed-in level
+* Ensure that IGV can launch with all supported files 
 
 ### Tutorials
-Make sure you can run through each of the tutorials from `Help ?` in the navbar
+* Make sure you can run through each of the tutorials from `Help ?` in the navbar
 
 ## Admin use cases
 * Provision an instance from scratch both locally using Vagrant and on AWS (makes sure no errors are reported)
