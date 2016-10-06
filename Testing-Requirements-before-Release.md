@@ -43,23 +43,30 @@
       * http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s5_p42_E2_45min.subsample.fastq
       * http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s7_EV_E2_45min.fastq.gz
       * http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s7_EV_E2_45min.subsample.fastq
-* Confirm that sample data file can be downloaded
+* Confirm that example tabular metadata file can be downloaded
+* Confirm table preview displays correctly after selecting a file
+* Configure Metadata Import displays properly
+  * The Required fields (Title, Sample Identifier, Data File Column, Species Column) has default selection
+  * Check form validation by removing a required field 
+  * * Verify that references to remote files in the tabular file (hg19-metadata-s3.txt) are only imported into Refinery when the `Make Import Permanent` box is checked
+
+* Optional: Upload data files
+  * upload both smaller and larger than [`chunkSize`](https://github.com/parklab/refinery-platform/blob/2982a0ebd78db01bbb679647622fd601dda27173/refinery/ui/source/js/data-set-import/settings.js#L11)
+  * try uploading one by one mixing both smaller and larger files
+  * try uploading several at once mixing both smaller and larger files
+  * test canceling uploads
 * Verify that the `Check Availability of Datafiles` button is performing properly
 * Verify that navigating away from file upload tab will trigger alert (once meta data file has been selected)
-* Verify that uploaded data sets are shown properly on the Dashboard
-* Verify that references to remote files in the tabular file (hg19-metadata-s3.txt) are only imported into Refinery when the `Make Import Permanent` box is checked
 * Verify that if one uploads a subset of the files referenced in a Tabular file that:
     * a: The subset of referenced files are automatically imported into Refinery
     * b: The rest of the files whose data files weren't manually uploaded have lightning bolts next to them (which indicates their non-imported status)
+* After upload, verify the automatic redirect to file browser
+* After redirect to file browser, verify that uploaded data sets are shown properly on the Dashboard
 
 #### ISA-Tab Metadata tab
 * Successfully upload an ISA archive file (use one from http://stemcellcommons.org/search/all-experiments)
-
-### File Upload
-Upload data files:
-* smaller and larger than [`chunkSize`](https://github.com/parklab/refinery-platform/blob/2982a0ebd78db01bbb679647622fd601dda27173/refinery/ui/source/js/data-set-import/settings.js#L11)
-* one by one and several at once
-* test canceling uploads
+* After upload, verify the automatic redirect to file browser
+* After redirect to file browser, verify that uploaded data sets are shown properly on the Dashboard
 
 ### Dataset View: Display Table
 * Files View/Browse
