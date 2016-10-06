@@ -139,7 +139,9 @@ def get(url, qsargs=None, timeout=5.0):
     return request('get', url, qsargs=qsargs, timeout=timeout)
 ```
 
-# JavaScript
+# AngularJS and JavaScript
+
+[AngularJS Style Guide](https://mgechev.github.io/angularjs-style-guide/)
 
 For code documentation, use [js doc] (http://usejsdoc.org/).
  * use [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)
