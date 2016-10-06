@@ -13,8 +13,7 @@
   * Should show the latest analyses (whether running or completed)
     * Running analyses should show the three different stages
     * Completed analyses will show colored completion (success/failure) state.
-    * Click on link will redirect you to file browser - analysis fitered & close popover
-  * Click on an analysis link
+    * Click on analysis link will redirect you to file browser - analysis filtered & close popover
   * Click outside of popover to close
 
 * Selenium Tests (optional for manual testing)
@@ -26,7 +25,7 @@
 * Dataset search
 * Dataset - collapse / expand preview
 * Dataset, analyses, and workflows filter
-* Links
+* Check Links
   1. Upload dataset
   2. Dataset page (open File Browser)
   3. Successful, failed, and unknown analysis
@@ -35,7 +34,7 @@
   * Import shared ISA-Tab-based data set into user space
 
 ### Data set import
-* Successfully upload an ISA archive file (use one from http://stemcellcommons.org/search/all-experiments)
+#### Tabular Metadata tab is the default selection
 * Tabular file + custom data upload
    * Sample Tabular file (pointing to remote files): http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/hg19-metadata-s3.txt
    * Sample Tabular file (pointing to local files): http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/hg19-metadata-local.txt
@@ -44,7 +43,6 @@
       * http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s5_p42_E2_45min.subsample.fastq
       * http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s7_EV_E2_45min.fastq.gz
       * http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s7_EV_E2_45min.subsample.fastq
-
 * Confirm that sample data file can be downloaded
 * Verify that the `Check Availability of Datafiles` button is performing properly
 * Verify that navigating away from file upload tab will trigger alert (once meta data file has been selected)
@@ -53,6 +51,9 @@
 * Verify that if one uploads a subset of the files referenced in a Tabular file that:
     * a: The subset of referenced files are automatically imported into Refinery
     * b: The rest of the files whose data files weren't manually uploaded have lightning bolts next to them (which indicates their non-imported status)
+
+#### ISA-Tab Metadata tab
+* Successfully upload an ISA archive file (use one from http://stemcellcommons.org/search/all-experiments)
 
 ### File Upload
 Upload data files:
