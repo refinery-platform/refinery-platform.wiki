@@ -7,7 +7,16 @@
 
 ### Navbar
 * User Name redirect to profile (should edit profile)
-* Global analysis popover should show running analyses and 10 recent analyses
+* Global analysis popover
+  * Hover over icon, tooltip should appear 
+  * Should open when icon is clicked
+  * Should show the latest analyses (whether running or completed)
+    * Running analyses should show the three different stages
+    * Completed analyses will show colored completion (success/failure) state.
+    * Click on link will redirect you to file browser - analysis fitered & close popover
+  * Click on an analysis link
+  * Click outside of popover to close
+
 * Selenium Tests (optional for manual testing)
   * Registration
   * Login/Logout
