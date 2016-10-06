@@ -23,14 +23,18 @@
   
 ### Dashboard
 * Dataset search
-* Dataset - collapse / expand preview
 * Dataset, analyses, and workflows filter
 * Check Links
-  1. Upload dataset
-  2. Dataset page (open File Browser)
-  3. Successful, failed, and unknown analysis
-  4. Workflow
+  1. Collapse / expand preview
+  2. Upload dataset
+  3. Dataset page (open File Browser)
+  4. Successful, failed, and unknown analysis
+  5. Workflow
 * Preview
+  * Check links, view content in file browser, share, close, (if applicable source, pubmed, and analyses)
+  * Share module (for data set you own)
+    * Check changing permissions save
+    * Cancel modal
   * Import shared ISA-Tab-based data set into user space
 
 ### Data set import
