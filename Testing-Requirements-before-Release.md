@@ -34,7 +34,6 @@
     * Check sorting capabilities
   * Ownership and Modification icon should display correctly
   * For data sets with modification permission, should be able to delete data set
-  * Dataset, analyses, and workflows filter
   * Preview
     * Check links: view content in file browser, share, close, (if applicable source, pubmed, and analyses)
   * Share module (for data set you own)
