@@ -41,12 +41,14 @@
     * Check changing permissions save
     * Cancel modal
   * Import shared ISA-Tab-based data set into user space
+
 #### Analysis Panels
   * Check filters
   * Check successful, failed, and unknown analysis links 
   * Status, Ownership, and Modification icon should display correctly
   * Deletion icon should appear and work for analyses you own
-#### Workflow Panels
+
+#####  Workflow Panels
   * Check filters
   * Check workflow links
 
