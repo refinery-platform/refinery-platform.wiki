@@ -128,13 +128,19 @@
 * Groups
   1. Group links should update Members panel with correct members
   2. Permissions should show manager for appropriate groups
-  3. Check adding Group (form validations should show for duplicate names and too short names)
+  3. Add Group (form validations should show for duplicate names and too short names)
   4. Check Group Edit
      * If group manager, check delete group
      * If just member, leave group
 * Members
   1. Member links should redirect to user's profile
+  2. Permissions should show manager for appropriate groups
+  3. Add members by email address (form validation for invalid emails)
+     * See email address in pending invitations
+  4. Members Edit
+     * Check remove and demote actions
 * Pending Invitations
+  1. After inviting new members, check revoke and remove capability
 
 ### Email notifications
 Make sure email notifications go out when running on AWS
