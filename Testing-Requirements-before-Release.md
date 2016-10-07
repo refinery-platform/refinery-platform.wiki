@@ -31,7 +31,7 @@
   4. Successful, failed, and unknown analysis
   5. Workflow
 * Preview
-  * Check links, view content in file browser, share, close, (if applicable source, pubmed, and analyses)
+  * Check links: view content in file browser, share, close, (if applicable source, pubmed, and analyses)
   * Share module (for data set you own)
     * Check changing permissions save
     * Cancel modal
