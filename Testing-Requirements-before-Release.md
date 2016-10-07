@@ -22,20 +22,33 @@
   * Home/Collaboration/Statistics/About links
   
 ### Dashboard
-* Dataset search
-* Dataset, analyses, and workflows filter
-* Check Links
-  1. Collapse / expand preview
-  2. Upload dataset
-  3. Dataset page (open File Browser)
-  4. Successful, failed, and unknown analysis
-  5. Workflow
+#### Data Sets Panel
+  * Check Links
+    1. Collapse / expand preview
+    2. Upload dataset
+    3. Dataset page (open File Browser)
+  * Dataset search should return correct data set (validation for minimun length)
+  * Shopping Cart, Filter, Sort Icons 
+    * Add data sets to cart (click star) and remove data sets from cart
+    * Check filters
+    * Check sorting capabilities
+  * Ownership and Modification icon should display correctly
+  * For data sets with modification permission, should be able to delete data set
+  * Dataset, analyses, and workflows filter
 * Preview
   * Check links: view content in file browser, share, close, (if applicable source, pubmed, and analyses)
   * Share module (for data set you own)
     * Check changing permissions save
     * Cancel modal
   * Import shared ISA-Tab-based data set into user space
+#### Analysis Panels
+  * Check filters
+  * Check successful, failed, and unknown analysis links 
+  * Status, Ownership, and Modification icon should display correctly
+  * Deletion icon should appear and work for analyses you own
+#### Workflow Panels
+  * Check filters
+  * Check workflow links
 
 ### Data set import
 #### Tabular Metadata tab is the default selection
