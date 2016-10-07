@@ -1,5 +1,6 @@
 This page describes how to create a release of the Refinery Platform and to deploy it in production.
 
+1. Create snapshots of the EBS data volume and the RDS instance from the production stack
 1. Merge all features that are targeted for the release-to-be-built in to develop (from feature branches)
 1. [Create a release branch](http://nvie.com/posts/a-successful-git-branching-model/#creating-a-release-branch), for example:
 
