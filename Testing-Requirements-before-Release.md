@@ -126,11 +126,14 @@
 
 ### Collaboration
 * Groups
-  1. Add Group
-  2. Edit Setting for group
-  3. Group links
+  1. Group links should update Members panel with correct members
+  2. Permissions should show manager for appropriate groups
+  3. Check adding Group (form validations should show for duplicate names and too short names)
+  4. Check Group Edit
+     * If group manager, check delete group
+     * If just member, leave group
 * Members
-  1. Member links
+  1. Member links should redirect to user's profile
 * Pending Invitations
 
 ### Email notifications
