@@ -89,17 +89,15 @@
 * Files View/Browse
   1. Select/Deselect attribute filters
   2. Save a dataset selection group
-* Files View/Analyze
-**Single Input Workflow**
+*  Files View/Analyze
    1. Choose a single input workflow
    2. Run an analysis with type name
-**Paired Input Workflow**
-   1. Choose a paired input workflow 
-   2. Click new, type in a new name
-   3. Drag/Drop nodes into mapping area
-   4. Play with creating/deleting node pairs
-   5. Run an analysis
-   6. Delete File Mapping
+   3. Choose a paired input workflow 
+   4. Click new, type in a new name
+   5. Drag/Drop nodes into mapping area
+   6. Play with creating/deleting node pairs
+   7. Run an analysis
+   8. Delete File Mapping
 * Files View/Visualize
   1. Launch IGV
 * Attributes
