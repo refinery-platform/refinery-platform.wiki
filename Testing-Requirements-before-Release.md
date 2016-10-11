@@ -90,10 +90,10 @@
   1. Select/Deselect attribute filters
   2. Save a dataset selection group
 * Files View/Analyze
-####  Single Input Workflow
+**Single Input Workflow**
    1. Choose a single input workflow
    2. Run an analysis with type name
-####  Paired Input Workflow
+**Paired Input Workflow**
    1. Choose a paired input workflow 
    2. Click new, type in a new name
    3. Drag/Drop nodes into mapping area
