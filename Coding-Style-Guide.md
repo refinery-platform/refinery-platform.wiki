@@ -51,8 +51,7 @@
   * [CookBook](http://www.puppetcookbook.com/)
 * Free up AWS resources when done using them:
   * delete Refinery web stack
-  * delete Refinery data volume stack
-  * terminate RDS instance
+  * delete Refinery data volume snapshot and RDS snapshot
   * remove Galaxy CloudMan worker nodes or shut down the cluster
 
 # REST API
