@@ -165,7 +165,7 @@ Info display correctly
 ### IGV
 * Make sure that Web-based and standalone IGV are functioning properly
 * Make sure `.bam` files that have been imported into Refinery can be visualized in both IGVs at the most zoomed-in level
-* Ensure that IGV can launch with all supported files 
+* Examples of the filetypes supported by IGV.js are available at http://data.cloud.refinery-platform.org/?prefix=data/igv-sample/. They are: seg, gff, wig, bed, bedgraph, and vcf. 
 
 ### Tutorials
 * Make sure you can run through each of the tutorials from `Help ?` in the navbar
