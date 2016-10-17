@@ -19,12 +19,10 @@
 
 ### RNA-Seq
 
-[ReCount](http://bowtie-bio.sourceforge.net/recount/) - human, mouse, yeast, rat, worm, and fly
-
-#### Human
-* [E-MTAB-3766](https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-3766/) - Simulation-based assessment of differential transcript usage using RNA-seq data: a matter of counting (paired end)
-* [E-MTAB-4119](https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-4119/) - Differential analyses for RNA-seq: transcript-level estimates improve gene-level inferences (paired end, chr1 only)
-* [RNA-seq HL60](http://stemcellcommons.org/node/13293) - private
+* [ReCount](http://bowtie-bio.sourceforge.net/recount/) - human, mouse, yeast, rat, worm, and fly
+* [E-MTAB-3766](https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-3766/) - Simulation-based assessment of differential transcript usage using RNA-seq data: a matter of counting (paired end) - human and fly
+* [E-MTAB-4119](https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-4119/) - Differential analyses for RNA-seq: transcript-level estimates improve gene-level inferences (paired end, chr1 only?) - human
+* [RNA-seq HL60](http://stemcellcommons.org/node/13293) - private, human
 
 ## Galaxy tools and workflows
 
