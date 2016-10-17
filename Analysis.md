@@ -18,11 +18,10 @@
 * [Transcription factor binding during intestinal cell differentiation [TFB]](http://stemcellcommons.org/node/11610) (human)
 
 ### RNA-Seq
-
-* [ReCount](http://bowtie-bio.sourceforge.net/recount/) - human, mouse, yeast, rat, worm, and fly
-* [E-MTAB-3766](https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-3766/) - Simulation-based assessment of differential transcript usage using RNA-seq data: a matter of counting (paired end) - human and fly
-* [E-MTAB-4119](https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-4119/) - Differential analyses for RNA-seq: transcript-level estimates improve gene-level inferences (paired end, chr1 only?) - human
-* [RNA-seq HL60](http://stemcellcommons.org/node/13293) - private, human
+* [ReCount](http://bowtie-bio.sourceforge.net/recount/) (human, mouse, yeast, rat, worm, and fly)
+* [E-MTAB-3766](https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-3766/) - Simulation-based assessment of differential transcript usage using RNA-seq data: a matter of counting (human and fly) - paired end
+* [E-MTAB-4119](https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-4119/) - Differential analyses for RNA-seq: transcript-level estimates improve gene-level inferences (human) - paired end, chr1 only(?)
+* [RNA-seq HL60](http://stemcellcommons.org/node/13293) (human) - paired end, private
 
 ## Galaxy tools and workflows
 
