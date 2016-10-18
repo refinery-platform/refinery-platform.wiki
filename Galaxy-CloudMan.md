@@ -13,7 +13,7 @@ Galaxy release 16.01 (AMI 16.03)
   * Show advanced startup options:
     * EBS-optimized: _select_
     * Key pair - _click to fetch_ (select your SSH key pair)
-    * Shared cluster string: `cm-5d6fda0861ed861f28be20fb4650f576/shared/2016-05-18--20-37`
+    * Shared cluster string: `cm-5d6fda0861ed861f28be20fb4650f576/shared/2016-10-13--21-32`
 1. Click _Create a cluster_ button
 1. On the next screen click the IP address to access the cluster when it becomes available
 1. In the new window or tab, log in with the username `ubuntu` and the password you have selected previously
