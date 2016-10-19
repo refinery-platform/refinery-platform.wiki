@@ -60,29 +60,7 @@ https://github.com/parklab/refinery-platform/commit/c107ba15029d30215e3a37944832
 
 # Adding new FileTypes/FileExtensions to Refinery:
 
-Sometimes we run into FileTypes & FileExtensions that Refinery doesn't know about. To combat this, we can add new types & extensions to our [fixture](https://github.com/parklab/refinery-platform/blob/develop/refinery/file_store/fixtures/initial_data.json)
+Sometimes we run into FileTypes & FileExtensions that Refinery doesn't know about. To combat this, we can add new types & extensions using a data migration.
 
-Any additions to this file should follow this style:
-
- > NOTE: All file extensions that get added should be lowercase!
-
-``` json
-[
-  {
-    "model": "file_store.FileType",
-    "pk": 1,
-    "fields": {
-      "description": "Binary compressed SAM",
-      "name": "BAM"
-    }
-  },
-  {
-    "model": "file_store.FileExtension",
-    "pk": 1,
-    "fields": {
-      "name": "bam",
-      "filetype": 1
-    }
-  }
-]
+See here for a good example: https://github.com/parklab/refinery-platform/blob/develop/refinery/file_store/migrations/0013_filetypes_and_fileextensions.py
 ```
