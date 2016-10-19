@@ -44,16 +44,16 @@ This page describes how to create a release/hotfix for the Refinery Platform and
    git checkout -b hotfix-1.3.1 master
    ```
 1. Bump up version number in `version.txt` and [create a changelog](Creation-of-CHANGELOG.md)
-1. Commit the changes and push the release branch to Github, for example:
+1. Commit the changes and push the hotfix branch to Github, for example:
 
    ```shell
    git commit -a -m "Bump version to 1.3.1"
    git push --set-upstream origin hotfix-1.3.1
    ```
-1. [Spin up a testing stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-installation) using the new release branch, as well as EBS data volume and RDS snapshots from the production stack
+1. [Spin up a testing stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-installation) using the new hotfix branch, as well as EBS data volume and RDS snapshots from the production stack
 1. Change site name and site domain in the Django admin to match the testing stack configuration and to avoid confusion with the production site
 1. [Run tests](Testing-Requirements-before-Release) on AWS testing stack (*apply bug fixes in this branch rather than on the develop branch but adding new features here is strictly prohibited*)
-1. [Finish release branch](http://nvie.com/posts/a-successful-git-branching-model/#finishing-a-release-branch):
+1. Finish hotfix branch:
 
    ```shell
    git checkout master
@@ -61,7 +61,7 @@ This page describes how to create a release/hotfix for the Refinery Platform and
    git tag -a v1.3.1 -m "Hotfix version 1.3.1"
    git push && git push --tags
    ```
-1. Publish the new release on Github based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding release title (for example: "Version 1.3.1") and optional notes (summarize changes from the relevant portion of `CHANGELOG.md`)
+1. Publish the new release on Github based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding hotfix title (for example: "Version 1.3.1") and optional notes (summarize changes from the relevant portion of `CHANGELOG.md`)
 1. Merge bug fixes from the release branch back into develop, for example:
 
    ```shell
