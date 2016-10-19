@@ -37,7 +37,7 @@ This page describes how to create a release/hotfix for the Refinery Platform and
 1. Delete production stack snapshots that were used to create the test stack
 1. [Deploy new master commit into production](https://github.com/parklab/refinery-platform/wiki/AWS-installation#updating-the-stack)
 
-## **Creating a Hotfix:**
+## **Steps for creating a Hotfix:**
 1. [Create a hotfix branch](http://nvie.com/posts/a-successful-git-branching-model/#creating-the-hotfix-branch), for example:
 
    ```shell
