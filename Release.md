@@ -1,5 +1,6 @@
 This page describes how to create a release/hotfix for the Refinery Platform and to deploy it in production.
-## **Steps for creating a Release:**
+
+## Steps for creating a standard release
 1. Create snapshots of the EBS data volume and the RDS instance from the production stack
 1. Merge all features that are targeted for the release-to-be-built in to develop (from feature branches)
 1. [Create a release branch](http://nvie.com/posts/a-successful-git-branching-model/#creating-a-release-branch), for example:
@@ -37,7 +38,7 @@ This page describes how to create a release/hotfix for the Refinery Platform and
 1. Delete production stack snapshots that were used to create the test stack
 1. [Deploy new master commit into production](https://github.com/parklab/refinery-platform/wiki/AWS-installation#updating-the-stack)
 
-## **Steps for creating a Hotfix:**
+## Steps for creating a hotfix release
 1. [Create a hotfix branch](http://nvie.com/posts/a-successful-git-branching-model/#creating-the-hotfix-branch), for example:
 
    ```shell
@@ -72,7 +73,7 @@ This page describes how to create a release/hotfix for the Refinery Platform and
 1. Delete test stack along with its EBS and RDS snapshots
 1. Delete production stack snapshots that were used to create the test stack
 1. [Deploy new master commit into production](https://github.com/parklab/refinery-platform/wiki/AWS-installation#updating-the-stack)
-+
+
 ## Notes
 Use `v` for versions and tag numbers (e.g., `v1.2.0`) but not for release branch names
 
