@@ -16,6 +16,7 @@ Galaxy release 16.01 (AMI 16.03)
     * Shared cluster string: `cm-5d6fda0861ed861f28be20fb4650f576/shared/2016-10-13--21-32`
 1. Click _Create a cluster_ button
 1. On the next screen click the IP address to access the cluster when it becomes available
+1. Add cluster name to the newly created Galaxy EBS volume using AWS console
 1. In the new window or tab, log in with the username `ubuntu` and the password you have selected previously
 1. It will take a few minutes for all the applications to get setup and once that is done, a message popup will inform you that the cluster is ready for use
 
