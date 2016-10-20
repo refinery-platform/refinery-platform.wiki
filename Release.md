@@ -62,7 +62,7 @@ This page describes how to create a release/hotfix for the Refinery Platform and
    git push && git push --tags
    ```
 1. Publish the new release on Github based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding hotfix title (for example: "Version 1.3.1") and optional notes (summarize changes from the relevant portion of `CHANGELOG.md`)
-1. Merge bug fixes from the release branch back into develop, for example:
+1. Merge bug fixes from the hotfix branch back into develop, for example:
 
    ```shell
    git checkout develop
