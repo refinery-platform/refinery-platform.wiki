@@ -35,6 +35,7 @@
 * [Security](Security)
 
 **[Testing](Testing)**
+* [Acceptance testing](Acceptance-testing)
 * [Server-side testing](Server-side-testing)
 * [Client-side testing](Client-side-testing)
 * [Release Testing Requirements](Testing-Requirements-before-Release)
