@@ -143,6 +143,17 @@ def get(url, qsargs=None, timeout=5.0):
 
 [AngularJS Style Guide](https://mgechev.github.io/angularjs-style-guide/)
 
+Ordering Dependencies (alphabetize with groups)
+- 3rd parties 
+- Custom dependencies
+```
+module.factory('Service', function ($rootScope, $timeout, MyCustomDependency1, MyCustomDependency2) {
+  return {
+    //Something
+  };
+});
+```
+
 [Javascript](https://github.com/airbnb/javascript/)
 
 For code documentation, use [js doc] (http://usejsdoc.org/).
