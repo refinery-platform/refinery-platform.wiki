@@ -6,6 +6,7 @@
 ## Use cases
 
 ### Navbar
+* Registration
 * User Name redirect to profile (should edit profile)
 * Global analysis popover
   * Hover over icon, tooltip should appear 
@@ -17,7 +18,6 @@
   * Click outside of popover to close
 
 * Selenium Tests (optional for manual testing)
-  * Registration
   * Login/Logout
   * Home/Collaboration/Statistics/About links
   
