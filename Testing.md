@@ -9,7 +9,6 @@ We are using [pytest-selenium](https://github.com/pytest-dev/pytest-selenium) to
 
 * We could use a different Python test framework, but the integration with pytest-selenium is particularly smooth.
 * There is no point in trying other headless browser options, like PhantomJS: PhantomJS, in particular, is based on browser code that is far out of date, and doesn't support all the functionality we need.
-* Selenium can, theoretically, be used to target other browsers besides FF, but Chrome, for instance, requires another piece of software to make the communication possible. Not worth the trouble for now.
 * The Selenium API is available for multiple languages, but it's essentially the same everywhere: Don't be scared if the SO link is for Selenium in Java: You'll be able to translate what you learn.
 
 Older links:
