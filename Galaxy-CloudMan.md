@@ -19,6 +19,7 @@ Galaxy release 16.01 (AMI 16.03)
 1. Add cluster name to the newly created Galaxy EBS volume using AWS console
 1. In the new window or tab, log in with the username `ubuntu` and the password you have selected previously
 1. It will take a few minutes for all the applications to get setup and once that is done, a message popup will inform you that the cluster is ready for use
+1. Set the name of the Galaxy EBS volume to the name of the cluster using the AWS console (this makes it a lot easier to identify them later)
 
 ### Launching an existing cluster
 1. Open http://cloudman.aws.stemcellcommons.org/launch in your browser
