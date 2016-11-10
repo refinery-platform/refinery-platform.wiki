@@ -1,7 +1,6 @@
 This page describes how to create a release/hotfix for the Refinery Platform and to deploy it in production.
 
 ## Steps for creating a standard release
-1. Create snapshots of the EBS data volume and the RDS instance from the production stack
 1. Merge all features that are targeted for the release-to-be-built in to develop (from feature branches)
 1. [Create a release branch](http://nvie.com/posts/a-successful-git-branching-model/#creating-a-release-branch), for example:
 
@@ -15,6 +14,7 @@ This page describes how to create a release/hotfix for the Refinery Platform and
    git commit -a -m "Bump version to 1.3.0"
    git push --set-upstream origin release-1.3.0
    ```
+1. Create snapshots of the EBS data volume and the RDS instance from the production stack
 1. [Spin up a testing stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-installation) using the new release branch, as well as EBS data volume and RDS snapshots from the production stack
 1. Change site name and site domain in the Django admin to match the testing stack configuration and to avoid confusion with the production site
 1. [Run tests](Testing-Requirements-before-Release) on AWS testing stack (*apply bug fixes in this branch rather than on the develop branch but adding new features here is strictly prohibited*)
