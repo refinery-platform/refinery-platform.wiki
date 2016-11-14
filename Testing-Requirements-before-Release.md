@@ -27,7 +27,7 @@
     1. Collapse / expand preview
     2. Upload dataset
     3. Dataset page (open File Browser)
-  * Dataset search should return correct data set (validation for minimun length)
+  * Dataset search should return correct data set (validation for minimum length)
   * Shopping Cart, Filter, Sort Icons 
     * Add data sets to cart (click star) and remove data sets from cart
     * Check filters
