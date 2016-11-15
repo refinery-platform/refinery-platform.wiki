@@ -185,6 +185,9 @@ _Notes_:
 * UI code will be rebuilt
 * relevant services will be restarted
 * see [`fabfile.py`](https://github.com/parklab/refinery-platform/blob/develop/fabfile.py) for details
+* system configuration changes *will not* be applied
+
+To update system and/or CloudFormation configuration it is necessary to delete and re-create the stack (make sure to check out the correct code commit before running the `make web-stack` command).
 
 ## Troubleshooting
 * Output of deployment scripts (Bash and Puppet) is stored in `/var/log/cloud-init-output.log`
