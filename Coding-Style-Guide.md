@@ -108,8 +108,10 @@ logger.info("%s went %s wrong", 42, 'very')
 ```
 * Pass file objects instead of file paths (for code testability and portability). For example, use `FileStoreItem.get_file_object()` to get a file object.
 * Use [`urlparse.urljoin()`](https://docs.python.org/2/library/urlparse.html#urlparse.urljoin) and [`'/'.join()`](https://docs.python.org/2/library/stdtypes.html#str.join) to construct URL paths
-* Use `except ValueError as e:` instead of `except ValueError, e:` (https://docs.python.org/2/tutorial/errors.html#handling-exceptions)
-* Do not use bare `except:` clause (https://docs.python.org/2/howto/doanddont.html#except)
+* Exception handling:
+ * Use `except ValueError as e:` instead of `except ValueError, e:` (https://docs.python.org/2/tutorial/errors.html#handling-exceptions)
+ * Do not use bare `except:` clause (https://docs.python.org/2/howto/doanddont.html#except)
+ * Every HTTP request to external services in must be wrapped in a `try` block
 * [Use parens (...) for continuations](https://github.com/amontalenti/elements-of-python-style#use-parens--for-continuations):
 ```python
 # bad
