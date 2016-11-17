@@ -5,6 +5,8 @@
 
 ## Use cases
 
+> NOTE: an `(S)` before a step below denotes that there is a automated Selenium test for that behavior
+
 ### Navbar
 * (S) Login/Logout
 * (S) Home/Collaboration/Statistics/About links
