@@ -6,26 +6,25 @@
 ## Use cases
 
 ### Navbar
-* Registration
-* User Name redirect to profile (should edit profile)
+* (S) Login/Logout
+* (S) Home/Collaboration/Statistics/About links
+* (S) Registration
+* (S) User Name redirect to profile (should edit profile)
 * Global analysis popover
   * Hover over icon, tooltip should appear 
-  * Should open when icon is clicked
-  * Should show the latest analyses (whether running or completed)
+  * (S) Should open when icon is clicked
+  * (S) Should show the latest analyses (whether running or completed)
     * Running analyses should show the three different stages
     * Completed analyses will show colored completion (success/failure) state.
     * Click on analysis link will redirect you to file browser - analysis filtered & close popover
-  * Click outside of popover to close
-
-* Selenium Tests (optional for manual testing)
-  * Login/Logout
-  * Home/Collaboration/Statistics/About links
+  * (S) Click outside of popover to close
+  
   
 ### Dashboard
 #### Data Sets Panel
   * Check Links
-    1. Collapse / expand preview
-    2. Upload dataset
+    1. (S) Collapse / expand preview
+    2. (S) Upload dataset
     3. Dataset page (open File Browser)
   * Dataset search should return correct data set (validation for minimum length)
   * Shopping Cart, Filter, Sort Icons 
@@ -157,7 +156,7 @@
 Make sure email notifications go out when running on AWS
 
 ### Statistics
-Info display correctly
+(S) Info display correctly
 
 ### About
 Info display correctly
