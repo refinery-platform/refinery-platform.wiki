@@ -36,7 +36,6 @@ This page describes how to create a release/hotfix for the Refinery Platform and
 1. Delete release branch locally (for example: `git branch -d release-1.3.0`) and on Github
 1. Delete the test stack along with its EBS and RDS snapshots (including automatic backups if any)
 1. Delete production stack snapshots that were used to create the test stack
-1. [Deploy new master commit into production](https://github.com/parklab/refinery-platform/wiki/AWS-installation#updating-the-stack)
 
 ## Steps for creating a hotfix release
 1. [Create a hotfix branch](http://nvie.com/posts/a-successful-git-branching-model/#creating-the-hotfix-branch), for example:
