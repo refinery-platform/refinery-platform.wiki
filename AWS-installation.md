@@ -102,12 +102,12 @@ Each stack has a unique and very long identifier, which is output by the `create
 each stack has a unique name which is `refinery-web-ISO8601DATETIME`;
 the stack can be tagged (this isn't done automatically yet).
 
-The stack generally will not have a predictable or stable IP address.
-
-You can, by hand, give your instance a stable IP address by creating an Elastic IP (AWS EC2 web console) and attaching it to the EC2 instance when the instance is up.
-Otherwise, you have to find out the IP address of the EC2 instance that the stack creates (use the EC2 panel of the AWS web console), then use a web browser to connect to that IP address.
-
-If you use an Elastic IP then you can create a DNS (A) record to give the stack a proper name (eg, myinstance.example.org).
+Create a Route 53 record using the site name pointing to the ELB DNS name:
+* Type: `A - IPv4 address`
+* Alias: `Yes`
+* Alias Target: `<ELB load balancer name>`
+* Routing Policy: `Simple`
+* Evaluate Target Health: `No`
 
 The configuration of the stack is recorded in a single JSON file and this is stored in an S3 bucket;
 a fresh S3 object is created to store the configuration and its location is output.
