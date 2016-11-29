@@ -102,7 +102,7 @@ Each stack has a unique and very long identifier, which is output by the `create
 each stack has a unique name which is `refinery-web-ISO8601DATETIME`;
 the stack can be tagged (this isn't done automatically yet).
 
-Create a Route 53 record using the site name pointing to the ELB DNS name:
+Create a Route 53 record using the SITE_URL from `config.yaml` to point to the ELB DNS name:
 * Type: `A - IPv4 address`
 * Alias: `Yes`
 * Alias Target: `<ELB load balancer name>`
