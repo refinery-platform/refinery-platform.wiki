@@ -7,9 +7,9 @@
 ##Steps to install:
 
 1. Log into the EC2 instance.
-2. Download the Neo4J DB backup located in our `data.cloud.refinery-platform.org` S3 bucket: `http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/stem-cell-commons/neo4j/2015/graph.db.zip` to `/var/lib/neo4j/data/`.
+2. Download the Neo4J DB backup located in our `data.cloud.refinery-platform.org` S3 bucket: `wget http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/stem-cell-commons/neo4j/2015/graph.db.zip` to `/var/lib/neo4j/data/`.
 3. Stop the Neo4J service: `sudo service neo4j-service stop`.
-4. Remove the current (empty) database. `rm -rf graph.db`. (Assuming you cd'ed into `/var/lib/neo4j/data/`)
+4. Remove the current (empty) database. `sudo rm -rf graph.db`. (Assuming you cd'ed into `/var/lib/neo4j/data/`)
 2. Unzip `graph.db.zip`-> `graph.db`
 5. Change the ownership of `graph.db`: `sudo chown -R neo4j:nogroup /var/lib/neo4j/data/graph.db`
 6. Start the Neo4J service again: `sudo service neo4j-service start`
