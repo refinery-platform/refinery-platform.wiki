@@ -44,7 +44,7 @@ This page describes how to create a release/hotfix for the Refinery Platform and
    git checkout -b hotfix-1.3.1 master
    ```
 1. Make required changes
-1. Bump up version number in `version.txt` and [create a changelog](Creation-of-CHANGELOG.md)
+1. Bump up version number in `version.txt`
 1. Commit the changes and push the hotfix branch to Github, for example:
 
    ```shell
