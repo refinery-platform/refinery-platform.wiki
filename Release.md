@@ -83,14 +83,11 @@ Based on beta.stemcellcommons.org.
 1. Follow [CloudMan deployment instructions](https://github.com/parklab/refinery-platform/wiki/Galaxy-CloudMan)
 1. Create Refinery user and API key then disable account registrations
 1. Set system timezone to Eastern Time
-1. Associate Elastic IP for `galaxy-prod.aws.stemcellcommons.org` with the master node
+1. Create or update the CNAME record for `galaxy-prod.aws.stemcellcommons.org` using the hostname of master node
 
 #### Refinery
 1. [Spin up Refinery stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-installation)
-1. Configure HTTPS:
- * Set up Apache to redirect from HTTP to HTTPS
- * Set up ELB with the TLS certificate and add Refinery EC2 instance to it
 1. [Import data sets](https://github.com/parklab/refinery-platform/wiki/import-isatabs) (if necessary)
 1. [Import ontologies for exploration tools](https://github.com/parklab/refinery-platform/wiki/Importing-ontologies-and-annotations-from-a-pre-imported-Neo4J-database) (if necessary)
 1. Apply branding: logo and About page (`/admin/flatblocks/flatblock/`)
-1. Connect to `galaxy-prod.aws.stemcellcommons.org`
+1. Set up connect to `galaxy-prod.aws.stemcellcommons.org`
