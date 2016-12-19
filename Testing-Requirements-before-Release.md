@@ -14,12 +14,12 @@
 * (S) User Name redirect to profile (should edit profile)
 * Global analysis popover
   * Hover over icon, tooltip should appear 
-  * (S) Should open when icon is clicked
-  * (S) Should show the latest analyses (whether running or completed)
+  * Should open when icon is clicked
+  * Should show the latest analyses (whether running or completed)
     * Running analyses should show the three different stages
     * Completed analyses will show colored completion (success/failure) state.
     * Click on analysis link will redirect you to file browser - analysis filtered & close popover
-  * (S) Click outside of popover to close
+  * Click outside of popover to close
   
   
 ### Dashboard
