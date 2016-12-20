@@ -22,6 +22,7 @@
 * [API](API)
 * [Django](Django-development)
 * [Client & UI](Client-&-UI-development)
+* [Copy Style Guide](Copy-Style-Guide)
 * [Solr](Solr-development)
 * [Celery](Celery-development)
 * [Neo4J](Neo4J)
