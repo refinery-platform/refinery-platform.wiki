@@ -1,4 +1,4 @@
-1. [Modals/Dialogs](#modals/dialogs)
+1. [Modals](#modals)
 2. [References](#references)
 
 ## Modals
