@@ -8,19 +8,13 @@ Purpose: Focused view is needed and disrupting the page flow is not prohibitive.
 - For interactions that are relatively quick
 - Use sparingly and consider if an in-page solution is better with a hide/show form/text. (Modals don't work well on tablet and mobile devises)
 - Escape should close the window
-- Avoid scrolls in modal windows
-- Clear and descriptive title which explains modal's purpose
-- Include close button top right
-- Include negative buttons on left and positive buttons on right
 - Allow exiting by clicking on background (outside of modal window) 
-- Avoid making the modal window too large and consider a different screen instead
-- Open click action
+- Open modals with a click action
 
 ### Header / title bar
-
-- Short and concise title
+- Clear and descriptive title which explains modal's purpose
 - Sentence case title
-- Dismiss (X) icon if a non-destructive ‘cancel/done’ is applicable
+- Dismiss (X) icon in top right
 
 ### Content
 - Contains text or UI controls focused on a particular task, process, or entitiy
