@@ -1,4 +1,3 @@
-# Copy Style Guide
 ## Quick Links
 * [General stylistic best practices] (#general-stylistic-best-practices)
 * [Grammar] (#grammar)
