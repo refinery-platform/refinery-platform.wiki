@@ -17,12 +17,12 @@
 
 **Development**
 * [Coding Style Guide](coding-style-guide)
+* [Copy Style Guide](Copy-Style-Guide)
 * [Using the Issue Tracker](Tracking-Issues-with-the-Github-Issue-Tracker)
 * [Development Environment](Development-Environment)
 * [API](API)
 * [Django](Django-development)
 * [Client & UI](Client-&-UI-development)
-* [Copy Style Guide](Copy-Style-Guide)
 * [Solr](Solr-development)
 * [Celery](Celery-development)
 * [Neo4J](Neo4J)
