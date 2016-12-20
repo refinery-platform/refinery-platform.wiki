@@ -11,12 +11,22 @@
 ## General stylistic best practices
 * Be concise. Use short words and sentences. Avoid unnecessary modifiers.
 * Be specific. Avoid vague language. Cut the fluff.
-* Use active voice. Avoid passive voice. In active voice, the subject of the sentence does the action. In passive voice, the subject of the sentence has the action done to it. Words like “was” and “by” may indicate that you’re writing in passive voice.  Yes: Marti logged into the account. No: The account was logged into by Marti.
-* Use positive language rather than negative language. Negative language include words like “can’t,” “don’t,” etc.   Yes: To get a donut, stand in line.  No: You can’t get a donut if you don’t stand in line.
-* Don't use an article before app names. Yes: "Take photos with Camera." No: "Take photos with the Camera".
-* Avoid directional instructions and any language that requires the reader to see the layout or design of the page.                   Yes: “Select from these options,” (with the steps listed after the title)  No: “Select from the options in the right sidebar.”
+* Use active voice. Avoid passive voice. In active voice, the subject of the sentence does the action. In passive voice, the subject of the sentence has the action done to it. Words like “was” and “by” may indicate that you’re writing in passive voice.    
+    - Yes: Marti logged into the account. 
+    - No: The account was logged into by Marti.
+* Use positive language rather than negative language. Negative language include words like “can’t,” “don’t,” etc. 
+    - Yes: To get a donut, stand in line. 
+    - No: You can’t get a donut if you don’t stand in line.
+* Don't use an article before app names. 
+    - Yes: Take photos with Camera."
+    - No: Take photos with the Camera.
+* Avoid directional instructions and any language that requires the reader to see the layout or design of the page.
+    - Yes: Select from these options, (with the steps listed after the title)
+    - No: Select from the options in the right sidebar.
 * Avoid using “Please and Thank You”. They add unnecessary length to system notifications and may annoy.
-* Avoid "you", "you're", etc. Yes:"The picture has been deleted." No:"Your picture has been deleted."
+* Avoid "you", "you're", etc.
+    - Yes: The picture has been deleted.
+    - No: Your picture has been deleted.
 * Contractions can be used and are encouraged to provide a more human experience.
 
 ## Grammar
@@ -34,7 +44,9 @@
     - Status Notification: Should use sentence case.
     - Header: Should use title case.
     - Body Content:  Should use sentence case
-* When writing a list, use the Oxford comma. *   Yes: David admires his parents, Oprah, and Justin Timberlake. No: David admires his parents, Oprah and Justin Timberlake.
+* When writing a list, use the Oxford com
+    - Yes: David admires his parents, Oprah, and Justin Timberlake. 
+    - No: David admires his parents, Oprah and Justin Timberlake.
 * Avoid exclamation points.
 * Periods and question marks go inside quotation marks. They go outside parentheses when the parenthetical is part of a larger sentence, and inside parentheses when the parenthetical stands alone. 
 * When referring generally to a file extension type, use all uppercase without a period. Add a lowercase s to make plural. GIF, PDF, HTML, JPGs
@@ -52,7 +64,7 @@
 
 ## Error Notifications
 * Concise error explanations: Try to concisely explain the situation, and explain what the user can do to resolve it.
-* Never use exclamation points in failure messages or alerts. When in doubt, avoid ‘!’.
+* Never use exclamation points in failure messages or alerts.
 
 ## Forms
 * Form titles should clearly and quickly explain the purpose of the form.
