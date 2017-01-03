@@ -55,7 +55,8 @@ Purpose: A focused view is needed and disrupting the page flow is not prohibitiv
 - Use button styles that match the actions/priority, but if there more than two buttons with similar actions/priority, use the default button style for them all
 - Buttons should use action verbs that describe by themselves what will happen on click (e.g., ‘Delete user’ instead of ‘Ok’)
 
-[Bootstrap Modals](https://v4-alpha.getbootstrap.com/components/modals/)
+[Bootstrap Modals](https://v4-alpha.getbootstrap.com/components/modal/)
+
 [Angular UI Bootstrap Modals](https://angular-ui.github.io/bootstrap/#/modals)
 
 ## Popovers
@@ -89,6 +90,7 @@ Purpose: Flip (transition) between multiple focused panes/views of content becau
 * Tab titles should be short and predictable.
 
 [Bootstrap Tabs](https://v4-alpha.getbootstrap.com/components/navs/#tabs)
+
 [Angular UI Bootstrap Tabs](https://angular-ui.github.io/bootstrap/#/tabs)
 
 ## Tooltips
@@ -101,6 +103,7 @@ Purpose: Need additional, optional information. Note, there is a custom refinery
 - Tooltips cannot be interacted with
 
 [Bootstrap Tooltips](https://v4-alpha.getbootstrap.com/components/navs/#tooltips)
+
 [Angular UI Bootstrap Tooltips](https://angular-ui.github.io/bootstrap/#/tooltips)
 
 ## References
