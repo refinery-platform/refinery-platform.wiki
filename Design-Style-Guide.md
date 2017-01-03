@@ -1,14 +1,14 @@
 1. [Buttons](#buttons)
-2. [Tabs](#tabs)
-3. [Progress/Loading](#progress/loading)
-4. [Tables](#tables)
-5. [Tooltips](#tooltips)
-6. [Popovers](#popovers)
-7. [Modals](#modals)
+2. [Modals](#modals)
+3. [Popovers](#popovers)
+4. [Progress/Loading](#progress/loading)
+5. [Tabs](#tabs)
+6. [Tables](#tables)
+7. [Tooltips](#tooltips)
 8. [References](#references)
 
 ## Buttons
-HTML Example ```<button type="button" class="btn btn-primary btn-sm">Button Text</button>```
+Purpose: Trigger an actions and can contain a label and/or an icon.
 
 Four button styles:
 * Default, the general button style.
@@ -22,7 +22,12 @@ Four different button sizes:
 * Small, use the btn-sm class.
 * Extra small, use the btn-xs class.
 
-[Reference to Bootstrap Buttons](https://v4-alpha.getbootstrap.com/components/buttons/)
+Other:
+* Use btn-icon-only for buttons with only an icon in it, optimizes padding.
+* Button can be grouped together to show associations and improve clarity. They can be sized using the btn-group-lg, btn-group-sm, and btn-group-xs classes.
+* Toggle buttons can be toggled between active or not active. Add the active class and the aria-pressed="true" attribute.
+
+[Bootstrap Buttons](https://v4-alpha.getbootstrap.com/components/buttons/)
 
 ## Modals
 Purpose: A focused view is needed and disrupting the page flow is not prohibitive. Used for managing settings, editing/creating simple objects, confirming an action, or any other set of information/actions that is not better suited in-page or in a separate page.
@@ -69,6 +74,16 @@ Purpose: Access additional related information or functionality without a change
 ### Popover Content
 - Contains text or UI controls focused on a particular task, process, or entity
 - Scroll independently depending on the content, creating a pinned header/footer
+
+## Tabs
+Purpose: Flip (transition) between multiple focused panes/views of content because only one pane should be viewed at a time.
+
+* Listed in a horizontal row.
+* Avoid overflowing tab titles to new lines.
+* Tab titles should be short and predictable.
+
+[Bootstrap Tabs](https://v4-alpha.getbootstrap.com/components/navs/#tabs)
+[Angular UI Bootstrap Tabs](https://angular-ui.github.io/bootstrap/#/tabs)
 
 ## Tooltips
 Purpose: Need additional, optional information.
