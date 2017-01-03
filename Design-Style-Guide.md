@@ -80,6 +80,7 @@ Purpose: Access additional related information or functionality without a change
 - Scroll independently depending on the content, creating a pinned header/footer
 
 [Bootstrap Popovers](https://v4-alpha.getbootstrap.com/components/popovers/)
+
 [Angular UI Bootstrap Popovers](https://angular-ui.github.io/bootstrap/#/popovers)
 
 ## Tabs
@@ -104,7 +105,7 @@ Purpose: Need additional, optional information. Note, there is a custom refinery
 
 [Bootstrap Tooltips](https://v4-alpha.getbootstrap.com/components/navs/#tooltips)
 
-[Angular UI Bootstrap Tooltips](https://angular-ui.github.io/bootstrap/#/tooltips)
+[Angular UI Bootstrap Tooltips](https://angular-ui.github.io/bootstrap/#/tooltip)
 
 ## References
 * [USPTO Design Library Docs] (http://uspto.github.io/designpatterns/docs/)
