@@ -10,19 +10,16 @@
 ## Buttons
 Purpose: Trigger an actions and can contain a label and/or an icon.
 
-Four button styles:
-* Default, the general button style.
-* Primary, indicates the critical, or most important action on a form/page.
-* Warning, indicates an action that may have some side effects, such as giving a user admin access.
-* Danger, indicates a dangerous, generally destructive action, such as deleting.
-
-Four different button sizes:
-* Large, use the btn-lg class.
-* Normal, no extra classes necessary.
-* Small, use the btn-sm class.
-* Extra small, use the btn-xs class.
-
-Other:
+* Four button styles:
+    * Default, the general button style.
+    * Primary, indicates the critical, or most important action on a form/page.
+    * Warning, indicates an action that may have some side effects, such as giving a user admin access.
+    * Danger, indicates a dangerous, generally destructive action, such as deleting.
+* Four different button sizes:
+    * Large, use the btn-lg class.
+    * Normal, no extra classes necessary.
+    * Small, use the btn-sm class.
+    * Extra small, use the btn-xs class.
 * Use btn-icon-only for buttons with only an icon in it, optimizes padding.
 * Button can be grouped together to show associations and improve clarity. They can be sized using the btn-group-lg, btn-group-sm, and btn-group-xs classes.
 * Toggle buttons can be toggled between active or not active. Add the active class and the aria-pressed="true" attribute.
