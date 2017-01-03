@@ -55,6 +55,9 @@ Purpose: A focused view is needed and disrupting the page flow is not prohibitiv
 - Use button styles that match the actions/priority, but if there more than two buttons with similar actions/priority, use the default button style for them all
 - Buttons should use action verbs that describe by themselves what will happen on click (e.g., ‘Delete user’ instead of ‘Ok’)
 
+[Bootstrap Modals](https://v4-alpha.getbootstrap.com/components/modals/)
+[Angular UI Bootstrap Modals](https://angular-ui.github.io/bootstrap/#/modals)
+
 ## Popovers
 Purpose: Access additional related information or functionality without a change in context. Requires more text/info than a tooltip.
 
@@ -75,6 +78,9 @@ Purpose: Access additional related information or functionality without a change
 - Contains text or UI controls focused on a particular task, process, or entity
 - Scroll independently depending on the content, creating a pinned header/footer
 
+[Bootstrap Popovers](https://v4-alpha.getbootstrap.com/components/popovers/)
+[Angular UI Bootstrap Popovers](https://angular-ui.github.io/bootstrap/#/popovers)
+
 ## Tabs
 Purpose: Flip (transition) between multiple focused panes/views of content because only one pane should be viewed at a time.
 
@@ -86,13 +92,16 @@ Purpose: Flip (transition) between multiple focused panes/views of content becau
 [Angular UI Bootstrap Tabs](https://angular-ui.github.io/bootstrap/#/tabs)
 
 ## Tooltips
-Purpose: Need additional, optional information.
+Purpose: Need additional, optional information. Note, there is a custom refinery-tooltip directive available.
 
 ### Tooltip Description 
 - Tooltips provide information when an element is hovered over.
 - Tooltips are attached to an element and appear when the element is hovered over
 - The show and hide delays of a tooltip may vary depending on the need, but the default is 200ms to show and 0ms to hide
 - Tooltips cannot be interacted with
+
+[Bootstrap Tooltips](https://v4-alpha.getbootstrap.com/components/navs/#tooltips)
+[Angular UI Bootstrap Tooltips](https://angular-ui.github.io/bootstrap/#/tooltips)
 
 ## References
 * [USPTO Design Library Docs] (http://uspto.github.io/designpatterns/docs/)
