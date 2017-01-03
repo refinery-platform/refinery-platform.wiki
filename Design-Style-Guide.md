@@ -57,7 +57,7 @@ Purpose: A focused view is needed and disrupting the page flow is not prohibitiv
 
 [Bootstrap Modals](https://v4-alpha.getbootstrap.com/components/modal/)
 
-[Angular UI Bootstrap Modals](https://angular-ui.github.io/bootstrap/#/modals)
+[Angular UI Bootstrap Modals](https://angular-ui.github.io/bootstrap/#/modal)
 
 ## Popovers
 Purpose: Access additional related information or functionality without a change in context. Requires more text/info than a tooltip.
@@ -81,7 +81,7 @@ Purpose: Access additional related information or functionality without a change
 
 [Bootstrap Popovers](https://v4-alpha.getbootstrap.com/components/popovers/)
 
-[Angular UI Bootstrap Popovers](https://angular-ui.github.io/bootstrap/#/popovers)
+[Angular UI Bootstrap Popovers](https://angular-ui.github.io/bootstrap/#/popover)
 
 ## Tabs
 Purpose: Flip (transition) between multiple focused panes/views of content because only one pane should be viewed at a time.
