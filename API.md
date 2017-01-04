@@ -1,3 +1,5 @@
+[REST API coding style guidelines](https://github.com/parklab/refinery-platform/wiki/coding-style-guide#rest-api)
+
 We are in transition from v1 (implemented using Tastypie) to v2 (implemented using Django REST Framework):
 * old API URL namespace: `/api/v1/*`
 * new API URL namespace: `/api/v2/*`
