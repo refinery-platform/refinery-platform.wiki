@@ -50,6 +50,7 @@
   * [Style guide](http://docs.puppetlabs.com/guides/style_guide.html)
   * [Type reference](http://docs.puppetlabs.com/references/latest/type.html)
   * [CookBook](http://www.puppetcookbook.com/)
+  * [Coding Practices](https://www.safaribooksonline.com/library/view/puppet-best-practices/9781491922996/ch04.html)
 * Free up AWS resources when done using them:
   * delete Refinery web stack
   * delete Refinery data volume snapshot and RDS snapshot
