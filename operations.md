@@ -63,10 +63,24 @@ Actual log file locations:
 ### Vagrant VM
 * `/vagrant/refinery/log` - Django dev server, Celery, Solr, Supervisor
 * `/var/log/apache2` - Apache/mod_wsgi
+    * Contains logs:
+        * `access`
+        * `default_error`  
+        * `error`  
+        * `other_vhosts_access` 
+        * `refinery_access`
+        * `refinery_error`
 
 ### AWS
 * `/srv/refinery-platform/refinery/log` - Django dev server, Celery, Solr, Supervisor
 * `/var/log/apache2` - Apache/mod_wsgi
+    * Contains logs:
+        * `access`
+        * `default_error`  
+        * `error`  
+        * `other_vhosts_access` 
+        * `refinery_access`
+        * `refinery_error`
 
 ## Galaxy cleanup
 [Purge Histories and Datasets](https://wiki.galaxyproject.org/Admin/Config/Performance/Purge%20Histories%20and%20Datasets) in Galaxy wiki says the preferred order is:
