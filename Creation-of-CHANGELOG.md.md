@@ -1,7 +1,7 @@
 Using [GitHub Changelog Generator](https://skywinder.github.io/github-changelog-generator/).
 
 ## Installation
-Run in Vagrant VM:
+Run in Vagrant VM or locally (tested with OSX `10.12` && ruby `v2.3.3`):
 ```shell
 sudo gem install github_changelog_generator
 ```
