@@ -16,14 +16,17 @@ Purpose: Triggers an action and it can contain a label and/or an icon.
     * Primary, indicates the critical, or most important action on a form/page.
     * Warning, indicates an action that may have some side effects, such as giving a user admin access.
     * Danger, indicates a dangerous, generally destructive action, such as deleting.
-
-[[images/default-primary-buttons.png]][[images/warning-danger-buttons.png]]
+    
+      [[images/default-primary-buttons.png | height=35px]][[images/warning-danger-buttons.png | height=37px]]
 
 * Four different button sizes:
     * Large, use the btn-lg class.
     * Normal, no extra classes necessary.
     * Small, use the btn-sm class.
     * Extra small, use the btn-xs class.
+    
+      [[images/button-sizes.png | height=160px]]
+
 * Use btn-icon-only for buttons with only an icon in it, optimizes padding.
 * Button can be grouped together to show associations and improve clarity. They can be sized using the btn-group-lg, btn-group-sm, and btn-group-xs classes.
 * Toggle buttons can be toggled between active or not active. Add the active class and the aria-pressed="true" attribute.
@@ -56,6 +59,8 @@ Purpose: A focused view is needed and disrupting the page flow is not prohibitiv
 - Use button styles that match the actions/priority, but if there more than two buttons with similar actions/priority, use the default button style for them all.
 - Buttons should use action verbs that describe by themselves what will happen on click (e.g., ‘Delete user’ instead of ‘Ok’).
 
+    [[images/invite-modal.png | height=150px]]
+
 [Bootstrap Modals](https://v4-alpha.getbootstrap.com/components/modal/)
 
 [Angular UI Bootstrap Modals](https://angular-ui.github.io/bootstrap/#/modal)
@@ -79,6 +84,8 @@ Purpose: Access additional related information or functionality without a change
 ### Popover Content
 - Contains text or UI controls focused on a particular task, process, or entity.
 - Scroll independently depending on the content, creating a pinned header/footer.
+
+    [[images/info-popover.png | height=100px]]
 
 [Bootstrap Popovers](https://v4-alpha.getbootstrap.com/components/popovers/)
 
