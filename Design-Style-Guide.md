@@ -28,7 +28,7 @@ Purpose: Triggers an action and it can contain a label and/or an icon.
 [Bootstrap Buttons](https://v4-alpha.getbootstrap.com/components/buttons/)
 
 ## Modals
-Purpose: A focused view is needed and disrupting the page flow is not prohibitive. Used for managing settings, editing/creating simple objects, confirming an action, or any other set of information/actions that is not better suited in-page or in a separate page.
+Purpose: A focused view is needed and disrupting the page flow is not prohibitive. Used for managing settings, editing/creating simple objects, or confirming an action.
 
 ### Modal Description 
 - For interactions that are relatively quick.
