@@ -17,7 +17,7 @@ Purpose: Triggers an action and it can contain a label and/or an icon.
     * Warning, indicates an action that may have some side effects, such as giving a user admin access.
     * Danger, indicates a dangerous, generally destructive action, such as deleting.
 
-[[default-primary-buttons.png]][[warning-danger-buttons.png]]
+![](default-primary-buttons.png) ![](warning-danger-buttons.png)
 * Four different button sizes:
     * Large, use the btn-lg class.
     * Normal, no extra classes necessary.
