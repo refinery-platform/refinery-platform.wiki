@@ -9,7 +9,7 @@
 9. [References](#references)
 
 ## Buttons
-Purpose: Trigger an actions and can contain a label and/or an icon.
+Purpose: Triggers an action and it can contain a label and/or an icon.
 
 * Four button styles:
     * Default, the general button style.
