@@ -144,7 +144,7 @@ def get(url, qsargs=None, timeout=5.0):
 
 # AngularJS and JavaScript
 
-[AngularJS Style Guide](https://mgechev.github.io/angularjs-style-guide/)
+[AngularJS Style Guide](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md)
 
 Ordering Dependencies (alphabetize with groups)
 - 3rd parties 
