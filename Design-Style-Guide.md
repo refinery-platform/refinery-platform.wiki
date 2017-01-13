@@ -21,7 +21,7 @@ Purpose: Triggers an action and it can contain a label and/or an icon.
 
 * Four different button sizes:
     * Large, use the btn-lg class.
-    * Normal, no extra classes necessary.
+    * Default, no extra classes necessary.
     * Small, use the btn-sm class.
     * Extra small, use the btn-xs class.
     
