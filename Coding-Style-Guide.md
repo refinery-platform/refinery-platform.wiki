@@ -188,6 +188,7 @@ For code documentation, use [js doc] (http://usejsdoc.org/).
 * Keep pull requests as small as practical, ideally under 100 lines of code ([10 tips for better Pull Requests](http://blog.ploeh.dk/2015/01/15/10-tips-for-better-pull-requests/))
 * Name feature branches as follows: `<your_github_username>/<feature_branch_name>`
 * Provide commit message summary under 50 chars ([Writing good commit messages](https://github.com/erlang/otp/wiki/Writing-good-commit-messages))
+* Do not create more than one release branch at a time
 
 ## Merging via command line:
 Step 1: From your project repository, bring in the changes and test.
