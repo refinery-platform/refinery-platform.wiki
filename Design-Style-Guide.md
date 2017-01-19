@@ -1,12 +1,11 @@
-1. [Copy Style Guide](copy-style-guide) 
-2. [Buttons](#buttons)
-3. [Modals](#modals)
-4. [Popovers](#popovers)
-5. [Progress/Loading](#progress/loading)
-6. [Tabs](#tabs)
-7. [Tables](#tables)
-8. [Tooltips](#tooltips)
-9. [References](#references)
+1. [Buttons](#buttons)
+2. [Modals](#modals)
+3. [Popovers](#popovers)
+4. [Progress/Loading](#progress/loading)
+5. [Tabs](#tabs)
+6. [Tables](#tables)
+7. [Tooltips](#tooltips)
+8. [References](#references)
 
 ## Buttons
 Purpose: Triggers an action and it can contain a label and/or an icon.
