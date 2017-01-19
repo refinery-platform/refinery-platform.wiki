@@ -189,6 +189,14 @@ _Notes_:
 
 To update system and/or CloudFormation configuration it is necessary to delete and re-create the stack (make sure to check out the correct code commit before running the `make web-stack` command).
 
+## Tips and operational guidelines
+* Make sure to apply tags to resources for corresponding projects, environments, products and subproducts (don't just use the default tags)
+* Prod stack should be the only one running continuously
+* Test stack should be up during release testing only
+* Dev stacks should not exist for more than a day
+* Terminate unused Galaxy clusters and worker nodes (the most expensive resource)
+* Cleanup unused EBS and RDS snapshots
+
 ## Troubleshooting
 * Output of deployment scripts (Bash and Puppet) is stored in `/var/log/cloud-init-output.log`
 * Puppet manifest can be (re-)applied by running: `sudo /usr/bin/puppet apply --modulepath=/srv/refinery-platform/deployment/modules /srv/refinery-platform/deployment/manifests/aws.pp`
