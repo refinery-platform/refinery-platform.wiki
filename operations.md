@@ -83,13 +83,14 @@ Actual log file locations:
         * `refinery_error`
 
 ## Galaxy cleanup
-[Purge Histories and Datasets](https://wiki.galaxyproject.org/Admin/Config/Performance/Purge%20Histories%20and%20Datasets) in Galaxy wiki says the preferred order is:
+1. Delete unused histories, libraries and workflows using Galaxy GUI
+1. [Purge Histories and Datasets](https://wiki.galaxyproject.org/Admin/Config/Performance/Purge%20Histories%20and%20Datasets) in Galaxy:
 
-1. delete_userless_histories.sh
-1. purge_histories.sh
-1. purge_libraries.sh
-1. purge_folders.sh
-1. purge_datasets.sh
+ 1. delete_userless_histories.sh
+ 1. purge_histories.sh
+ 1. purge_libraries.sh
+ 1. purge_folders.sh
+ 1. purge_datasets.sh
 
 CloudMan instructions:
 ```bash
