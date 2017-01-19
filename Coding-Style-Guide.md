@@ -223,3 +223,8 @@ Remember to delete feature, release and hotfix branches after they are merged - 
 * [Domains and IP Addresses Reserved for Documentation – and Why You Should Use Them](https://blog.pivotal.io/pivotal-cloud-foundry/products/domains-and-ip-addresses-reserved-for-documentation-and-why-you-should-use-them)
 * [Galaxy Software Development Best Practices](https://toolshed.g2.bx.psu.edu/view/scottx611x/tophat2_with_gene_annotations)
 * [10 tips for better Pull Requests](http://blog.ploeh.dk/2015/01/15/10-tips-for-better-pull-requests/)
+* Puppet:
+ * [Style guide](http://docs.puppetlabs.com/guides/style_guide.html)
+ * [Type reference](http://docs.puppetlabs.com/references/latest/type.html)
+ * [CookBook](http://www.puppetcookbook.com/)
+ * [Coding Practices](https://www.safaribooksonline.com/library/view/puppet-best-practices/9781491922996/ch04.html)
