@@ -88,8 +88,13 @@
 * Use title case for menu names and sentence case for menu items.
 * Use title case for main or global navigation. Use sentence case for subnavigation.
 * Links should provide information on the associated action or destination. Avoid “click here”, “learn more, “Click for more information” or “Read this.” Instead, link relevant keywords.
+
 ## Specific Words
 * email: One word, lowercase, no hyphen. Never: E-Mail, Email, etc EXCEPTION: when email is used as a proper noun and is the name of an app, it can be spelled E-Mail.
+
+## Miscellaneous
+* Use [IANA-managed Reserved Domains](http://www.iana.org/domains/reserved) in documentation and tests (`example.com` and `example.org`).
+* Use [RFC 5737](https://tools.ietf.org/html/rfc5737) IP addresses in documentation and tests (`192.0.2.0/24 (TEST-NET-1)`, `198.51.100.0/24 (TEST-NET-2)`, and `203.0.113.0/24 (TEST-NET-3)`).
 
 ## References
 * [Old Firefox Copy Style Guide](https://developer.mozilla.org/en-US/docs/Archive/Firefox_OS/Firefox_OS_apps/Copy_styleguide)
