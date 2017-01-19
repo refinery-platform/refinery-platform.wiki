@@ -72,9 +72,6 @@
 * Keep forms as short as possible.
 * Use title case for form titles and sentence case for form fields. 
 
-## Modals
-* Negative buttons appear on the left, positive buttons appear on the right.
-
 ## Tabs/Buttons/Checkboxes
 * Tabs: title case capitalization and no ending punctuation. They should be limited to one or two words.
 * Buttons: title case capitalization and no ending punctuation. They should always contain actions. The language should be clear and concise.
