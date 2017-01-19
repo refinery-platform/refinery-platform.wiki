@@ -29,7 +29,7 @@
 * [Creating the Changelog](Creation-of-CHANGELOG.md)
 * [Resources](developer-resources)
 * [AWS](AWS)
-* [AWS Installation](AWS-installation)
+* [AWS deployment](AWS-deployment)
 * [Ssh tunnel into remote tool's interfaces](Ssh-tunnel-into-remote-tool's-interfaces)
 * [Galaxy tool development](Galaxy-tool-development)
 * [Release](Release)
