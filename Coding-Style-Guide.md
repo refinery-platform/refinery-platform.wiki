@@ -210,10 +210,6 @@ Remember to delete feature, release and hotfix branches after they are merged - 
 * Issues describing bugs or enhancements should contain the following sections: __Steps to reproduce__, __Observed results__, __Expected results__.
 * Milestones are named using following this pattern: "Release major.minor.patch" where major.minor.patch is a version number like 1.2.3
 
-# Miscellaneous
-* Use [IANA-managed Reserved Domains](http://www.iana.org/domains/reserved) in documentation and tests (`example.com` and `example.org`).
-* Use [RFC 5737](https://tools.ietf.org/html/rfc5737) IP addresses in documentation and tests (`192.0.2.0/24 (TEST-NET-1)`, `198.51.100.0/24 (TEST-NET-2)`, and `203.0.113.0/24 (TEST-NET-3)`).
-
 # References
 * [U.S. Digital Services Playbook](https://playbook.cio.gov/)
 * [18F Guides](https://pages.18f.gov/guides/)
