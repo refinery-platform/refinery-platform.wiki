@@ -184,6 +184,8 @@ For code documentation, use [js doc] (http://usejsdoc.org/).
 * Smaller (more fine grained) commits are better than large ones (makes debugging and understanding changes easier)
 * Commit messages should always reference issue numbers but do not close issues via commit messages
 * Create pull requests to merge feature branches into `develop` branch (merge only after changes were reviewed by at least one other team member)
+* Merge feature branches back into develop often (they should not exist for longer than a week or two at most)
+* Keep pull requests as small as practical, ideally under 100 lines of code ([10 tips for better Pull Requests](http://blog.ploeh.dk/2015/01/15/10-tips-for-better-pull-requests/))
 * Name feature branches as follows: `<your_github_username>/<feature_branch_name>`
 * Provide commit message summary under 50 chars ([Writing good commit messages](https://github.com/erlang/otp/wiki/Writing-good-commit-messages))
 
