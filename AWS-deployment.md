@@ -112,6 +112,10 @@ Create a Route 53 record using the SITE_URL from `config.yaml` to point to the E
 The configuration of the stack is recorded in a single JSON file and this is stored in an S3 bucket;
 a fresh S3 object is created to store the configuration and its location is output.
 
+## Logs
+
+Configure ELB log collection to S3
+
 ## AWS Tags
 
 Tags can be used for anything, but are often used for separate billing cost-centers.
