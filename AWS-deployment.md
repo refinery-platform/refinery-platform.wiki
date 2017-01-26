@@ -39,20 +39,13 @@ you should see JSON output that describes the available regions.
 
 ### Configuration
 
-In the `aws-config` directory,
-you will find the file `config.yaml.template`.
-Copy this to `config.yaml` and edit it to create a configuration.
+In the `aws-config` directory, you will find the file `config.yaml.template`. Copy this to `config.yaml` and edit it to create a configuration.
 
-If you have existing RDS and EBS snapshots
-(from a previous launch of the refinery stack)
-then you can add entries for `RDS_SNAPSHOT` and `DATA_SNAPSHOT`.
-If those entries are not supplied,
-then an RDS and an EBS will be created from scratch.
+If you have existing RDS and EBS snapshots (from a previous launch of the refinery stack) then you can add entries for `RDS_SNAPSHOT` and `DATA_SNAPSHOT`. If those entries are not supplied, then an RDS and an EBS will be created from scratch.
 
 You will need a password for the Django admin user;
 set the `ADMIN_PASSWORD` entry in `config.yaml`.
-If not set, a reasonably secure password will be generated
-and placed in `aws-config/auto-config.yaml`.
+If not set, a reasonably secure password will be generated and placed in `aws-config/auto-config.yaml`.
 
 *SSH*. There are two ways to configure SSH access to the EC2 instance.
 The first is that the AWS EC2 key-pair that the instance is configured to be initialised with can be specified with the `KEY_NAME` configuration variable.
@@ -75,20 +68,29 @@ SERVER_EMAIL: "refinery-registration@example.org"
 ```
 
 Refinery Platform uses AWS SES (Simple Email Service) to send e-mail.
-For this to work,
-you need to request that your AWS account be moved out of the
-SES sandbox:
+For this to work, you need to request that your AWS account be moved out of the SES sandbox:
 http://docs.aws.amazon.com/ses/latest/DeveloperGuide/request-production-access.html
 
-For testing purposes you can proceed
-by using a small number of manually verified e-mail address.
+For testing purposes you can proceed by using a small number of manually verified e-mail address.
 
-User registration needs working e-mail (an e-mail is sent to a
-prospective account).
+User registration needs working e-mail (an e-mail is sent to a prospective account).
 
 If you have a TLS certificate, specify its ARN in the `TLS_CERTIFICATE` key of this config file.
 The ELB will be configured to accept HTTPS requests, and will redirect HTTP to HTTPS.
 If your certificate was provided by AWS you can get its ARN from ACM: `aws acm list-certificates`. Otherwise, you can get its ARN from IAM: `aws iam list-server-certificates`.
+
+#### Tagging ####
+Tags can be used for anything, but are often used for separate billing cost-centers.
+Copy `aws-config/tags.yaml.template` to `aws-config/tags.yaml`. Make sure to provide values for all the keys or remove entries that are not applicable for your environment.
+
+Tags and values for Refinery Platform and Stem Cell Commons projects' internal use:
+```
+department: {dbmi,hsph}
+environment: {dev,test,prod}
+project: {scc,higlass,satori,...}
+product: {refinery,cloudman}
+subproduct: platform
+```
 
 ### Launching
 
@@ -115,12 +117,6 @@ a fresh S3 object is created to store the configuration and its location is outp
 ## Logs
 
 Configure ELB log collection to S3
-
-## AWS Tags
-
-Tags can be used for anything, but are often used for separate billing cost-centers.
-
-The resources are tagged, using tags that are in YAML files in the `aws-tags` directory. All the YAML files in this directory are used for tags. You can add more YAML files into the `aws-tags` directory to add your own tags.
 
 ## JSON file and application stack
 
