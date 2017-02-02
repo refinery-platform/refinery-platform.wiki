@@ -56,7 +56,7 @@ Instructions here: https://www.jetbrains.com/help/pycharm/2016.1/viewing-model-d
 Model diagram generated from commit: 
 https://github.com/parklab/refinery-platform/commit/c107ba15029d30215e3a379448329a91a8911b1c
 
-![model_diagram_5-24-16](https://cloud.githubusercontent.com/assets/5629547/15549646/8fecb39a-227b-11e6-97e8-0578e9f53360.png)
+![model_diagram_5-24-16](https://cloud.githubusercontent.com/assets/5629547/22557646/1ed737a4-e939-11e6-87d3-d09fd696c93b.png)
 
 # Adding new FileTypes/FileExtensions to Refinery:
 
