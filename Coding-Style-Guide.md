@@ -164,7 +164,9 @@ module.factory('Service', function ($rootScope, $timeout, MyCustomDependency1, M
 angular
     .module('app')
     .controller('DashboardController', DashboardController);
+
 DashboardController.$inject = ['$location', '$routeParams', 'common', 'dataservice'];
+
 function DashboardController($location, $routeParams, common, dataservice) {
 }
 ```
