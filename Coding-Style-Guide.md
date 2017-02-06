@@ -139,9 +139,12 @@ def get(url, qsargs=None, timeout=5.0):
 
 [AngularJS Style Guide](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md)
 
-Ordering Dependencies (alphabetize with groups)
-- 3rd parties 
-- Custom dependencies
+- Define 1 component per file, keeps files under 400 lines of code.
+- Small functions (single responsibilities), less than 75 lines of code.
+- Wrap Angular components in a [Immediately Invoked Function Expression (IIFE)](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#iife)
+- Ordering Dependencies (alphabetize with groups)
+    - 3rd parties 
+    - Custom dependencies
 ```
 module.factory('Service', function ($rootScope, $timeout, MyCustomDependency1, MyCustomDependency2) {
   return {
@@ -149,6 +152,23 @@ module.factory('Service', function ($rootScope, $timeout, MyCustomDependency1, M
   };
 });
 ```
+- [Bindable members up top](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#style-y033)
+- [Function Declaration to Hide Implementation Details](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#style-y034)
+- Keep ctrls small and focus. Move logic into factories.
+- For consistency, [use factories instead of services, since they are so similar.](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#style-y040)
+- [Factories should have single responsibilities.](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#style-y050)
+- [Manipulate DOM in a directive](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#style-y072)
+- [Manually identify dependencies](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#style-y091)
+```
+/* recommended */
+angular
+    .module('app')
+    .controller('DashboardController', DashboardController);
+DashboardController.$inject = ['$location', '$routeParams', 'common', 'dataservice'];
+function DashboardController($location, $routeParams, common, dataservice) {
+}
+```
+
 
 [Javascript](https://github.com/airbnb/javascript/)
 
