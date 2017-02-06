@@ -137,7 +137,7 @@ def get(url, qsargs=None, timeout=5.0):
 
 # AngularJS and JavaScript
 
-[AngularJS Style Guide](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md)
+### [AngularJS Style Guide](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md)
 
 - Define 1 component per file, keeps files under 400 lines of code.
 - Small functions (single responsibilities), less than 75 lines of code.
@@ -170,7 +170,7 @@ function DashboardController($location, $routeParams, common, dataservice) {
 ```
 
 
-[Javascript](https://github.com/airbnb/javascript/)
+### [Javascript](https://github.com/airbnb/javascript/)
 
 For code documentation, use [js doc] (http://usejsdoc.org/).
  * use [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)
