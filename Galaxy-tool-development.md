@@ -15,7 +15,10 @@ Notes:
 * dependencies for workflows cannot be specified across tool sheds (e.g., must use tools from the dev tool shed as dependencies for workflows in the dev tool shed)
 
 Resources:
-
+* [Advanced Galaxy tool development](http://planemo.readthedocs.io/en/latest/writing_advanced.html)
+* [Example of a well-developed & tested Galaxy tool](https://github.com/galaxyproject/tools-iuc/blob/master/tools/abyss/abyss-pe.xml)
+* [Galaxy tool xml syntax](https://docs.galaxyproject.org/en/latest/dev/schema.html)
+* [Add a Galaxy tool Tutorial](https://wiki.galaxyproject.org/Admin/Tools/AddToolTutorial)
 * [Galaxy Intergalactic Utilities Commission Standards and Best Practices](https://galaxy-iuc-standards.readthedocs.org/)
 * [Hosting a Local Galaxy Tool Shed for Developing Galaxy Tools](https://wiki.galaxyproject.org/HostingALocalToolShed)
 * [Planemo](http://planemo.readthedocs.org/): command-line utilities to assist in building tools for the Galaxy project ([Github](https://github.com/galaxyproject/planemo))
