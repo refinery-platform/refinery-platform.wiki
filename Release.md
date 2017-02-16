@@ -15,7 +15,7 @@ This page describes how to create a release/hotfix for the Refinery Platform and
    git push --set-upstream origin release-1.3.0
    ```
 1. Create snapshots of the EBS data volume and the RDS instance from the production stack
-1. [Spin up a testing stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-installation) using the new release branch, as well as EBS data volume and RDS snapshots from the production stack
+1. [Spin up a testing stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-deployment) using the new release branch, as well as EBS data volume and RDS snapshots from the production stack
 1. Change site name and site domain in the Django admin to match the testing stack configuration and to avoid confusion with the production site
 1. [Run tests](Testing-Requirements-before-Release) on AWS testing stack (*apply bug fixes in this branch rather than on the develop branch but adding new features here is strictly prohibited*)
 1. [Finish release branch](http://nvie.com/posts/a-successful-git-branching-model/#finishing-a-release-branch):
@@ -51,7 +51,7 @@ This page describes how to create a release/hotfix for the Refinery Platform and
    git commit -a -m "Bump version to 1.3.1"
    git push --set-upstream origin hotfix-1.3.1
    ```
-1. [Spin up a testing stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-installation) using the new hotfix branch, as well as EBS data volume and RDS snapshots from the production stack
+1. [Spin up a testing stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-deployment) using the new hotfix branch, as well as EBS data volume and RDS snapshots from the production stack
 1. Change site name and site domain in the Django admin to match the testing stack configuration and to avoid confusion with the production site
 1. [Run tests](Testing-Requirements-before-Release) on AWS testing stack (*apply bug fixes in this branch rather than on the develop branch but adding new features here is strictly prohibited*)
 1. Finish hotfix branch:
@@ -86,7 +86,7 @@ Based on beta.stemcellcommons.org.
 1. Create or update the CNAME record for `galaxy-prod.aws.stemcellcommons.org` using the hostname of master node
 
 #### Refinery
-1. [Spin up Refinery stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-installation)
+1. [Spin up Refinery stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-deployment)
 1. [Import data sets](https://github.com/parklab/refinery-platform/wiki/import-isatabs) (if necessary)
 1. [Import ontologies for exploration tools](https://github.com/parklab/refinery-platform/wiki/Importing-ontologies-and-annotations-from-a-pre-imported-Neo4J-database) (if necessary)
 1. Apply branding: logo and About page (`/admin/flatblocks/flatblock/`)
