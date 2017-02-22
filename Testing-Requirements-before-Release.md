@@ -5,7 +5,7 @@
 
 ## Use cases
 
-> NOTE: an `(S)` before a step below denotes that there is a automated Selenium test for that behavior
+> NOTE: an `(S)` before a step below denotes that there is a automated Selenium test for that behavior, and that is is an optional step
 
 ### Navbar
 * (S) Login/Logout
