@@ -152,7 +152,7 @@
   4. Members Edit
      * Check remove and demote actions
 * Pending Invitations
-  1. After inviting new members, check revoke and remove capability
+  1. After inviting new members, check revoke and resend capability
 
 ### Email notifications
 Make sure email notifications go out when running on AWS
