@@ -2,7 +2,7 @@ To [_import a Galaxy workflow_](https://github.com/parklab/refinery-platform/wik
 
 In a nutshell, you have to provide simple Python dictionaries (see examples below if you are not familiar with Python) in the “annotation” text fields for the workflow and corresponding tools. These fields can be found on the right side of the workflow editor.
 
-Annotation fields must either be empty of contain correctly formatted annotation dictionaries as described below. If other information is found in an annotation field, you will not be able to import the workflow into Refinery.
+Annotation fields must either be empty or contain correctly formatted annotation dictionaries as described below. If other information is found in an annotation field, you will not be able to import the workflow into Refinery.
 
 ## Workflow-Level Annotations
 For Refinery to recognize a Galaxy workflow as a Refinery _Workflow_, you need to provide a set of simple annotations in the workflow annotation field in the Galaxy workflow editor. The annotation field is listed under “Edit Attributes” on the right side of the workflow editor.
