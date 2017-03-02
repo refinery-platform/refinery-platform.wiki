@@ -8,10 +8,10 @@
 > NOTE: an `(S)` before a step below denotes that there is a automated Selenium test for that behavior, and that it is an optional step
 
 ### Navbar
-* (S) Login/Logout
-* (S) Home/Collaboration/Statistics/About links
-* (S) Registration
-* (S) User Name redirect to profile (should edit profile)
+* ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L36)) Login/Logout
+* ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L61)) Home/Collaboration/Statistics/About links
+* Registration
+* User Name redirect to profile (should edit profile)
 * Global analysis popover
   * Hover over icon, tooltip should appear 
   * Should open when icon is clicked
@@ -25,8 +25,8 @@
 ### Dashboard
 #### Data Sets Panel
   * Check Links
-    1. (S) Collapse / expand preview
-    2. (S) Upload dataset
+    1. ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L98)) Collapse / expand preview
+    2. Upload dataset
     3. Dataset page (open File Browser)
   * Dataset search should return correct data set (validation for minimum length)
   * Shopping Cart, Filter, Sort Icons 
@@ -34,7 +34,7 @@
     * Check filters
     * Check sorting capabilities
   * Ownership and Modification icon should display correctly
-  * For data sets with modification permission, should be able to delete data set
+  * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L69))For data sets with modification permission, should be able to delete data set
   * Preview
     * Check links: view content in file browser, share, close, (if applicable source, pubmed, and analyses)
   * Share module (for data set you own)
@@ -158,7 +158,7 @@
 Make sure email notifications go out when running on AWS
 
 ### Statistics
-(S) Info display correctly
+([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L69)) Info display correctly
 
 ### About
 Info display correctly
