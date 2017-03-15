@@ -17,7 +17,7 @@
 
 **Development**
 * [Coding Style Guide](coding-style-guide)
-* [Design Style Guide] (Design-Style-Guide)
+* [Design Style Guide](Design-Style-Guide)
 * [Copy Style Guide](Copy-Style-Guide)
 * [Using the Issue Tracker](Tracking-Issues-with-the-Github-Issue-Tracker)
 * [Development Environment](Development-Environment)
