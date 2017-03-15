@@ -13,3 +13,6 @@
 ## Reference
 * [File system permissions](https://en.wikipedia.org/wiki/File_system_permissions)
 * [File and Folder Permissions](https://technet.microsoft.com/en-us/library/bb727008.aspx)
+* Github:
+  * [Permission levels for an organization](https://help.github.com/articles/permission-levels-for-an-organization/)
+  * [Repository permission levels for an organization](https://help.github.com/articles/repository-permission-levels-for-an-organization/)
