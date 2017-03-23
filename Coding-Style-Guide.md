@@ -139,6 +139,7 @@ def get(url, qsargs=None, timeout=5.0):
 
 ### [AngularJS Style Guide](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md)
 
+- Use [components](https://docs.angularjs.org/guide/component) instead of directives whenever possible
 - Define 1 component per file, keeps files under 400 lines of code.
 - Small functions (single responsibilities), less than 75 lines of code.
 - Wrap Angular components in a [Immediately Invoked Function Expression (IIFE)](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#iife)
