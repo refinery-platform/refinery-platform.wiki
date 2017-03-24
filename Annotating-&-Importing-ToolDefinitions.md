@@ -1,10 +1,11 @@
 **ToolDefinitons** are the refinery-platform's solution to a generic model that satisfies the overlapping requirements of the different tools that we envision being a part of our system. 
 
 In general, refinery-based tools need to have some knowledge of their:
-- Required input files and the [structure]("www.google.com") of the inputs
+- Required input files and the structure of said input files
 - Output files
 - Configurable tool Parameters
 
+### When annotating Tools for use with the refinery-platform, please adhere to this [schema]()
 ---
 # Schema:
 ## `ToolDefinition`
