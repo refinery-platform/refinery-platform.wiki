@@ -6,9 +6,7 @@ In general, refinery-based tools need to have some knowledge of their:
 - Configurable tool Parameters
 
 ### Structuring of Input Files:
-   One of the main focuses while designing the Generic ToolDefinition model was being able to support more complex Galaxy-based workflows. Galaxy itself already has this functionality, and it is able to model complex workflows through the use of Galaxy Dataset Collections. In short, DatasetCollections can encapsulate a `LIST` of files, a `PAIR` of files, or any nested combination of these two types. We now expose this functionality through the refinery-platform `tools` api, specifically with the `file_relationship` field of a ToolDefinition.
-
-### When annotating Tools for use with the refinery-platform, please adhere to this [schema](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-ToolDefinitions#schema)
+One of the main focuses while designing the Generic ToolDefinition model was being able to support more complex Galaxy-based workflows. Galaxy itself already has this functionality, and it is able to model complex workflows through the use of Galaxy Dataset Collections. In short, DatasetCollections can encapsulate a `LIST` of files, a `PAIR` of files, or any nested combination of these two types. We now expose this functionality through the refinery-platform `tools` api, specifically with the `file_relationship` field of a ToolDefinition.
 
 ---
 
