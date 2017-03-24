@@ -1,3 +1,4 @@
+> ### NOTE: This way of annotating Galaxy-based workflows will soon be deprecated within the refinery-platform. Please refer to [Annotating & Importing ToolDefinitions](https://github.com/parklab/refinery-platform/wiki/Annotating-&-Importing-ToolDefinitions#importing-tooldefinitions) for refinery-platform instances utilizing tagged releases greater than: [v1.5.5](https://github.com/refinery-platform/refinery-platform/tree/v1.5.5)
 To [_import a Galaxy workflow_](https://github.com/parklab/refinery-platform/wiki/Annotating-&-Importing-Galaxy-Workflows#importing-galaxy-workflows) into Refinery, you first have to annotate the workflow. The amount of annotation required is minimal and you can conveniently add the annotation for the workflow in the Galaxy workflow editor.
 
 In a nutshell, you have to provide simple Python dictionaries (see examples below if you are not familiar with Python) in the “annotation” text fields for the workflow and corresponding tools. These fields can be found on the right side of the workflow editor.
@@ -7,7 +8,7 @@ Annotation fields must either be empty or contain correctly formatted annotation
 ## Workflow-Level Annotations
 For Refinery to recognize a Galaxy workflow as a Refinery _Workflow_, you need to provide a set of simple annotations in the workflow annotation field in the Galaxy workflow editor. The annotation field is listed under “Edit Attributes” on the right side of the workflow editor.
 
-> ###Note:
+> ### Note:
 > The annotation fields in the Galaxy workflow editor behave slightly differently for workflow-level and tool-level annotations. In order to confirm changes to a workflow-level annotation, move the cursor to the end of the input field and hit the Return key. This is not required in tool-level annotation fields. **Be sure to save the workflow after editing an annotation field.**
 
 
@@ -42,7 +43,7 @@ Schematic tool annotation (indentation only for better readability):
 }
 ```
 
-###Examples
+### Examples
 A standard analysis workflow with a single input would be annotated as follows:
 
 ```json
@@ -74,10 +75,10 @@ A more complex analysis workflow with two inputs and a 1-1 relationship between 
 }
 ```
 
-###Tool-Level Annotations
+### Tool-Level Annotations
 In order to import output files generated a tool in the workflow into Refinery, the tool has to be annotated. To access the annotation field for a tool, click on the tool representation in the workflow editor. The annotation field is named “Annotation / Notes”.
 
-> ###Note:
+> ### Note:
 >You have to annotate at least one tool and one output file. Workflows that do not declare outputs for import into Refinery will not be imported.
 
 Like in workflow-level annotations, the annotation needs to be provided as a Python dictionary. In order to import output files of the tool back into Refinery, the tool-level annotation dictionary needs to contain a key that is the same as the output declared by the tool, for example `"output_file"`.
@@ -134,7 +135,7 @@ The following example use indentation for better readability. Indentation is not
 }
 ```
 
-###Importing Galaxy Workflows
+### Importing Galaxy Workflows
     
 ```python
 >>> python manage.py import_workflows
