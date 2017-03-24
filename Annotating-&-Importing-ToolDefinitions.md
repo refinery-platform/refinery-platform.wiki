@@ -5,8 +5,13 @@ In general, refinery-based tools need to have some knowledge of their:
 - Output files
 - Configurable tool Parameters
 
-### When annotating Tools for use with the refinery-platform, please adhere to this [schema]()
+### Structuring of Input Files:
+   One of the main focuses while designing the Generic ToolDefinition model was being able to support more complex Galaxy-based workflows. Galaxy itself already has this functionality, and it is able to model complex workflows through the use of Galaxy Dataset Collections. In short, DatasetCollections can encapsulate a `LIST` of files, a `PAIR` of files, or any nested combination of these two types. We now expose this functionality through the refinery-platform `tools` api, specifically with the `file_relationship` field of a ToolDefinition.
+
+### When annotating Tools for use with the refinery-platform, please adhere to this [schema](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-ToolDefinitions#schema)
+
 ---
+
 # Schema:
 ## `ToolDefinition`
 * ### `name` (string, required)
@@ -101,3 +106,117 @@ The object is an array with all elements satisfying the subschema: `filetype`.
 * `description` (string, required)
 * `filetype` (object, required)
 
+---
+
+## Examples of valid Tool annotations:
+
+#### Tool Annotation: Flat list of files
+```json
+{
+  "description": "This workflow does really cool things",
+  "parameters": [
+    {
+      "name": "String Param",
+      "description": "String Param description",
+      "value_type": "STRING",
+      "default_value": "Coffee is great",
+      "galaxy_workflow_step": 1
+    },
+    {
+      "name": "Boolean Param",
+      "description": "Boolean Param description",
+      "value_type": "BOOLEAN",
+      "default_value": true,
+      "galaxy_workflow_step": 2
+    }
+  ],
+  "output_files": [
+    {
+      "filetype": {"name": "FASTQ"},
+      "name": "Output File",
+      "description": "Output File Description"
+    }
+  ],
+  "file_relationship": {
+    "file_relationship": {},
+    "value_type": "LIST",
+    "name": "Flat list of N Samples",
+    "input_files": [
+      {
+        "allowed_filetypes": [{"name": "FASTQ"}],
+        "name": "Input File",
+        "description": "Input File Description"
+      }
+    ]
+  }
+}
+```
+
+#### Tool Annotation: LIST:LIST:PAIR
+
+```json
+{
+    "description": "This is a more complex annotation",
+    "parameters": [
+       {
+        "name": "Integer Param",
+        "description": "Integer Param description",
+        "value_type": "INTEGER",
+        "default_value": 10,
+        "galaxy_workflow_step": 1
+      },
+      {
+        "name": "Attribute Param",
+        "description": "Attribute Param description",
+        "value_type": "ATTRIBUTE",
+        "default_value": "Species",
+        "galaxy_workflow_step": 4
+      },
+      {
+        "name": "File Param",
+        "description": "File Param description",
+        "value_type": "FILE",
+        "default_value": "/media/file_store/file.cool",
+        "galaxy_workflow_step": 5
+      }
+    ],
+    "output_files": [
+      {
+        "filetype": {"name": "FASTQ"},
+        "name": "Output File",
+        "description": "Output File Description"
+      }
+    ],
+    "file_relationship": {
+      "value_type": "LIST",
+      "name": "List of Lists",
+      "file_relationship": {
+        "value_type": "LIST",
+        "name": "List of Pairs",
+        "file_relationship": {
+          "file_relationship": {},
+          "value_type": "PAIR",
+          "name": "Pairs",
+          "input_files": [
+            {
+              "allowed_filetypes": [
+                {"name": "FASTQ"},
+                {"name": "BAM"}
+              ],
+              "name": "Input File A",
+              "description": "Input File A Description"
+            },
+            {
+              "allowed_filetypes": [
+                {"name": "FASTQ"},
+                {"name": "BAM"}
+              ],
+              "name": "Input File B",
+              "description": "Input File B Description"
+            }
+          ]
+        }
+      }
+    }
+  }
+```
