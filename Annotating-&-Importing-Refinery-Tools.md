@@ -10,6 +10,12 @@ One of the main focuses while designing the Generic ToolDefinition model was bei
 
 ---
 
+# Workflow Annotation:
+# Workflow Step Annotation:
+# Visualization Tool Annotation: 
+
+---
+
 # Schema:
 ## `ToolDefinition`
 * ### `name` (string, required)
