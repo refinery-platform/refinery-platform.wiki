@@ -2,6 +2,7 @@
 
 **User guide**
 * [Getting started](Getting-started)
+* [Known issues](Known-issues)
 
 **Administration**
 * [Operations](operations)
