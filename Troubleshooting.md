@@ -117,7 +117,7 @@ could not connect to server: No such file or directory
 Celery leaks memory when `DEBUG=True` in Django settings, so if PostgreSQL server crashes or other services fail to start, check memory use with `free -m` and if the amount of free memory is below 250M, do `supervisorctl restart celerycam` from the Refinery virtualenv and restart the PostgreSQL server with `sudo /usr/sbin/service postgresql start`.
 
 ## Re-associate a lost VM with Vagrant
-After an unsuccessful shutdown it might be possible that Vagrant lost the association to the actual VM. This is the case if Vagrant suddenly starts to provision a fresh VM even though you have already set-up Refinery. To re-associate the lost VM follow the steps:
+After an unsuccessful shutdown it might be possible that Vagrant lost the association to the actual VM. This is the case if Vagrant suddenly starts to provision a fresh VM even though you have already set-up Refinery. To re-associate the lost VM either destroy and re-provision the VM or follow these steps:
 1. Go to Refinery's root
     ```
     $ workon refinery-deployment
