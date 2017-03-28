@@ -94,11 +94,11 @@ Otherwise, running the `generate_tool_definitions` management command with an im
         * [file_relationship](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools/#file_relationship-object)
         * `{}`
 ### `parameter` (object)
-    * This subschema must satisfy *exactly one* of the following subschemas:
-        * [number_parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#number_parameter-object)
-        * [boolean_parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#boolean_parameter-object)
-        * [string_parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#string_parameter-object)
-        * [other_parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#other_parameter-object)
+* This subschema must satisfy *exactly one* of the following subschemas:
+    * [number_parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#number_parameter-object)
+    * [boolean_parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#boolean_parameter-object)
+    * [string_parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#string_parameter-object)
+    * [other_parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#other_parameter-object)
 
 ### `number_parameter` (object)
 * `name` (string, required)
@@ -135,9 +135,9 @@ Otherwise, running the `generate_tool_definitions` management command with an im
         * `"FILE"`
 * `default_value` (string, required)
 
-### `galaxy_parameter` (`parameter`)
-    * `galaxy_parameter` is an extension of the [parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#parameter-object) subschema adding additional fields relevant to Galaxy-based Workflows.
-* `galaxy_workflow_step` (number, required)
+### `galaxy_parameter` ([parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#parameter-object))
+* `galaxy_parameter` is an extension of the [parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#parameter-object) subschema adding additional fields relevant to Galaxy-based Workflows.
+    * `galaxy_workflow_step` (number, required)
 
 ### `input_file` (object)
 * `name` (string, required)
