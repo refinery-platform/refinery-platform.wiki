@@ -7,8 +7,8 @@ In general, refinery-based tools need to have some knowledge of their:
 
 ## Contents:
 * [**Annotating Tools**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#annotating-tools)
-* [**Schemas**]()
-* [**Examples**]()
+* [**Schemas**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#schemas)
+* [**Examples**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#examples)
 * [**Importing Tools into Refinery**]()
 
 ### Structuring of Input Files:
