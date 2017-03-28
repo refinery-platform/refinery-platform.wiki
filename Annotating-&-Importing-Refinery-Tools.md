@@ -53,6 +53,8 @@ This key must be associated with a further dictionary that provides a name, that
 ---
 
 # Schemas:
+We utilize [JSON schema](http://json-schema.org/) to help validate any incoming Tool annotation data. All Annotations must adhere to their specified schema.
+
 ## `ToolDefinition`
 * ### `name` (string, required)
 * ### `description` (string, required)
