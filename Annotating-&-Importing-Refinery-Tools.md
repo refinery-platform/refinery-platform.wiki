@@ -63,24 +63,29 @@ We utilize [JSON schema](http://json-schema.org/) to help validate any incoming 
     * `"WORKFLOW"`
     * `"VISUALIZATION"`
 * ### `file_relationship` (object, required)
-    * The object is self-referential in nature with each level of nesting satisfiying the subschema: `file_relationship`.
+    * The object is self-referential in nature with each level of nesting satisfying the [file_relationship](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools/_edit#file_relationship-object) subschema.
 * ### `output_files` (array)
-    The object is an array with all elements satisfiying the subschema: `output_file`.
+    The object is an array with all elements satisfying the [output_file](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#output_file-object) subschema.
 * ### `parameters` (array)
     The elements of the array must match *exactly one* of the following `subschemas`:
-    * `parameter`
-    * `galaxy_parameter`
+    * [parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#parameter-object)
+    * [galaxy_parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#galaxy_parameter-parameter)
 
 ## `WorkflowStep`
 * ### `output_files` (array)
-    The object is an array with all elements satisfiying the subschema: `output_file`.
+    The object is an array with all elements satisfying the [output_file](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#output_file-object) subschema.
 * ### `parameters` (array)
-    The object is an array with all elements satisfiying the subschema: `parameters`.
+    The object is an array with all elements satisfying the [parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#parameter-object) subschema.
 ---
 
 # Sub-Schemas:
+SubSchemas are smaller reusable schemas that can be referenced within a Schema or SubSchema.
+
 ### `filetype` (object)
 * `name` (string, required)
+
+This `name` field must be a valid Refinery Filetype. A subset of these `Filetypes` can be found [**here**](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/file_store/migrations/0002_filetypes_and_fileextensions.py#L9-L130).
+Otherwise, running the `generate_tool_definitions` management command with an improperly set `filetype` in your annotations, a message with all currently available `Filetypes` will be displayed.
 
 ### `file_relationship` (object)
 * `name` (string, required)
@@ -98,10 +103,10 @@ We utilize [JSON schema](http://json-schema.org/) to help validate any incoming 
     * `{}`
 ### `parameter` (object)
 This subschema must satisfy *exactly one* of the following subschemas:
-* `number_parameter`
-* `boolean_parameter`
-* `string_parameter`
-* `other_parameter`
+* [number_parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#number_parameter-object)
+* [boolean_parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#boolean_parameter-object)
+* [string_parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#string_parameter-object)
+* [other_parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#other_parameter-object)
 
 ### `number_parameter` (object)
 * `name` (string, required)
@@ -139,23 +144,23 @@ This element must be one of the following enum values:
 * `default_value` (string, required)
 
 ### `galaxy_parameter` (`parameter`)
-galaxy_parameter is an extension of the `parameter` subschema adding additional fields relevant to Galaxy-based Workflows.
+galaxy_parameter is an extension of the [parameter](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#parameter-object) subschema adding additional fields relevant to Galaxy-based Workflows.
 * `galaxy_workflow_step` (number, required)
 
 ### `input_file` (object)
 * `name` (string, required)
 * `description` (string, required)
 * `allowed_filetypes` (array, required)
-The object is an array with all elements satisfying the subschema: `filetype`.
+This array contains objects that satisfy the [filetype](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#filetype-object) subschema.
 
 ### `output_file` (object)
 * `name` (string, required)
 * `description` (string, required)
 * `filetype` (object, required)
-This element must be a valid Refinery Filetype. A subset of these `Filetypes` can be found [**here**](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/file_store/migrations/0002_filetypes_and_fileextensions.py#L9-L130).
-Otherwise, running the `generate_tool_definitions` management command with an improperly set `filetype` in your annotations, a message with all currently available `Filetypes` will be displayed.
+This object is an object that satisfies the [filetype](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#filetype-object) subschema.
 
 ---
+
 # Examples:
 ## Complete & valid Tool annotations:
 #### Tool Annotation: Flat list of files
