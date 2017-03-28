@@ -86,7 +86,7 @@ Otherwise, running the `generate_tool_definitions` management command with an im
         * `"PAIR"`
         * `"LIST"`
 * `input_files` (array)
-    * The object is an array with all elements of the type `input_file`.
+    * The object is an array with all elements satisfying the [input_file](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-%26-Importing-Refinery-Tools#input_file-object).
         * Additional restrictions:
             * Minimum items: `1`
 * `file_relationship` (object, required)
