@@ -15,8 +15,8 @@ One of the main focuses while designing the Generic ToolDefinition model was bei
 * [**Schemas:**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#schemas)
     * [**Sub-Schemas**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#sub-schemas)
 * [**Annotation Examples:**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#examples)
-    * [**Valid Tool Annotations**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#complete--valid-tool-annotations)
-    * [**Valid Galaxy Workflow Step Annotations**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#complete--valid-galaxy-workflow-step-annotations)
+    * [**Valid Tool Annotations**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#valid-tool-annotations)
+    * [**Valid Galaxy Workflow Step Annotations**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#valid-galaxy-workflow-step-annotations)
 * [**Importing Tools into Refinery**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#importing-tools-into-refinery)
 ---
 # Annotating Tools:
@@ -162,7 +162,7 @@ This object is an object that satisfies the [filetype](https://github.com/refine
 ---
 
 # Examples:
-## Complete & valid Tool annotations:
+## Valid Tool annotations:
 #### Tool Annotation: Flat list of files
 ```json
 {
@@ -274,8 +274,8 @@ This object is an object that satisfies the [filetype](https://github.com/refine
   }
 ```
 
-## Complete & valid Galaxy Workflow Step annotations:
-#### Galaxy Workflow Step (parameters only):
+## Valid Galaxy Workflow Step annotations:
+#### Parameters only:
 ```json
 {
 	"parameters": [
@@ -294,7 +294,7 @@ This object is an object that satisfies the [filetype](https://github.com/refine
 	]
 }
 ```
-#### Galaxy Workflow Step (output_files only):
+#### Output_files only:
 ```json
 {
 	"output_files": [{
@@ -306,7 +306,7 @@ This object is an object that satisfies the [filetype](https://github.com/refine
 	}]
 }
 ```
-#### Galaxy Workflow Step (both output_files and parameters):
+#### Output_files and Parameters:
 ```json
 {
 	"additional_object_property": {
