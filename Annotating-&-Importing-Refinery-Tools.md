@@ -341,3 +341,5 @@ $ ./manage.py generate_tool_definitions
 > ## Note:
 > Considering the freedom we are giving end-users by allowing them to annotate their Tools, we use JSON schemas to validate all incoming annotation data.
 > The `generate_tool_definitions` command utilizes [**Django database transactions**](http://bit.ly/2mNxg1P), and if any user-specified annotation doesn't adhere to the schemas above; no `ToolDefinitions` are generated, and nothing is committed to the database.
+
+If there is still any confusion, there exists a fairly extensive [**test suite**](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/tool_manager/tests.py) that may shed some light on any issues.
