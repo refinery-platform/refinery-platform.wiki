@@ -43,10 +43,6 @@ Similarly, specified output_files must also must match the [**exact output name 
 
 Workflows that do not declare output_files for import into Refinery, have misconfigured parameters or output_files, or a Tool Annotation that doesn't adhere to the schema will not be imported.
 
-Like in workflow-level annotations, the annotation needs to be provided as a JSON data structure. In order to import output files of the tool back into Refinery, the tool-level annotation dictionary needs to contain a key that is the same as the output declared by the tool, for example "output_file".
-
-This key must be associated with a further dictionary that provides a name, that will be used to import the file into Refinery. Optionally, a description can be provided to further explain the content of the output file, as well as a file type, if the file extension provided by Galaxy is not sufficient to detect the actual file type automatically. This is typically the case when Galaxy uses “data” as the file extension.
-
 ## Visualization Tool Annotations: 
  * TBD
  
