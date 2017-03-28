@@ -9,9 +9,9 @@ One of the main focuses while designing the Generic ToolDefinition model was bei
 
 ## Contents:
 * [**Annotating Tools:**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#annotating-tools)
-    * [**Galaxy Workflows**]()
-        * [**Galaxy Workflow Steps**]()
-    * [**Visualization Tools**]()
+    * [**Galaxy Workflows**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#galaxy-workflow-annotations)
+        * [**Galaxy Workflow Steps**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#galaxy-workflow-step-annotations)
+    * [**Visualization Tools**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#visualization-tool-annotations)
 * [**Schemas:**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#schemas)
     * [**Sub-Schemas**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#sub-schemas)
 * [**Annotation Examples:**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#examples)
