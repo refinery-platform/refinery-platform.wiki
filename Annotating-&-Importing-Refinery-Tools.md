@@ -13,7 +13,7 @@ One of the main focuses while designing the Generic ToolDefinition model was bei
     * [**Sub-Schemas**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#sub-schemas)
 * [**Examples**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#examples)
     * [**Valid Tool Annotations**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#complete--valid-tool-annotations)
-    * [**Valid Galaxy Workflow Step Annotations**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#complete--valid-tool-annotations)
+    * [**Valid Galaxy Workflow Step Annotations**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#complete--valid-galaxy-workflow-step-annotations)
 * [**Importing Tools into Refinery**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#importing-tools-into-refinery)
 ---
 # Annotating Tools:
