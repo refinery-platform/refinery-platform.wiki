@@ -15,9 +15,10 @@ This page describes how to create a release/hotfix for the Refinery Platform and
    git push --set-upstream origin release-1.3.0
    ```
 1. Create snapshots of the EBS data volume and the RDS instance from the production stack
-> NOTE: A reference to the production Galaxy Cluster is most likely encapsulated within these snapshots. Please follow the instructions [here](https://github.com/refinery-platform/refinery-platform/wiki/Galaxy-CloudMan) to bring up another Cloudman Cluster If the stack you are bringing up is to be used for testing. Don't forget to [configure](https://github.com/refinery-platform/refinery-platform/wiki/Galaxy-CloudMan#configuration) said cluster to work with your Refinery instance once your test stack is up.
-
 1. [Spin up a testing stack on AWS](https://github.com/parklab/refinery-platform/wiki/AWS-deployment) using the new release branch, as well as EBS data volume and RDS snapshots from the production stack
+
+    > NOTE: A reference to the production Galaxy Cluster is most likely encapsulated within these snapshots. Please follow the instructions [here](https://github.com/refinery-platform/refinery-platform/wiki/Galaxy-CloudMan) to bring up another Cloudman Cluster If the stack you are bringing up is to be used for testing. Don't forget to [configure](https://github.com/refinery-platform/refinery-platform/wiki/Galaxy-CloudMan#configuration) said cluster to work with your Refinery instance once your test stack is up.
+
 1. Change site name and site domain in the Django admin to match the testing stack configuration and to avoid confusion with the production site
 1. [Run tests](Testing-Requirements-before-Release) on AWS testing stack (*apply bug fixes in this branch rather than on the develop branch but adding new features here is strictly prohibited*)
 1. [Finish release branch](http://nvie.com/posts/a-successful-git-branching-model/#finishing-a-release-branch):
