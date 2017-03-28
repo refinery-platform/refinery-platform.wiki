@@ -40,9 +40,6 @@ To access the annotation field for a tool, click on the tool representation in t
 If you want to expose different tool parameters to be configurable by Refinery-Platform users, the parameters specified must match the [**exact tool input name specified in the tool's xml file**](https://github.com/refinery-platform/galaxy-tools/blob/develop/refinery_test/refinery_test_1-1.xml#L8-L16). 
 Similarly, specified output_files must also must match the [**exact output name specified in the tool's xml file**](https://github.com/refinery-platform/galaxy-tools/blob/develop/refinery_test/refinery_test_1-1.xml#L8-L16). 
 
-
-Workflows that do not declare output_files for import into Refinery, have misconfigured parameters or output_files, or a Tool Annotation that doesn't adhere to the schema will not be imported.
-
 ## Visualization Tool Annotations: 
  * TBD
  
