@@ -6,7 +6,7 @@ In general, refinery-based tools need to have some knowledge of their:
 - Configurable tool Parameters
 
 ## Contents:
-* [**Annotating Tools**]()
+* [**Annotating Tools**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#annotating-tools)
 * [**Schemas**]()
 * [**Examples**]()
 * [**Importing Tools into Refinery**]()
