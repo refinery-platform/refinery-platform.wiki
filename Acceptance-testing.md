@@ -1,5 +1,8 @@
 ### Acceptance testing tools
-We are using [pytest-selenium](https://github.com/pytest-dev/pytest-selenium) to run [Selenium](http://docs.seleniumhq.org/). Travis provides an easy-to-use integration with [Saucelabs](https://saucelabs.com/): It links to a movie if your test fails, which can be tremendously useful. For local development you are better off running these tests against a local Firefox, and dropping into the Python debugger as needed.
+
+Acceptance tests are to be written [here](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py) and should extend the `SeleniumTestBase` class defined there.
+
+We are using [pytest-selenium](https://github.com/pytest-dev/pytest-selenium) to run [Selenium](http://docs.seleniumhq.org/). 
 
 * We could use a different Python test framework, but the integration with pytest-selenium is particularly smooth.
 * There is no point in trying other headless browser options, like PhantomJS: PhantomJS, in particular, is based on browser code that is far out of date, and doesn't support all the functionality we need.
