@@ -1,9 +1,25 @@
 ## Running unit tests
+With the introduction of the Selenium-based [acceptance testing](https://github.com/refinery-platform/refinery-platform/wiki/Acceptance-testing), running the entire test suite locally can be **slow**. 
+For quick and nearly immediate feedback during development we have deemed the best practice for running tests to be: consistently running the tests specific to the Django app you are currently working in.
+
+This can be done by:
+```bash
+coverage run manage.py test <app_name>
+```
+This way, even if changes from the current app you are working break tests within another app, the test failures will still be caught by Continuous Integration since all of our test are run upon every push.
+
+Other options to run unit tests are:
 ```bash
 workon refinery-platform
-./manage.py test [--with-coverage]
-./manage.py test file_store/tests.py:FileStoreModuleTest
-./manage.py test file_store/tests.py:FileStoreModuleTest.test_file_path_parens
+
+# Run all Unit tests
+coverage run manage.py test 
+
+# Run an entire test case's Unit tests
+coverage run manage.py test file_store/tests.py:FileStoreModuleTest
+
+# Run a single Unit test
+coverage run manage.py test file_store/tests.py:FileStoreModuleTest.test_file_path_parens
 ```
 
 ## Testing infrastructure code
