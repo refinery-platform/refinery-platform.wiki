@@ -18,7 +18,7 @@ supervisorctl <start|stop|restart> <process_name>
 * any subsequent `vagrant <reload|up> --provision` or `vagrant provision`.
 
 Most other service dependencies are installed using system packages and all are managed using SysV init scripts (Supervisor and virtual environment are not required):
-* PostgreSQL: `$ sudo service postgresql <start|stop|restart|status>`
+* PostgreSQL: `$ sudo service postgresql <start|stop|restart|status>` (on AWS this runs in a completely separated RDS instance)
 * Apache: `$ sudo service apache2 <start|stop|restart|status>`
 * RabbitMQ: `$ sudo service rabbitmq-server <start|stop|restart|status>`
 * Solr: `$ sudo service solr <start|stop|restart|status>`
