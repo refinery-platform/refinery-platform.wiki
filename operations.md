@@ -1,5 +1,5 @@
 ## Refinery operations
-[Supervisor](http://supervisord.org/) (available in the `refinery-platform` virtualenv) is used to control *Django development server* and *Celery* processes **only**. Run the following commands from the `refinery-platform` virtual environment in Vagrant VM.
+[Supervisor](http://supervisord.org/) (available in the `refinery-platform` virtualenv) is used to control *Django development server* and *Celery* processes **only**. Run the following commands from the `refinery-platform` virtual environment in Vagrant VM (or use the full path to the binary in the virtualenv directly. eg: `~/.virtualenvs/refinery-platform/bin/supervisorctl`).
 
 To start Supervisor daemon:
 ```bash
