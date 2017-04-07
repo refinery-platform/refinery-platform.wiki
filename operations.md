@@ -72,6 +72,7 @@ Actual log file locations:
         * `refinery_error`
 
 ### AWS
+* `/var/log/cloud-init` and `/var/log/cloud-init-output` - logs from instance initialisation.
 * `/srv/refinery-platform/refinery/log` - Django dev server, Celery, Solr, Supervisor
 * `/var/log/apache2` - Apache/mod_wsgi
     * Contains logs:
