@@ -15,8 +15,8 @@
 * [The Puppet Language Style Guide](http://docs.puppetlabs.com/guides/style_guide.html)
 * line length limits:
  * 79 chars for Python (as per PEP 0008)
- * 80 chars for JavaScript
- * soft limit of 80 chars for HTML/CSS
+ * 100 chars for JavaScript
+ * soft limit of 100 chars for HTML/CSS
  * 140 characters for Puppet manifests
 * all file types and languages
 * indent with spaces, not tabs
