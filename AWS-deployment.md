@@ -79,6 +79,8 @@ If you have a TLS certificate, specify its ARN in the `TLS_CERTIFICATE` key of t
 The ELB will be configured to accept HTTPS requests, and will redirect HTTP to HTTPS.
 If your certificate was provided by AWS you can get its ARN from ACM: `aws acm list-certificates`. Otherwise, you can get its ARN from IAM: `aws iam list-server-certificates`.
 
+`AWS_STORAGE_BUCKET_NAME` is required and must be set to a name of the bucket that doesn't exist.
+
 #### Tagging ####
 Tags can be used for anything, but are often used for separate billing cost-centers.
 Copy `aws-config/tags.yaml.template` to `aws-config/tags.yaml`. Make sure to provide values for all the keys or remove entries that are not applicable for your environment.
@@ -127,12 +129,9 @@ This are available in `web.json` if you want to inspect them.
 This JSON files are passed to the AWS CLI CloudFormation `aws cloudformation create-stack` command in
 order to create the stack.
 
-## Stopping or Deleting a Stack
+## Deleting a Stack
 
-Deleting a stack will still consume AWS resources because of the way we have configured the stack (see below).
-
-Stacks aren't really stopped, they're deleted.
-You can either use the AWS Web Console (click the cube in top left, then "Cloud Formation"), or the command line tools:
+Deleting a stack will still consume some AWS resources because of the way we have configured the stack (see below). You can either use the AWS Web Console (click the cube in top left, then "Cloud Formation"), or the command line tools:
 
 ```shell
 aws cloudformation delete-stack --stack-name StackNameHere
@@ -143,29 +142,20 @@ The `DeletionPolicy` applied to the stack means that before the RDS and the data
 __These snapshots persist forever and will be charged to your AWS bill.__
 There are limits to the number of manual (RDS) snapshots an account can have, and these snapshots are counted as manual.
 If you reach this limit you will not be able to fully delete the stack; delete some snapshots and you should be able to proceed.
+The `AWS_STORAGE_BUCKET_NAME` bucket will retained and should be deleted manually before re-launching the stack (CloudFormation refuses to manage resources that already exist).
 
-These snapshots can be used to "reanimate" the stack with the data in the same state that it was when the stack was destroyed.
-To do that, supply the `RDS_SNAPSHOT` and `DATA_SNAPSHOT` identifiers
-in the `aws-config/config.yaml` file
-(mentioned in the quick start above).
+These snapshots can be used to "reanimate" the stack with the data in the same state that it was when the stack was destroyed. To do that, supply the `RDS_SNAPSHOT` and `DATA_SNAPSHOT` identifiers in the `aws-config/config.yaml` file (mentioned in the quick start above).
 
-The RDS snapshot and EBS snapshot are taken automatically by the cloudformation system and
-not given very helpful names.
-It can be a little to tricky to find which ones are the right ones to use.
-The stack events do contain the snapshot-id of the snapshot that is taken.
-You can access the stack's events using the Web UI CloudFormation panel
-(while the stack is being deleted, it appears in the usual view;
-after the stack is deleted, you can still find the stack by switching the filter from `Active` to `Deleted`).
+The RDS snapshot and EBS snapshot are taken automatically by the CloudFormation system and not given very helpful names.
+It can be a little to tricky to find which ones are the right ones to use. The stack events do contain the snapshot-id of the snapshot that is taken. You can access the stack's events using the Web UI CloudFormation panel (while the stack is being deleted, it appears in the usual view; after the stack is deleted, you can still find the stack by switching the filter from `Active` to `Deleted`).
 
 ![Image showing the snapshot ID when the snapshot action has its twister open](https://cloud.githubusercontent.com/assets/1215412/15146920/b0ffc152-16b5-11e6-976d-e40bb27dab21.png)
 
-Hopefully you can work out which ones you need from the snapshot section of the RDS and EC2 Web panels
-(EBS snapshots are tagged, but it seems that RDS snapshots cannot be tagged).
+Hopefully you can work out which ones you need from the snapshot section of the RDS and EC2 Web panels (EBS snapshots are tagged, but it seems that RDS snapshots cannot be tagged).
 
 If you do not need the data then you do not need the snapshots and you should delete them to avoid being billed for them.
 
-If you used the previous iteration of the cloudformation stack system for refinery, then you will have a separate EBS volume and RDS instance.
-You can snapshot those and then supply the snapshot ids (as `RDS_SNAPSHOT` and `DATA_SNAPSHOT`).
+If you used the previous iteration of the cloudformation stack system for refinery, then you will have a separate EBS volume and RDS instance. You can snapshot those and then supply the snapshot ids (as `RDS_SNAPSHOT` and `DATA_SNAPSHOT`).
 
 To snapshot from the CLI (deliberate syntax error because you must supply the snapshot identifier):
 
@@ -173,7 +163,7 @@ To snapshot from the CLI (deliberate syntax error because you must supply the sn
 aws rds create-db-snapshot --db-instance-identifier rds-refinery --db-snapshot-identifier
 ```
 
-(there are similar commands for snapshotting an EBS, but the only time I (drj) did it, I used the Web UI)
+(there are similar commands for snapshotting an EBS, but the only time I (@drj) did it, I used the Web UI)
 
 ## Updating the stack
 1. Copy [`fabricrc.sample`](https://github.com/parklab/refinery-platform/blob/develop/fabricrc.sample) to your `$HOME` dir on the [host where you've configured your deployment environment](https://github.com/parklab/refinery-platform#configure-deployment-environment-on-the-host); set `test_branch` to the actual release branch (for example: `release-1.3.0`).
