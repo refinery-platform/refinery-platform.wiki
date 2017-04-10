@@ -142,6 +142,7 @@ The `DeletionPolicy` applied to the stack means that before the RDS and the data
 __These snapshots persist forever and will be charged to your AWS bill.__
 There are limits to the number of manual (RDS) snapshots an account can have, and these snapshots are counted as manual.
 If you reach this limit you will not be able to fully delete the stack; delete some snapshots and you should be able to proceed.
+
 The `AWS_STORAGE_BUCKET_NAME` bucket will retained and should be deleted manually before re-launching the stack (CloudFormation refuses to manage resources that already exist).
 
 These snapshots can be used to "reanimate" the stack with the data in the same state that it was when the stack was destroyed. To do that, supply the `RDS_SNAPSHOT` and `DATA_SNAPSHOT` identifiers in the `aws-config/config.yaml` file (mentioned in the quick start above).
