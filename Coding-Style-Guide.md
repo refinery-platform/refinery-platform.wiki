@@ -243,7 +243,6 @@ Remember to delete feature, release and hotfix branches after they are merged - 
 * [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
 * [Node.js Style Guide](https://github.com/felixge/node-style-guide)
 * [Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html)
-* [Domains and IP Addresses Reserved for Documentation – and Why You Should Use Them](https://blog.pivotal.io/pivotal-cloud-foundry/products/domains-and-ip-addresses-reserved-for-documentation-and-why-you-should-use-them)
 * [Galaxy Software Development Best Practices](https://toolshed.g2.bx.psu.edu/view/scottx611x/tophat2_with_gene_annotations)
 * [10 tips for better Pull Requests](http://blog.ploeh.dk/2015/01/15/10-tips-for-better-pull-requests/)
 * Puppet:
