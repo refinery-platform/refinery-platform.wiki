@@ -96,3 +96,4 @@
 ## References
 * [Old Firefox Copy Style Guide](https://developer.mozilla.org/en-US/docs/Archive/Firefox_OS/Firefox_OS_apps/Copy_styleguide)
 * [Mail Chimp Copy Style Guide] (http://styleguide.mailchimp.com/)
+* [Domains and IP Addresses Reserved for Documentation – and Why You Should Use Them](https://blog.pivotal.io/pivotal-cloud-foundry/products/domains-and-ip-addresses-reserved-for-documentation-and-why-you-should-use-them)
