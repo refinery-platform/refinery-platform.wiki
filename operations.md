@@ -86,6 +86,7 @@ Actual log file locations:
 ## Galaxy cleanup
 1. Delete unused histories, libraries and workflows using Galaxy GUI
 1. [Purge Histories and Datasets](https://wiki.galaxyproject.org/Admin/Config/Performance/Purge%20Histories%20and%20Datasets) in Galaxy
+1. Delete files from `/mnt/galaxy/tmp`
 
 CloudMan instructions:
 ```bash
