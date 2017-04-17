@@ -93,13 +93,14 @@ CloudMan instructions:
 sudo su - galaxy
 cd /mnt/galaxy/galaxy-app
 source .venv/bin/activate
+cd scripts/cleanup_datasets
 ```
 to purge histories and libraries (does not remove datasets from disk):
 ```bash
-./scripts/cleanup_datasets/cleanup_datasets.py ./config/galaxy.ini -d 0 -r --purge_histories
-./scripts/cleanup_datasets/cleanup_datasets.py ./config/galaxy.ini -d 0 -r --purge_libraries
+./cleanup_datasets.py ./config/galaxy.ini -d 0 -r --purge_histories
+./cleanup_datasets.py ./config/galaxy.ini -d 0 -r --purge_libraries
 ```
 to remove datasets from disk:
 ```bash
-./scripts/cleanup_datasets/cleanup_datasets.py ./config/galaxy.ini -d 0 -r --purge_datasets
+./cleanup_datasets.py ./config/galaxy.ini -d 0 -r --purge_datasets
 ```
