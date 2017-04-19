@@ -92,7 +92,7 @@ from core.views import FoodMixin
  * Precompiled regular expressions: `name_re`.
 * Don't be afraid to [pick a slightly longer name](https://github.com/amontalenti/elements-of-python-style#readability-counts) because it's more descriptive. No one wins any points for shortening "response" to "rsp".
 
-* Avoid using `print`. Use `logger` module or in Django management commands: `sys.stdout` and `sys.stderr`.
+* Avoid using `print`. Use `logging` module and in Django management commands `sys.stdout` and `sys.stderr`.
 * [Formatting strings](https://docs.python.org/2/library/stdtypes.html#str.format):
 ```python
 "Value: {}".format(value)
