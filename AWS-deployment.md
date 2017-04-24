@@ -41,6 +41,9 @@ you should see JSON output that describes the available regions.
 
 In the `aws-config` directory, you will find the file `config.yaml.template`. Copy this to `config.yaml` and edit it to create a configuration.
 
+Pick a name for the CloudFormation stack and set the `STACK_NAME` entry accordingly.
+This is used in the AWS console, and also the form the name of many of the resources that are created.
+
 If you have existing RDS and EBS snapshots (from a previous launch of the refinery stack) then you can add entries for `RDS_SNAPSHOT` and `DATA_SNAPSHOT`. If those entries are not supplied, then an RDS and an EBS will be created from scratch.
 
 You will need a password for the Django admin user;
@@ -98,23 +101,24 @@ subproduct: platform
 
 Launch the stack:
 ```shell
-make web-stack
+python stack.py create
 ```
 
 If you have multiple stacks in the same AWS account, it will be useful to note how you can refer to this stack again (for example, to delete it).
 Each stack has a unique and very long identifier, which is output by the `create-stack` command;
-each stack has a unique name which is `refinery-web-ISO8601DATETIME`;
+each stack has a unique name which you chose earlier and set `STACK_NAME` to (`python stack.py name` will extract this name from the config file and show you);
 the stack can be tagged (this isn't done automatically yet).
 
-Create a Route 53 record using the SITE_URL from `config.yaml` to point to the ELB DNS name:
+Create a Route 53 record using the `SITE_URL` from `config.yaml` to point to the ELB DNS name:
 * Type: `A - IPv4 address`
 * Alias: `Yes`
 * Alias Target: `<ELB load balancer name>`
 * Routing Policy: `Simple`
 * Evaluate Target Health: `No`
 
-The configuration of the stack is recorded in a single JSON file and this is stored in an S3 bucket;
-a fresh S3 object is created to store the configuration and its location is output.
+The configuration of the stack is recorded in a single JSON file and this is stored in an S3 bucket
+(the bucket is either freshly created or re-used from a previous invocation);
+a fresh S3 object within that bucket is created to store the configuration and its location is output.
 
 ## Logs
 
