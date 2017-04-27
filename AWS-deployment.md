@@ -46,8 +46,7 @@ This is used in the AWS console, and also the form the name of many of the resou
 
 If you have existing RDS and EBS snapshots (from a previous launch of the refinery stack) then you can add entries for `RDS_SNAPSHOT` and `DATA_SNAPSHOT`. If those entries are not supplied, then an RDS and an EBS will be created from scratch.
 
-You will need a password for the Django admin user;
-set the `ADMIN_PASSWORD` entry in `config.yaml`.
+You will need a password for the Django admin user; set the `ADMIN_PASSWORD` entry in `config.yaml`.
 If not set, a reasonably secure password will be generated and placed in `aws-config/auto-config.yaml`.
 
 *SSH*. There are two ways to configure SSH access to the EC2 instance.
@@ -81,8 +80,6 @@ User registration needs working e-mail (an e-mail is sent to a prospective accou
 If you have a TLS certificate, specify its ARN in the `TLS_CERTIFICATE` key of this config file.
 The ELB will be configured to accept HTTPS requests, and will redirect HTTP to HTTPS.
 If your certificate was provided by AWS you can get its ARN from ACM: `aws acm list-certificates`. Otherwise, you can get its ARN from IAM: `aws iam list-server-certificates`.
-
-`AWS_STORAGE_BUCKET_NAME` is required and must be set to a name of the bucket that doesn't exist.
 
 #### Tagging ####
 Tags can be used for anything, but are often used for separate billing cost-centers.
