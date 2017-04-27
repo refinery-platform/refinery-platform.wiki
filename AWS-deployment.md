@@ -96,7 +96,12 @@ subproduct: platform
 
 ### Launching
 
-Launch the stack:
+Create the storage stack if there isn't one already:
+```shell
+python stack-s3.py
+```
+
+Create the main app stack (after storage stack has been created):
 ```shell
 python stack.py create
 ```
@@ -113,9 +118,7 @@ Create a Route 53 record using the `SITE_URL` from `config.yaml` to point to the
 * Routing Policy: `Simple`
 * Evaluate Target Health: `No`
 
-The configuration of the stack is recorded in a single JSON file and this is stored in an S3 bucket
-(the bucket is either freshly created or re-used from a previous invocation);
-a fresh S3 object within that bucket is created to store the configuration and its location is output.
+The configuration of the stack is recorded in a single JSON file and this is stored in an S3 bucket (the bucket is either freshly created or re-used from a previous invocation); a fresh S3 object within that bucket is created to store the configuration and its location is output.
 
 ## Logs
 
@@ -132,7 +135,9 @@ order to create the stack.
 
 ## Deleting a Stack
 
-Deleting a stack will still consume some AWS resources because of the way we have configured the stack (see below). You can either use the AWS Web Console (click the cube in top left, then "Cloud Formation"), or the command line tools:
+Do not delete the storage stack unless you are absolutely sure that you will not need to re-use it (S3 buckets will be retained but you will not be able to add them to a different storage stack because CloudFormation refuses to manage resources that already exist). Otherwise, delete the main app stack then the storage stack.
+
+Deleting stacks will still consume some AWS resources because of the way we have configured the stack (see below). You can either use the AWS Web Console (click the cube in top left, then "Cloud Formation"), or the command line tools:
 
 ```shell
 aws cloudformation delete-stack --stack-name StackNameHere
@@ -144,7 +149,7 @@ __These snapshots persist forever and will be charged to your AWS bill.__
 There are limits to the number of manual (RDS) snapshots an account can have, and these snapshots are counted as manual.
 If you reach this limit you will not be able to fully delete the stack; delete some snapshots and you should be able to proceed.
 
-The `AWS_STORAGE_BUCKET_NAME` bucket will retained and should be deleted manually before re-launching the stack (CloudFormation refuses to manage resources that already exist).
+The `{STACK_NAME}-static` and `{STACK_NAME}-media` buckets will retained and should be deleted manually before re-launching the storage stack.
 
 These snapshots can be used to "reanimate" the stack with the data in the same state that it was when the stack was destroyed. To do that, supply the `RDS_SNAPSHOT` and `DATA_SNAPSHOT` identifiers in the `aws-config/config.yaml` file (mentioned in the quick start above).
 
