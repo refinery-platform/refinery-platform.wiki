@@ -24,3 +24,6 @@ You can manually add or remove this tag from instances to control whether their 
 As per the default policy of the EBS Snapshot Scheduler, backups are rotated away and deleted after 15 days.
 
 ## RDS
+
+RDS snapshots are created from a cron job running on the EC2 instance and using the AWS API.
+This is going to change soon (so that the RDS automatic backup mechanism is used).
