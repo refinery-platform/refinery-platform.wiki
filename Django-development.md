@@ -62,5 +62,5 @@ https://github.com/parklab/refinery-platform/commit/c107ba15029d30215e3a37944832
 
 Sometimes we run into FileTypes & FileExtensions that Refinery doesn't know about. To combat this, we can add new types & extensions using a data migration.
 
-See here for a good example: https://github.com/parklab/refinery-platform/blob/develop/refinery/file_store/migrations/0013_filetypes_and_fileextensions.py
+See here for a good example: https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/file_store/migrations/0002_filetypes_and_fileextensions.py
 ```
