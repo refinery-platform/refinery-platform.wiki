@@ -108,8 +108,7 @@ python stack.py create
 
 If you have multiple stacks in the same AWS account, it will be useful to note how you can refer to this stack again (for example, to delete it).
 Each stack has a unique and very long identifier, which is output by the `create-stack` command;
-each stack has a unique name which you chose earlier and set `STACK_NAME` to (`python stack.py name` will extract this name from the config file and show you);
-the stack can be tagged (this isn't done automatically yet).
+each stack has a unique name which you chose earlier and set `STACK_NAME` to (`python stack.py name` will extract this name from the config file and show you).
 
 Create a Route 53 record using the `SITE_URL` from `config.yaml` to point to the ELB DNS name:
 * Type: `A - IPv4 address`
