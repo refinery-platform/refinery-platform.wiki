@@ -228,6 +228,9 @@ Remember to delete feature, release and hotfix branches after they are merged - 
 * Issues describing bugs or enhancements should contain the following sections: __Steps to reproduce__, __Observed results__, __Expected results__.
 * Milestones are named using following this pattern: "Release major.minor.patch" where major.minor.patch is a version number like 1.2.3
 
+# Exceptions:
+* Python Exception Hierarchy: https://docs.python.org/2/library/exceptions.html#exception-hierarchy
+
 # References
 * [U.S. Digital Services Playbook](https://playbook.cio.gov/)
 * [18F Guides](https://pages.18f.gov/guides/)
