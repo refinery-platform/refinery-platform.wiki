@@ -97,6 +97,7 @@ from core.views import FoodMixin
 ```python
 "Value: {}".format(value)
 ```
+> Note: Simple string concatenation can be favorable in some cases when readability isn't affected
 * [Formatting log messages](http://reinout.vanrees.org/weblog/2015/06/05/logging-formatting.html):
 ```python
 logger.info("%s went %s wrong", 42, 'very')
