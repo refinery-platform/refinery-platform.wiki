@@ -42,6 +42,7 @@ you should see JSON output that describes the available regions.
 In the `aws-config` directory, you will find the file `config.yaml.template`. Copy this to `config.yaml` and edit it to create a configuration.
 
 Pick a name for the CloudFormation stack and set the `STACK_NAME` entry accordingly.
+> NOTE: A stack name can contain only alphanumeric characters (case sensitive) and hyphens. It must start with an alphabetic character and cannot be longer than 128 characters.
 This is used in the AWS console, and also the form the name of many of the resources that are created.
 
 If you have existing RDS and EBS snapshots (from a previous launch of the refinery stack) then you can add entries for `RDS_SNAPSHOT` and `DATA_SNAPSHOT`. If those entries are not supplied, then an RDS and an EBS will be created from scratch.
