@@ -67,7 +67,7 @@
 * Configure Metadata Import displays properly
   * The Required fields (Title, Sample Identifier, Data File Column, Species Column) has default selection
   * Check form validation by removing a required field 
-  * * Verify that references to remote files in the tabular file (hg19-metadata-s3.txt) are only imported into Refinery when the `Make Import Permanent` box is checked
+  * * Verify that references to remote files in the tabular file (hg19-metadata-s3.txt) are only imported into Refinery when the `Import Now` box under `ADVANCED` is checked
 * Optional: Upload data files
   * upload both smaller and larger than [`chunkSize`](https://github.com/parklab/refinery-platform/blob/2982a0ebd78db01bbb679647622fd601dda27173/refinery/ui/source/js/data-set-import/settings.js#L11)
   * try uploading one by one mixing both smaller and larger files
