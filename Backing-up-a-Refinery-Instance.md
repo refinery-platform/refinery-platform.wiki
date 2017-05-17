@@ -5,6 +5,8 @@
 
 ---
 
+[AWS backups](https://github.com/refinery-platform/refinery-platform/wiki/AWS-backups)
+
 **Note:**
 
 To ensure a full back up of one's Refinery instance, one must ensure that the following items are saved/copied elsewhere.
