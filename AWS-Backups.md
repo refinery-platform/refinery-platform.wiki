@@ -1,11 +1,20 @@
-# EBS and RDS snapshots
+# AWS Backups
 
-(state of play 2017-04-27)
+(state of play 2017-04-27 for Amazon Web Services deployments)
 
-Backups are divided into two areas: RDS (database) and EBS (attached storage).
+Data in the Refinery application is separated into bulk file data, store on EBS, and application data and metadata, stored in RDS.
+
+So backups are divided into two areas: RDS (database) and EBS (attached storage).
 
 Both are backed up as _snapshots_.
 Snapshots (an EBS snapshot and an RDS snapshot) can be used when creating a stack to restore a previous state.
+
+## Coherence of snapshots
+
+In AWS infrastructure, snapshots are a point in time and are not in general coordinated with the instance filesystem. This means that a snapshot is similar to unplugging a physical disk. The filesystem could be caught in an inconsistent state.
+
+The current backup scheme is simple and does nothing to help with this problem.
+Most of the time it should be fine, but we recommend that prior to deleting a stack, you stop its EC2 instance, which gives the instance chance to bring the filesystem to a consistent state.
 
 ## EBS
 
@@ -25,5 +34,4 @@ As per the default policy of the EBS Snapshot Scheduler, backups are rotated awa
 
 ## RDS
 
-RDS snapshots are created from a cron job running on the EC2 instance and using the AWS API.
-This is going to change soon (so that the RDS automatic backup mechanism is used).
+We use the builtin RDS automatic backups. It is configured in the CloudFormation template.
