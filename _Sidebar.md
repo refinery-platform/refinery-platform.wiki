@@ -6,6 +6,7 @@
 
 **Administration**
 * [Operations](operations)
+* [Global Settings](global-settings)
 * [Setting Up Galaxy](setting-up-galaxy)
 * [Setting Up Newer Galaxy v15.10+](setting-up-newer-galaxy)
 * [Galaxy CloudMan](Galaxy-CloudMan)
