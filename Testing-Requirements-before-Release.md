@@ -177,3 +177,25 @@ Info display correctly
   * AnonymousUser object in the database
   * Guest account (disabled on AWS and enabled locally by default)
 * Create a Galaxy connector and a workflow engine, and import workflows from a Galaxy instance (Refinery test workflow, FastQC, ChIP-seq and RNA-seq)
+
+## File Browser 2
+* Tool: FASTQC Quality Control (LIST)
+    * Open tool panel and select FASTQC Quality Control
+    * Select multiple files to add
+    * Hover over input groups column and check popover content
+    * Check tool input group display correct file names
+    * Open/Collapse Description panel, Tool Input Control panel
+
+* Tool: FASTQC Replicate Merging (LIST:LIST)
+    * Open tool panel and select FASTQC Replicate Merging
+    * Select multiple files to add
+    * Hover over input groups column and check popover content
+    * Check tool input group display correct file names
+    * Open/Collapse Description panel, Tool Input Control panel
+
+* Tool: MACS2 Chip-Seq Peak Calling (LIST:PAIR)
+    * Open tool panel and select MACS2 Chip-Seq Peak Calling
+    * Select multiple files to add
+    * Hover over input groups column and check popover content
+    * Check tool input group display correct file names
+    * Open/Collapse Description panel, Tool Input Control panel
