@@ -189,13 +189,17 @@ Info display correctly
 * Tool: FASTQC Replicate Merging (LIST:LIST)
     * Open tool panel and select FASTQC Replicate Merging
     * Select multiple files to add
+    * Nav to a new groups both through selection popover and tool input control
     * Hover over input groups column and check popover content
     * Check tool input group display correct file names
+    * Test out remove and remove all functionality
     * Open/Collapse Description panel, Tool Input Control panel
 
 * Tool: MACS2 Chip-Seq Peak Calling (LIST:PAIR)
     * Open tool panel and select MACS2 Chip-Seq Peak Calling
     * Select multiple files to add
+    * Nav to a new groups both through selection popover and tool input control
     * Hover over input groups column and check popover content
-    * Check tool input group display correct file names
+    * Toggle tool input group "Input Details" and check pair content
+    * Test out remove and remove all functionality
     * Open/Collapse Description panel, Tool Input Control panel
