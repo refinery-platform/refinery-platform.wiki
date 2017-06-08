@@ -18,7 +18,7 @@ Review and adhere to the team's style guide.
 #### Pull Request Guidelines
 All changes must be submitted by pull requests to this repository. 
 * New features or bug fixes should branch off the develop branch.
-* Pull requests should be small and reviewed as you make progress on the feature. 
+* Pull requests should be small and reviewed as you make progress on the feature (submit them often, so the team can give continuous feedback). 
 * Each pull request should include a description of the changes and pass all the continuous integration tests which are automatically run by GitHub using e.g. Travis CI.
 * Pull requests can either be merge back to the develop branch or to the feature branch. 
 * Before merging into develop, all pull requests must be approved by a core team member.
