@@ -20,4 +20,4 @@ All changes must be submitted by pull requests to this repository.
 * New features should branch off the develop branch. From there, new pull requests can either be merge to the feature branch or the develop branch. 
 * Pull requests should be small and reviewed as you make progress on the feature. 
 * Each pull request should include a description of the changes and pass all the continuous integration tests which are automatically run by GitHub using e.g. Travis CI.
-* Before merging into develop, all pull requests must be approved by a team member.
+* Before merging into develop, all pull requests must be approved by a core team member.
