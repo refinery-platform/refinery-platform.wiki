@@ -1,0 +1,25 @@
+## Contributing
+
+This document outlines how to contribute to the refinery-platform. 
+
+### Before Coding
+For new features and bugs, check to see if there's an open issue. Talk to the core team about your ideas via github comments, email, or slack. For those new to GIT, https://help.github.com/articles/good-resources-for-learning-git-and-github/ .
+
+#### Reporting a new issue
+If no existing issue seems appropriate, create a new issue. https://github.com/refinery-platform/refinery-platform/wiki/Tracking-Issues-with-the-Github-Issue-Tracker
+
+#### Set up dev environment
+Set up the dev environment locally using the instructions in the README.MD, https://github.com/refinery-platform/refinery-platform 
+
+### Coding and Merging
+Review and adhere to the team's style guide.
+* [Coding-Style-Guide](coding-style-guide)
+* [Python](coding-style-guide#python)
+* [Front End Development](coding-style-guide#angularjs-and-javascript)
+
+#### Pull Request Guidelines
+All changes must be submitted by pull requests to this repository. 
+* New features should branch off the develop branch. From there, new pull requests can either be merge to the feature branch or the develop branch. 
+* Pull requests should be small and reviewed as you make progress on the feature. 
+* Each pull request should include a description of the changes and pass all the continuous integration tests which are automatically run by GitHub using e.g. Travis CI.
+* Before merging into develop, all pull requests must be approved by a team member.
