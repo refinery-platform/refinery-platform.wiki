@@ -1,8 +1,6 @@
-## Contributing
-
 This document outlines how to contribute to the refinery-platform. 
 
-### Before Coding
+## Before Coding
 For new features and bugs, check to see if there's an open issue. Talk to the core team about your ideas via github comments, email, or slack.
 
 #### Reporting a new issue
@@ -11,7 +9,7 @@ If no existing issue seems appropriate, create a new issue, using [these guideli
 #### Set up dev environment
 Set up the dev environment locally using the instructions in the [README.MD](https://github.com/refinery-platform/refinery-platform).  For UI Development, also see the [UI Development page](https://github.com/refinery-platform/refinery-platform/wiki/Client-&-UI-development)
 
-### Coding and Merging
+## Coding and Merging
 Review and adhere to the team's style guide.
 * [Coding-Style-Guide](coding-style-guide)
 * [Python](coding-style-guide#python)
