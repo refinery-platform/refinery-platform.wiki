@@ -1,10 +1,10 @@
 This document outlines how to contribute to the refinery-platform. 
 
 ## Before Coding
-For new features and bugs, check to see if there's an open issue. Talk to the core team about your ideas via github comments, email, or slack.
+For new features and bugs, check to see if there's an existing [open issue](https://github.com/refinery-platform/refinery-platform/issues). Talk to the core team about your ideas via github comments, email, or slack.
 
 #### Reporting a new issue
-If no existing issue seems appropriate, create a new issue, using [these guidelines](https://github.com/refinery-platform/refinery-platform/wiki/Tracking-Issues-with-the-Github-Issue-Tracker)
+If no existing issue seems appropriate, create a new issue using [these guidelines](https://github.com/refinery-platform/refinery-platform/wiki/Tracking-Issues-with-the-Github-Issue-Tracker)
 
 #### Set up dev environment
 Set up the dev environment locally using the instructions in the [README.MD](https://github.com/refinery-platform/refinery-platform).  For UI Development, also see the [UI Development page](https://github.com/refinery-platform/refinery-platform/wiki/Client-&-UI-development)
