@@ -67,6 +67,14 @@ that means you're trying to update an existing VM but haven't compared `config.j
 
 The Vagrant provision scripts will not overwrite a `config.json` that already exists because it might have been customized. Instead you should manually compare both files and make adjustments accordingly. The `config.json.erb` file is a JSON file that is templated (so that various settings can different on Vagrant versus AWS). The command line tool `erb` can be used to render the template into a proper JSON file if you want to use that for comparison: `erb config.json.erb > config.json.sample`.
 
+## `fab vm update` fails
+
+You may need to start ssh-agent:
+``` bash
+$ eval `ssh-agent`
+$ ssh-add ~/.ssh/id_rsa
+```
+
 # Virtual machine
 
 ## Are all services running?
