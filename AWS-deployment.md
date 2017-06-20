@@ -133,6 +133,8 @@ order to create the stack.
 
 ## Deleting a Stack
 
+Note: as a temp workaround, you should stop EC2 instance before deleting the stack to [avoid errors and potential data loss](https://github.com/refinery-platform/refinery-platform/issues/1722)
+
 Do not delete the storage stack unless you are absolutely sure that you will not need to re-use it (S3 buckets will be retained but you will not be able to add them to a different storage stack because CloudFormation refuses to manage resources that already exist). Otherwise, delete the main app stack then the storage stack.
 
 Deleting stacks will still consume some AWS resources because of the way we have configured the stack (see below). You can either use the AWS Web Console (click the cube in top left, then "Cloud Formation"), or the command line tools:
