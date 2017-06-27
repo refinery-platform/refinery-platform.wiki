@@ -76,9 +76,9 @@ Resources:
 ```python
 from __future__ import absolute_import
 
-from .models import WaffleCone
-from .forms import WaffleConeForm
 from core.views import FoodMixin
+from .forms import WaffleConeForm
+from .models import WaffleCone
 ```
 * Avoid using 'import *'. It can cause name collisions that are tedious to track down.
 * [Why Import Structuring is Important!](https://github.com/parklab/refinery-platform/issues/771)
