@@ -68,11 +68,13 @@ Resources:
 * [PEP 0020](https://www.python.org/dev/peps/pep-0020/) -- The Zen of Python
 * [What are the “best practices” for using import in a module?](https://docs.python.org/2/faq/programming.html#what-are-the-best-practices-for-using-import-in-a-module)
 * [Module imports](https://www.python.org/dev/peps/pep-0008/#imports) should be grouped in the following order with blocks separated by a single blank line:
+ 1. imports from [`__future__`](https://docs.python.org/2/library/__future__.html)
  1. standard library imports
  1. imports from core Django
  1. imports from third party libraries and apps
  1. imports from the apps that you created as part of your Django project
-* Use explicit relative imports:
+ 1. explicit relative imports from the current app
+* For example:
 ```python
 from __future__ import absolute_import
 
