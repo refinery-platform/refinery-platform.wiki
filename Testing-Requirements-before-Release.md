@@ -15,10 +15,6 @@
 * Global analysis popover
   * Hover over icon, tooltip should appear 
   * Should open when icon is clicked
-  * Should show the latest analyses (whether running or completed)
-    * Running analyses should show the three different stages
-    * Completed analyses will show colored completion (success/failure) state.
-    * Click on analysis link will redirect you to file browser - analysis filtered & close popover
   * Click outside of popover to close
   
   
@@ -107,6 +103,9 @@
   1. Ensure new analyses are showing up for datasets and refreshing (30secs)
   2. Cancel an analysis (Ensure it responds and page refreshes)
   3. Ensure global analyses status shows any new analyses 
+        * Running analyses should show the three different stages
+        * Completed analyses will show colored completion (success/failure) state.
+        * Click on analysis link will redirect you to file browser - analysis filtered & close popover
   4. Test collapse/expand for running analyses
 * Details
   1. Fields are populated correctly
