@@ -5,7 +5,7 @@
 
 ## Use cases
 
-> NOTE: an `(S)` before a step below denotes that there is a automated Selenium test for that behavior, and that it is an optional step
+> NOTE: an `(S)` before a step below denotes that there is an automated Selenium test for that behavior, and that it is an optional step
 
 ### Navbar
 * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L36)) Login/Logout
