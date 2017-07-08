@@ -185,8 +185,8 @@ Info display correctly
     * Check tool input group display correct file names
     * Open/Collapse Description panel, Tool Input Control panel
 
-* Tool: FASTQC Replicate Merging (LIST:LIST)
-    * Open tool panel and select FASTQC Replicate Merging
+* Tool: FASTQ Replicate Merging (LIST:LIST)
+    * Open tool panel and select FASTQ Replicate Merging
     * Select multiple files to add
     * Nav to a new group both through selection popover and tool input control
     * Hover over input groups column and check popover content
