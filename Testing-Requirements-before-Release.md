@@ -138,10 +138,10 @@
      * If group manager, check delete group
      * If just member, leave group
 * In the "Members" panel:
-  1. Member links should redirect to user's profile
-  2. Permissions should show manager for appropriate groups
-  3. Add members by email address (form validation for invalid emails)
-     * See email address in pending invitations
+  1. Member links should go to user's profile
+  2. Permissions column should have "manager" as appropriate
+  3. Add members by email address (confirm that form validation catches invalid emails)
+     * The "Pending Invitations" panel should update
   4. Members Edit
      * Check remove and demote actions
 * Pending Invitations
@@ -154,7 +154,7 @@ Make sure email notifications go out when running on AWS
 ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L69)) Info display correctly
 
 ### About
-Info display correctly
+Info displays correctly
 
 ### IGV
 * Make sure that web-based IGV is functioning properly (stand-alone IGV is currently (2016-11-14) broken and will be going away soon)
