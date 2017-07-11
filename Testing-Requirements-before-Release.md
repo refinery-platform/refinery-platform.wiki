@@ -135,8 +135,8 @@
   2. If you are a manager, that should be indicated in the "Permission" column
   3. Add Group (form validations should catch duplicate names and too short names)
   4. Check Group Edit
-     * If group manager, check delete group
-     * If just member, leave group
+     * If a group manager, check deletion of group
+     * If just a member, leave the group (You will need to ask another user to invite you to their Group to test this. You may also register another user, and invite that user to a Group you manage and test this functionality with the newly invited user.)
 * In the "Members" panel:
   1. Member links should go to user's profile
   2. Permissions column should have "manager" as appropriate
@@ -158,7 +158,8 @@ Info displays correctly
 
 ### IGV
 * Make sure that web-based IGV is functioning properly (stand-alone IGV is currently (2016-11-14) broken and will be going away soon)
-* Make sure `.bam` files that have been imported into Refinery can be visualized in IGV at the most zoomed-in level
+* Make sure `.bam` files that have been imported into Refinery can be visualized in IGV at the most zoomed-in level.
+(RNA-Seq Analyses create a `1_tophat_accepted_hits.bam` file. Navigate to a DataSet with one of those Analyses run upon it and launch IGV with one or more of those bam files as you current selection) 
 * Examples of the filetypes supported by IGV.js are available at http://data.cloud.refinery-platform.org/?prefix=data/igv-sample/. They are: seg, gff, wig, bed, bedgraph, and vcf. 
 
 ### Tutorials
