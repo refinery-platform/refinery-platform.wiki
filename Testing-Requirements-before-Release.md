@@ -130,14 +130,14 @@
 * Does going to Files Views/Visualize?
 
 ### Collaboration
-* Groups
-  1. Group links should update Members panel with correct members
-  2. Permissions should show manager for appropriate groups
-  3. Add Group (form validations should show for duplicate names and too short names)
+* In the "Groups" panel:
+  1. Clicking on one of the group rows should cause the "Members" panel to update
+  2. If you are a manager, that should be indicated in the "Permission" column
+  3. Add Group (form validations should catch duplicate names and too short names)
   4. Check Group Edit
      * If group manager, check delete group
      * If just member, leave group
-* Members
+* In the "Members" panel:
   1. Member links should redirect to user's profile
   2. Permissions should show manager for appropriate groups
   3. Add members by email address (form validation for invalid emails)
