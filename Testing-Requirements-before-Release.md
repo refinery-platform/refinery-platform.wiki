@@ -164,13 +164,6 @@ Info displays correctly
 ### Tutorials
 * Make sure you can run through each of the tutorials from `Help ?` in the navbar
 
-## Admin use cases
-* Provision an instance from scratch both locally using Vagrant and on AWS (makes sure no errors are reported)
-* Check that the following is present:
-  * AnonymousUser object in the database
-  * Guest account (disabled on AWS and enabled locally by default)
-* Create a Galaxy connector and a workflow engine, and import workflows from a Galaxy instance (Refinery test workflow, FastQC, ChIP-seq and RNA-seq)
-
 ## File Browser 2
 * Tool: FASTQC Quality Control (LIST)
     * Open tool panel and select FASTQC Quality Control
@@ -200,3 +193,8 @@ Info displays correctly
 ## Administrator
 
 * One tester with admin privs should confirm that new user registration works.
+* Provision an instance from scratch both locally using Vagrant and on AWS (makes sure no errors are reported)
+* Check that the following is present:
+  * AnonymousUser object in the database
+  * Guest account (disabled on AWS and enabled locally by default)
+* Create a Galaxy connector and a workflow engine, and import workflows from a Galaxy instance (Refinery test workflow, FastQC, ChIP-seq and RNA-seq)
