@@ -79,14 +79,14 @@
 * Files View/Browse
   1. Select/Deselect attribute filters
   2. Save a dataset selection group
-*  Files View/Analyze
-   1. Choose a single input workflow
-   2. Run an analysis with type name
-   3. Choose a paired input workflow 
+* Files View/Analyze
+   1. Choose the FastQC single input workflow
+   2. Run an analysis with `s5_p42_E2_45min.fastq.gz`
+   3. Choose a Paired Ends paired input workflow 
    4. Click new, type in a new name
-   5. Drag/Drop nodes into mapping area
-   6. Play with creating/deleting node pairs
-   7. Run an analysis
+   5. Drag/Drop `s5_p42_E2_45min.fastq.gz` to "forward" and `s5_p42_E2_45min.subsample.fastq` to "reverse"
+   6. Create one additional pair and then delete
+   7. Run an analysis on the remaining pair
    8. Delete File Mapping
 * Files View/Visualize
   1. Launch IGV
