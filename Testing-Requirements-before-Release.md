@@ -21,7 +21,7 @@
 #### Data Sets Panel
   * Check Links
     1. ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L98)) Collapse / expand preview
-    2. Upload dataset
+    2. Upload dataset (Just check that the upload form loads: more detailed tests below.)
     3. Dataset page (open File Browser)
   * Dataset search should return correct data set (validation for minimum length)
   * Shopping Cart, Filter, Sort Icons 
