@@ -10,7 +10,6 @@
 ### Navbar
 * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L36)) Login/Logout
 * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L61)) Home/Collaboration/Statistics/About links
-* Registration
 * User Name redirect to profile (should edit profile)
 * Global analysis popover
   * Hover over icon, tooltip should appear 
@@ -202,3 +201,7 @@ Info display correctly
     * Toggle tool input group "Input Details" and check pair content
     * Test out remove and remove all functionality
     * Open/Collapse Description panel, Tool Input Control panel
+
+## Administrator
+
+* One tester with admin privs should confirm that new user registration works.
