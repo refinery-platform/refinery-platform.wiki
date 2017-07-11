@@ -1,10 +1,10 @@
-##Why is this technique useful?
+## Why is this technique useful?
 
 - Some of the [ontology imports](https://github.com/refinery-platform/ontology-imports), when done manually, are memory hogs and require at least 8G to successfully import. This is troublesome on our EC2 instances since they are normally configured with 4G and upping this value just for the means of importing ontologies is a hassle. When we are importing from a pre-imported Neo4J database this issue does not arise.
 
 - Manually importing ontologies/annotations can take a very long time (hours). Using the pre-imported Neo4J DB is super speedy 🏃.
 
-##Steps to install:
+## Steps to install:
 
 1. Log into the EC2 instance.
 2. Download the Neo4J DB backup located in our `data.cloud.refinery-platform.org` S3 bucket: `wget http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/stem-cell-commons/neo4j/2015/graph.db.zip` to `/var/lib/neo4j/data/`.
@@ -25,7 +25,7 @@ There is an example here of how to achieve this with Neo4J:
 
 ---
 
-###Helpful commands (i.e. Cypher queries):
+### Helpful commands (i.e. Cypher queries):
 
 in the Neo4J interface there is an input field at the top where you can run some helpful Cypher queries:
 
