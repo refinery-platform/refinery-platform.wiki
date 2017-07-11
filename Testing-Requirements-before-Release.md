@@ -62,11 +62,6 @@
   * The Required fields (Title, Sample Identifier, Data File Column, Species Column) has default selection
   * Check form validation by removing a required field 
     * Hover over the download icon: Verify that references to remote files in the tabular file (hg19-metadata-s3.txt) are still the original url unless the `Import Now` box under `ADVANCED` is checked
-* Optional: Upload data files
-  * upload both smaller and larger than [`chunkSize`](https://github.com/parklab/refinery-platform/blob/2982a0ebd78db01bbb679647622fd601dda27173/refinery/ui/source/js/data-set-import/settings.js#L11)
-  * try uploading one by one mixing both smaller and larger files
-  * try uploading several at once mixing both smaller and larger files
-  * test canceling uploads
 * Verify that the `Check Availability of Datafiles` button is performing properly
 * Verify that navigating away from file upload tab will trigger alert (once meta data file has been selected)
 * Verify that if one uploads a subset of the files referenced in a Tabular file that:
