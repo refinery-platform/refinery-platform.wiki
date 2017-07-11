@@ -78,7 +78,8 @@
 ### Dataset View: Display Table
 * Files View/Browse
   1. Select/Deselect attribute filters
-  2. Save a dataset selection group
+  2. Reload page to see if the columns and facets are updated
+  3. Save a dataset selection group
 * Files View/Analyze
    1. Choose the FastQC single input workflow
    2. Run an analysis with `s5_p42_E2_45min.fastq.gz`
