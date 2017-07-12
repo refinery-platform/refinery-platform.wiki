@@ -165,7 +165,10 @@ Info displays correctly
 ### Tutorials
 * Make sure you can run through each of the tutorials from `Help ?` in the navbar
 
-## File Browser 2
+### Satori
+* Follow the manual testing steps for the Satori repository exploration code illustrated at [this link](https://github.com/refinery-platform/refinery-platform/wiki/SATORI-Test-Protocol).
+
+### File Browser 2
 * Tool: FASTQC Quality Control (LIST)
     * Open tool panel and select FASTQC Quality Control
     * Select multiple files to add
@@ -191,7 +194,7 @@ Info displays correctly
     * Test out remove and remove all functionality
     * Open/Collapse Description panel, Tool Input Control panel
 
-## Administrator
+### Administrator
 
 * One tester with admin privs should confirm that new user registration works.
 * Provision an instance from scratch both locally using Vagrant and on AWS (makes sure no errors are reported)
