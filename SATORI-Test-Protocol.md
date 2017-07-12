@@ -52,9 +52,9 @@ _Note: All interaction with the two visualizations should work for the data cart
 
 ## Coordination between Node-Link Diagram, Treemap, and Data Sets
 
-> Always start fresh a exploration as your previous actions might result in a different starting view.
+> Always start a fresh exploration as your previous actions might result in a different starting view.
 
-1. **Open exploration view by clicking on _Start Exploration_.**
+1. **Open exploration view by clicking on _Explore_.**
 
    Should load exploration page with a non-empty node-link diagram on the top and a treemap on the bottom
 
@@ -64,11 +64,11 @@ _Note: All interaction with the two visualizations should work for the data cart
 
 3. **Hover over the highlighted rectangle in the treemap from the previous step.**
 
-   Many data sets on the left should show a black border at the left. The rectangle itself should feature a black border. Finally, the node on the top in the node-link diagram previously hovered should have a with a black outline and child nodes to the right should also be highlighted.
+   Many data sets on the left should show a black left edge. The rectangle itself should feature a black border. Finally, the node in the node-link diagram (which we visited in the last step) should have a with a black outline, and child nodes to the right should also be outlined.
 
 4. **Click on the rectangle once.**
 
-   In addition to the description above everything should be highlighted in orange. Also, the clicked rectangle should display a subtle _lock_ icon
+   In addition to the description above everything should be highlighted in orange. Also, the clicked rectangle should display a subtle _lock_ icon.
 
 5. **Move mouse cursor elsewhere.**
 
