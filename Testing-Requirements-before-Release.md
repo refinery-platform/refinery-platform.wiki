@@ -61,7 +61,6 @@
 * Configure Metadata Import displays properly
   * The Required fields (Title, Sample Identifier, Data File Column, Species Column) has default selection
   * Check form validation by removing a required field 
-    * Hover over the download icon: Verify that references to remote files in the tabular file (hg19-metadata-s3.txt) are still the original url unless the `Import Now` box under `ADVANCED` is checked
 * Verify that the `Check Availability of Datafiles` button is performing properly
 * Verify that navigating away from file upload tab will trigger alert (once meta data file has been selected)
 * Verify that if one uploads a subset of the files referenced in a Tabular file that:
@@ -69,6 +68,7 @@
     * b: The rest of the files whose data files weren't manually uploaded have lightning bolts next to them (which indicates their non-imported status)
 * After upload, verify the automatic redirect to file browser
 * After redirect to file browser, verify that uploaded data sets are shown properly on the Dashboard
+* Hover over the download icons for the uploaded files: Verify that references to remote files from the tabular file still point to the original url unless the `Import Now` box under `ADVANCED` was checked during import (If `Import Now` was checked before the DataSet upload, the download icons should point to files local to the test instance).
 
 #### ISA-Tab Metadata tab
 * Successfully upload an ISA archive file (use one from http://stemcellcommons.org/search/all-experiments)
