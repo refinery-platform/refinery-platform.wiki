@@ -20,7 +20,7 @@ This protocol might not be 100% complete but it covers all of the important feat
 
 3. **Click on the title.**
 
-   Preview should open and contain the _Summary_, 2 _References_, and the _Protocol_ with 13 steps (although step 13 is empty)
+   Preview should open and contain the _summary_, 1 _reference_, and the _protocol_ with 13 steps (although step 13 is empty)
 
 ## Data Cart
 
