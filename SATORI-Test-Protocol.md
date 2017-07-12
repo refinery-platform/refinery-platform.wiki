@@ -4,6 +4,8 @@ This protocol might not be 100% complete but it covers all of the important feat
 
 1. Demo instance with the Stem Cell Commons data sets and related ontologies
 
+   Exp.: http://satori.cloud.refinery-platform.org
+
 # Steps
 
 ## Search & Preview
