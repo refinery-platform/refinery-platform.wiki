@@ -85,14 +85,14 @@
   3. Save a dataset selection group
 * Files View/Analyze
 > **NOTE:** The files referenced in this section are referenced within this dataset: [hg19-metadata-s3.txt](https://github.com/refinery-platform/refinery-platform/files/1148735/hg19-metadata-s3.txt) Please import this, or ensure this has already been imported before continuing. 
-   1. Choose the FastQC single input workflow
-   2. Run an analysis with `s5_p42_E2_45min.fastq.gz`
-   3. Choose a Paired Ends paired input workflow 
-   4. Click new, type in a new name
-   5. Drag/Drop `s5_p42_E2_45min.fastq.gz` to "forward" and `s5_p42_E2_45min.subsample.fastq` to "reverse"
-   6. Create one additional pair and then delete
-   7. Run an analysis on the remaining pair
-   8. Delete File Mapping
+  1. Choose the FastQC single input workflow
+  2. Run an analysis with `s5_p42_E2_45min.fastq.gz`
+  3. Choose a Paired Ends paired input workflow 
+  4. Click new, type in a new name
+  5. Drag/Drop `s5_p42_E2_45min.fastq.gz` to "forward" and `s5_p42_E2_45min.subsample.fastq` to "reverse"
+  6. Create one additional pair and then delete
+  7. Run an analysis on the remaining pair
+  8. Delete File Mapping
 * Files View/Visualize
   1. Launch IGV
 * Attributes
