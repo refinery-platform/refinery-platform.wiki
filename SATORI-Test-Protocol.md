@@ -114,7 +114,7 @@ _Note: All interaction with the two visualizations should work for the data cart
 
    Graph should be scaled back to what it was before step 6. The topbar of the node-link diagram should flip and column-specific buttons should appear.
 
-8. **Click on a PRC or RCL button.**
+8. **Click on a PRC or RCL button.** (First click the down arrow menu in the top right of Node-Link diagram)
 
    The button should expand to _Precision_ and _Recall_ respectively on mouse over. The click should only sort the nodes of that column.
 
