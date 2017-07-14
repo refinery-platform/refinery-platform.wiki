@@ -157,7 +157,7 @@ Make sure email notifications go out when running on AWS
 Info displays correctly
 
 ### IGV
-* Make sure that web-based IGV is functioning properly (stand-alone IGV is currently (2016-11-14) broken and will be going away soon)
+* Make sure that web-based IGV is functioning properly 
 * Make sure `.bam` files that have been imported into Refinery can be visualized in IGV at the most zoomed-in level.
 (RNA-Seq Analyses create a `1_tophat_accepted_hits.bam` file. Navigate to a DataSet with one of those Analyses run upon it and launch IGV with one or more of those bam files as you current selection) 
 * Examples of the filetypes supported by IGV.js are available at http://data.cloud.refinery-platform.org/?prefix=data/igv-sample/. They are: seg, gff, wig, bed, bedgraph, and vcf. 
