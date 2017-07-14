@@ -95,9 +95,11 @@
   7. Run an analysis on the remaining pair
   8. Delete File Mapping
 * Files View/Visualize
-  1. Launch IGV
+  1. Load these files into a new dataset:  	https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/igv-sample/ucsc-sample.bed 
+  2. Launch IGV
 * Attributes
   1. Select/Deselect different attributes to show
+  2. (Changes to table will not take effect without page reload)
 * Analyses
   1. Ensure new analyses are showing up for datasets and refreshing (30secs)
   2. Cancel an analysis (Ensure it responds and page refreshes)
