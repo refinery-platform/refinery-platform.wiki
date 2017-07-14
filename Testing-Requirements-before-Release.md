@@ -83,8 +83,9 @@
   1. Select/Deselect attribute filters
   2. Reload page to see if the columns and facets are updated
   3. Save a dataset selection group
-* Files View/Analyze
-> **NOTE:** The files referenced in this section are referenced within this dataset: [hg19-metadata-s3.txt](https://github.com/refinery-platform/refinery-platform/files/1148735/hg19-metadata-s3.txt) Please import this, or ensure this has already been imported before continuing. 
+
+> **NOTE:** The files referenced in the next section are referenced within this dataset: [hg19-metadata-s3.txt](https://github.com/refinery-platform/refinery-platform/files/1148735/hg19-metadata-s3.txt) Please import this, or ensure this has already been imported before continuing.
+* Files View/Analyze 
   1. Choose the FastQC single input workflow
   2. Run an analysis with `s5_p42_E2_45min.fastq.gz`
   3. Choose a Paired Ends paired input workflow 
