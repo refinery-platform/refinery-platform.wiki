@@ -64,7 +64,7 @@ _Note: All interaction with the two visualizations should work for the data cart
 
 3. **Hover over the highlighted rectangle in the treemap from the previous step.**
 
-   Many data sets on the left should show a black left edge. The rectangle itself should feature a black border. Finally, the node in the node-link diagram (which we visited in the last step) should have a with a black outline, and child nodes to the right should also be outlined.
+   Many data sets on the left should show a black left edge. The rectangle itself should feature a black border. Finally, the node in the node-link diagram (which we visited in the last step) should have a black outline, and child nodes to the right should also be outlined.
 
 4. **Click on the rectangle once.**
 
