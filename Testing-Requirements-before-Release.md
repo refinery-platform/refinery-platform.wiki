@@ -118,8 +118,7 @@
 * Files View/Analyze
   1. Run an analysis with type name
 * Files View/Visualize
-  1. Launch IGV, Data Set 15416: Pseudo-temporal ordering of individual cells reveals regulators of differentiation
-
+  1. Launch Web-Based IGV
 ### Dataset View: Display Provenance
 * Files View/Browse
   1. Zoom in/out on graph
