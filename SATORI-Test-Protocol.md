@@ -134,7 +134,7 @@ _Note: All interaction with the two visualizations should work for the data cart
 
     The node context menu should stick to the node.
 
-13. **Click on _Lick_ in the node context menu.**
+13. **Click on _Lock_ in the node context menu.**
 
     The node and its ascendents and descendants should turn orange.
 
