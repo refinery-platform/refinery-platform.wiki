@@ -41,7 +41,7 @@ If you want to expose different tool parameters to be configurable by Refinery-P
 Similarly, specified output_files must also must match the [**exact output name specified in the tool's xml file**](https://github.com/refinery-platform/galaxy-tools/blob/develop/refinery_test/refinery_test_1-1.xml#L18-L20). 
 
 ## Visualization Tool Annotations: 
- * TBD
+ * See [here](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/tool_manager/test_data/visualizations/higlass.json) for an example of a properly annotated Visualization tool. For now these annotations should be placed in `*.json` files and placed underneath the directory pointed to by the [VISUALIZATION_ANNOTATION_BASE_PATH](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/config/settings/base.py#L629) setting
  
 ---
 
