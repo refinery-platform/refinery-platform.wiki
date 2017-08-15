@@ -76,7 +76,7 @@ SubSchemas are smaller reusable schemas that can be referenced within a Schema o
 
 ### `filetype` (object)
 * `name` (string, required)
-    * This `name` field must be a valid Refinery Filetype. A subset of these `Filetypes` can be found [**here**](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/file_store/migrations/0002_filetypes_and_fileextensions.py#L9-L130).
+    * This `name` field must be a valid Refinery Filetype. A subset of these `Filetypes` can be found [**here**](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/file_store/migrations/0003_filetypes_and_fileextensions.py#L17).
 Otherwise, running the `generate_tool_definitions` management command with an improperly set `filetype` in your annotations, a message with all currently available `Filetypes` will be displayed.
 
 ### `file_relationship` (object)
