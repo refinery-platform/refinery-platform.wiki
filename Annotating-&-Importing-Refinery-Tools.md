@@ -154,34 +154,11 @@ Otherwise, running the `generate_tool_definitions` management command with an im
 ---
 
 # Examples:
-## Valid Tool annotations:
+## Valid Galaxy Workflow Annotations:
 #### Tool Annotation: Flat list of files
 ```json
 {
   "description": "This workflow does really cool things",
-  "parameters": [
-    {
-      "name": "String Param",
-      "description": "String Param description",
-      "value_type": "STRING",
-      "default_value": "Coffee is great",
-      "galaxy_workflow_step": 1
-    },
-    {
-      "name": "Boolean Param",
-      "description": "Boolean Param description",
-      "value_type": "BOOLEAN",
-      "default_value": true,
-      "galaxy_workflow_step": 2
-    }
-  ],
-  "output_files": [
-    {
-      "filetype": {"name": "FASTQ"},
-      "name": "Output File",
-      "description": "Output File Description"
-    }
-  ],
   "file_relationship": {
     "file_relationship": {},
     "value_type": "LIST",
@@ -202,36 +179,6 @@ Otherwise, running the `generate_tool_definitions` management command with an im
 ```json
 {
     "description": "This is a more complex annotation",
-    "parameters": [
-       {
-        "name": "Integer Param",
-        "description": "Integer Param description",
-        "value_type": "INTEGER",
-        "default_value": 10,
-        "galaxy_workflow_step": 1
-      },
-      {
-        "name": "Attribute Param",
-        "description": "Attribute Param description",
-        "value_type": "ATTRIBUTE",
-        "default_value": "Species",
-        "galaxy_workflow_step": 4
-      },
-      {
-        "name": "File Param",
-        "description": "File Param description",
-        "value_type": "FILE",
-        "default_value": "/media/file_store/file.cool",
-        "galaxy_workflow_step": 5
-      }
-    ],
-    "output_files": [
-      {
-        "filetype": {"name": "FASTQ"},
-        "name": "Output File",
-        "description": "Output File Description"
-      }
-    ],
     "file_relationship": {
       "value_type": "LIST",
       "name": "List of Lists",
