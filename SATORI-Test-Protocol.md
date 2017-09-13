@@ -170,9 +170,9 @@ _Note: All interaction with the two visualizations should work for the data cart
 
 > Always start fresh a exploration as your previous actions might result in a different starting view.
 
-1. **Click on _Depth_. Then click on arrow keys _up_ on your keyboard.**
+1. **Click on _Depth_. Then hit the _up arrow key_ on your keyboard.**
 
-   Treemap should show nodes at level 2. Node-link diagram should now show a light dray background behind the second column of nodes.
+   Treemap should show nodes at level 2. Node-link diagram should now show a light gray background behind the second column of nodes.
 
 2. **Click on arrow key _down_. Double click on a node with an outline.**
 
