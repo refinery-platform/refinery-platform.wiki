@@ -36,7 +36,7 @@ This protocol might not be 100% complete but it covers all of the important feat
 
    The data cart should open with a list of data sets looking exactly like the list below and it should contain the previously added data set.
 
-4. **Click twice on a data set from the data set list below that is not yet in the data cart.**
+4. **Click twice on the star of a data set in the data set list that is not yet in the data cart.**
 
    The new data set should pop (first click) and disappear (second click) in the data cart.
 
