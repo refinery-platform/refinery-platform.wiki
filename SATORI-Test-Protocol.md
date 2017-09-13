@@ -36,7 +36,7 @@ This protocol might not be 100% complete but it covers all of the important feat
 
    The data cart should open with a list of data sets looking exactly like the list below and it should contain the previously added data set.
 
-4. **Click twice on the star of a data set in the data set list that is not yet in the data cart.**
+4. **Click twice on the _star_ of a data set that is not yet in the data cart.**
 
    The new data set should pop (first click) and disappear (second click) in the data cart.
 
@@ -46,7 +46,7 @@ This protocol might not be 100% complete but it covers all of the important feat
 
 6. **Click on the _star_ icon right below the search input.**
 
-   Add data set's _star_ icons should turn yellow. The clicked _star_ icon should also turn yellow. The data cart icon should now indicate the same number of data sets as currently being listed.
+   All data sets' _star_ icons should turn yellow. The clicked _star_ icon should also turn yellow. The data cart icon should now indicate the same number of data sets as currently being listed.
 
 _Note: All interaction with the two visualizations should work for the data cart items too. For brevity they are not described for data cart items again._
 
