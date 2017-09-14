@@ -88,7 +88,12 @@ On the dashboard, click on the "Files" button.
 * Hover over the download icons for the uploaded files: Verify that references to remote files from the tabular file still point to the original url unless the `Import Now` box under `ADVANCED` was checked during import (If `Import Now` was checked before the DataSet upload, the download icons should point to files local to the test instance).
 
 #### ISA-Tab Metadata tab
-* Successfully upload an ISA archive file (use one from http://stemcellcommons.org/search/all-experiments)
+Upload an ISA archive file referencing data files by URL ([examples](http://stemcellcommons.org/search/all-experiments))
+* After upload, verify the automatic redirect to file browser
+* After redirect to file browser, verify that uploaded data sets are shown properly on the Dashboard
+
+Upload an ISA archive file referencing data files directly ([example](https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/sample-data/isa-tabs/rfc-test-local.zip))
+* Upload corresponding data files ([rfc94.txt](https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/sample-data/isa-tabs/rfc94.txt), [rfc111.txt](https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/sample-data/isa-tabs/rfc111.txt), [rfc134.txt](https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/sample-data/isa-tabs/rfc134.txt))
 * After upload, verify the automatic redirect to file browser
 * After redirect to file browser, verify that uploaded data sets are shown properly on the Dashboard
 
