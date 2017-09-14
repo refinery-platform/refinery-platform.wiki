@@ -48,6 +48,21 @@
   * Check filters
   * Check workflow links
 
+### Cross-dataset file browser
+On the dashboard, click on the "Files" button.
+* Facets
+   * Search: Enter a string (like "dna") and with each keypress there matching terms should be displayed, bolded in the facet names.
+   * Sort: When a facet is folded down, you should be able to sort the values either numerically or alphabetically.
+   * Apply: Click on a checkbox and the facet should be applied, and the url should update
+   * Combining: Multiple values within a facet should be ORed. Distinct facets should be ANDed.
+* Download
+   * Without adding any filters, click on "Download as CSV": You should get a large CSV: Make sure a URL is the first column, and that the number of rows is not a round number. (We want to be sure results aren't truncated.)
+   * Add facet filter, download again, and make sure you have a smaller number of rows.
+* Grid
+   * Click on a header to sort, and click again to reverse sort.
+   * Click on the download icon and a download should begin.
+   * Click on the document icon and you should be taken to the dataset.
+
 ### Data set import
 #### Tabular Metadata tab is the default selection
 * Tabular file + custom data upload
