@@ -66,13 +66,10 @@ On the dashboard, click on the "List" button.
 ### Data set import
 #### Tabular Metadata tab is the default selection
 * Tabular file + custom data upload
-   * Sample Tabular file (pointing to remote files): http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/hg19-metadata-s3.txt
-   * Sample Tabular file (pointing to local files): http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/hg19-metadata-local.txt
-   * Sample Data Files (for hg19-metadata-local.txt): 
-      * http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s5_p42_E2_45min.fastq.gz
-      * http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s5_p42_E2_45min.subsample.fastq
-      * http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s7_EV_E2_45min.fastq.gz
-      * http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s7_EV_E2_45min.subsample.fastq
+  * Sample Tabular file (pointing to remote files): [hg19-metadata-s3.txt](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/hg19-metadata-s3.txt)
+  * Sample Tabular file (pointing to local files): [hg19-metadata-local.txt](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/hg19-metadata-local.txt)
+  * Sample Data Files (for hg19-metadata-local.txt): [s5_p42_E2_45min.fastq.gz](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s5_p42_E2_45min.fastq.gz), [s5_p42_E2_45min.subsample.fastq](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s5_p42_E2_45min.subsample.fastq),
+ [s7_EV_E2_45min.fastq.gz](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s7_EV_E2_45min.fastq.gz), [s7_EV_E2_45min.subsample.fastq](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s7_EV_E2_45min.subsample.fastq)
 * Confirm that example tabular metadata file can be downloaded
 * Confirm table preview displays correctly after selecting a file
 * Configure Metadata Import displays properly
