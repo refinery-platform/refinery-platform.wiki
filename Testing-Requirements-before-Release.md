@@ -51,7 +51,7 @@
 ### Cross-dataset file browser
 On the dashboard, click on the "List" button.
 * Facets
-   * Search: Enter a string (like "dna") and with each keypress there matching terms should be displayed, bolded in the facet names.
+   * Search: Enter a string (like "dna") and with each keypress the matching terms should be displayed, bolded in the facet names.
    * Sort: When a facet is folded down, you should be able to sort the values either numerically or alphabetically.
    * Apply: Click on a checkbox and the facet should be applied, and the url should update
    * Combining: Multiple values within a facet should be ORed. Distinct facets should be ANDed.
