@@ -75,7 +75,7 @@ On the dashboard, click on the "List" button.
 * Configure Metadata Import displays properly
   * The Required fields (Title, Sample Identifier, Data File Column, Species Column) has default selection
   * Check form validation by removing a required field 
-* Verify that the `Check Availability of Datafiles` button is performing properly
+* Under `COMPLETE SUBMISSION`, change the selection for `Does the **Data File Column** refer to local files?` to **Yes**. Verify that the `Check Data Files` button is performing properly.
 * Verify that navigating away from file upload tab will trigger alert (once meta data file has been selected)
 * Verify that if one uploads a subset of the files referenced in a Tabular file that:
     * a: The subset of referenced files are automatically imported into Refinery
