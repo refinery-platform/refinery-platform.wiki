@@ -80,7 +80,7 @@ On the dashboard, click on the "List" button.
 * Verify that if one uploads a subset of the files referenced in a Tabular file that:
     * a: The subset of referenced files are automatically imported into Refinery
     * b: The rest of the files whose data files weren't manually uploaded have lightning bolts next to them (which indicates their non-imported status)
-* After upload, verify the automatic redirect to file browser
+* After submission, verify the automatic redirect to file browser
 * After redirect to file browser, verify that uploaded data sets are shown properly on the Dashboard
 * Hover over the download icons for the uploaded files: Verify that references to remote files from the tabular file still point to the original url unless the `Import Now` box under `ADVANCED` was checked during import (If `Import Now` was checked before the DataSet upload, the download icons should point to files local to the test instance).
 
