@@ -38,6 +38,10 @@ In order to allow Refinery-Platform users to configure Galaxy Workflows Tool's p
 
 To access the annotation field for a tool, click on the tool representation in the workflow editor. The annotation field is named “Annotation / Notes”.
 
+## Exposing Galaxy Workflow outputs to Refinery:
+- To retrieve the outputs of a Galaxy Workflow execution one will need to asterisk the outputs that they want returned to Refinery in the Galaxy workflow editor: 
+- Asterisking an output is fairly easy and will look something like this: ![asterisking](https://user-images.githubusercontent.com/5629547/30718785-16784992-9eef-11e7-8bd9-da2fe6ab17e5.gif)
+
 ## Visualization Tool Annotations: 
  * `Visualization ToolDefinitions` are meant to represent an arbitrary visualization tool that resides inside a docker container. See [here](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/tool_manager/test_data/visualizations/higlass.json) for an example of a properly annotated Visualization tool. For now these annotations should be placed in `*.json` files and placed underneath the directory pointed to by the [VISUALIZATION_ANNOTATION_BASE_PATH](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/config/settings/base.py#L629) setting
  
