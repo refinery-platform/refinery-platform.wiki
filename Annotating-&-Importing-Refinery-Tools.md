@@ -11,13 +11,13 @@ One of the main focuses while designing the Generic ToolDefinition model was bei
 * [**Annotating Tools:**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#annotating-tools)
     * [**Galaxy Workflows**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#galaxy-workflow-annotations)
         * [**Galaxy Workflow Steps**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#galaxy-workflow-step-annotations)
+        * [**Exposing Galaxy Workflow Outputs to Refinery**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#exposing-galaxy-workflow-outputs-to-refinery)
     * [**Visualization Tools**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#visualization-tool-annotations)
 * [**Schemas:**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#schemas)
     * [**Sub-Schemas**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#sub-schemas)
 * [**Annotation Examples:**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#examples)
     * [**Valid Tool Annotations**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#valid-tool-annotations)
     * [**Valid Galaxy Workflow Step Annotations**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#valid-galaxy-workflow-step-annotations)
-* [**Exposing Galaxy Workflow Outputs to Refinery**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#exposing-galaxy-workflow-outputs-to-refinery)
 * [**Importing Tools into Refinery**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#importing-tools-into-refinery)
 ---
 # Annotating Tools:
