@@ -22,7 +22,7 @@ One of the main focuses while designing the Generic ToolDefinition model was bei
 ---
 # Annotating Tools:
 > ### Note:
-> If you want to expose different tool parameters to be configurable by Refinery-Platform users, the parameters specified must match the [**exact tool input name specified in the tool's xml file**](https://github.com/refinery-platform/galaxy-tools/blob/develop/refinery_test/refinery_test_1-1.xml#L8-L16). 
+> If you want to expose different tool parameters to be configurable by Refinery-Platform users, the parameters specified must match the [**exact parameter name specified in the tool's xml file**](https://github.com/refinery-platform/galaxy-tools/blob/develop/refinery_test/refinery_test_1-1.xml#L8-L16). 
 
 ## Galaxy Workflow Annotations:
 The Galaxy Workflow Annotation is a JSON data structure which must adhere to the following [**schema**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#tooldefinition):
