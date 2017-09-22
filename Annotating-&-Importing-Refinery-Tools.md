@@ -225,16 +225,17 @@ Otherwise, running the `generate_tool_definitions` management command with an im
 		}
 	]
 }
+```
 
 ---
+
 # Importing Tools into Refinery:
 
 Once you believe you have properly annotated your Tools, it is now time to transform these annotations into `ToolDefinition` objects.
 
 This is done by running the `generate_tool_definitions` Django management command:
-```
-$ ./manage.py generate_tool_definitions
-```
+
+`$ ./manage.py generate_tool_definitions`
 
 > ## Note:
 > Considering the freedom we are giving end-users by allowing them to annotate their Tools, we use JSON schemas to validate all incoming annotation data.
