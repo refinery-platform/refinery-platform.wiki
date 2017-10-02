@@ -40,6 +40,7 @@ This page describes how to create a release/hotfix for the Refinery Platform and
 1. Delete the test stack along with its EBS and RDS snapshots (including automatic backups if any)
 1. Delete production stack snapshots that were used to create the test stack
 1. Close corresponding Release Milestone if it hasn't already been closed.
+1. Alert team member responsible for updating the production site of any one-offs i.e. A need to update the Solr index etc.
 
 ## Steps for creating a hotfix release
 1. [Create a hotfix branch](http://nvie.com/posts/a-successful-git-branching-model/#creating-the-hotfix-branch), for example:
