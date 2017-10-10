@@ -1,6 +1,10 @@
 ### Acceptance testing tools
 
-Acceptance tests are to be written [here](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/selenium_tests.py) and should extend the `RefinerySeleniumTestBase` class defined there.
+Acceptance tests specific to Refinery UI code are to be written [here](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/selenium_tests.py) and should extend the `RefinerySeleniumTestBase` class defined there.
+
+If selenium-based tests are to be written for any other reason than testing Refinery UI code they should exist in a file within their respective Django app called: `selenium_tests.py`
+
+> Note: As of merging: [#2217](https://github.com/refinery-platform/refinery-platform/pull/2217) only `tool_manager/selenium_tests.py` & `selenium_testing/selenium_tests.py` are run through our Continuous Integration. You will need to edit `.travis.yml` to have your tests be run. PR [#2217](https://github.com/refinery-platform/refinery-platform/pull/2217) has good examples of how to do so.
 
 We are using [pytest-selenium](https://github.com/pytest-dev/pytest-selenium) to run [Selenium](http://docs.seleniumhq.org/). 
 
