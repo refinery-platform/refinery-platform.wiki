@@ -36,7 +36,7 @@
 * [Security](Security)
 
 **[Testing](Testing)**
-* [Acceptance testing](Acceptance-(Selenium)-testing)
+* [Acceptance (Selenium) testing](Acceptance-(Selenium)-testing)
 * [Server-side testing](Server-side-testing)
 * [Client-side testing](Client-side-testing)
    * [SATORI Test Protocol](SATORI-Test-Protocol)
