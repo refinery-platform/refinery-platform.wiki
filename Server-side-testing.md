@@ -3,7 +3,7 @@ For quick and nearly immediate feedback during development we have deemed the be
 
 This can be done by:
 ```bash
-coverage run manage.py test <app_name>
+./manage.py test <app_name>
 ```
 This way, even if changes from the current app you are working break tests within another app, the test failures will still be caught by Continuous Integration since all of our test are run upon every push.
 
