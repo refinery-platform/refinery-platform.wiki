@@ -1,6 +1,6 @@
 ### Acceptance testing tools
 
-Acceptance tests are to be written [here](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py) and should extend the `SeleniumTestBase` class defined there.
+Acceptance tests are to be written [here](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/selenium_tests.py) and should extend the `RefinerySeleniumTestBase` class defined there.
 
 We are using [pytest-selenium](https://github.com/pytest-dev/pytest-selenium) to run [Selenium](http://docs.seleniumhq.org/). 
 
