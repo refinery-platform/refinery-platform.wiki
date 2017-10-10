@@ -23,12 +23,12 @@ coverage run manage.py test file_store/tests.py:FileStoreModuleTest.test_file_pa
 
 ## Running Selenium tests
 ``` bash
-coverage run manage.py --pattern="selenium_tests.py" 
+coverage run manage.py test --pattern="selenium_tests.py" 
 ```
 
 ## Running all tests (Selenium & Unit)
 ``` bash
-coverage run manage.py --pattern="*tests.py" 
+coverage run manage.py test --pattern="*tests.py" 
 ```
 
 ## Testing infrastructure code
