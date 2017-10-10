@@ -1,5 +1,4 @@
 ## Running unit tests
-With the introduction of the Selenium-based [acceptance testing](https://github.com/refinery-platform/refinery-platform/wiki/Acceptance-testing), running the entire test suite locally can be **slow**. 
 For quick and nearly immediate feedback during development we have deemed the best practice for running tests to be: consistently running the tests specific to the Django app you are currently working in.
 
 This can be done by:
@@ -20,6 +19,16 @@ coverage run manage.py test file_store/tests.py:FileStoreModuleTest
 
 # Run a single Unit test
 coverage run manage.py test file_store/tests.py:FileStoreModuleTest.test_file_path_parens
+```
+
+## Running Selenium tests
+``` bash
+coverage run manage.py --pattern="selenium_tests.py" 
+```
+
+## Running all tests (Selenium & Unit)
+``` bash
+coverage run manage.py --pattern="*tests.py" 
 ```
 
 ## Testing infrastructure code
