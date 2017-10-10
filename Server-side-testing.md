@@ -12,23 +12,23 @@ Other options to run unit tests are:
 workon refinery-platform
 
 # Run all Unit tests
-coverage run manage.py test 
+./manage.py test 
 
 # Run an entire test case's Unit tests
-coverage run manage.py test file_store/tests.py:FileStoreModuleTest
+./manage.py test file_store/tests.py:FileStoreModuleTest
 
 # Run a single Unit test
-coverage run manage.py test file_store/tests.py:FileStoreModuleTest.test_file_path_parens
+./manage.py test file_store/tests.py:FileStoreModuleTest.test_file_path_parens
 ```
 
 ## Running Selenium tests
 ``` bash
-coverage run manage.py test --pattern="selenium_tests.py" 
+./manage.py test --pattern="selenium_tests.py" 
 ```
 
 ## Running all tests (Selenium & Unit)
 ``` bash
-coverage run manage.py test --pattern="*tests.py" 
+./manage.py test --pattern="*tests.py" 
 ```
 
 ## Testing infrastructure code
