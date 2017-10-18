@@ -1,4 +1,4 @@
-### Acceptance testing tools
+### Acceptance Tests: Selenium
 
 Acceptance tests specific to Refinery UI code are to be written [here](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/selenium_tests.py) and should extend the `RefinerySeleniumTestBase` class defined there.
 
@@ -17,3 +17,12 @@ Older links:
 * [SeleniumBase](https://github.com/seleniumbase/SeleniumBase) - an open-source Python framework for jump-starting your browser automation and testing goals
 * [Ghost Inspector](https://ghostinspector.com/) - automated UI testing made easy (100 tests per month free; more tests per month if you sign up for https://www.runscope.com/ghostinspector ?)
 * [UI Testing with Ghost Inspector](http://www.slideshare.net/harvardwww/ui-testing-with-ghost-inspector)
+
+### Integration Tests: Cypress
+
+Cypress is a newer alternative to Selenium. It is integrated with a desktop client which makes tests easier to write and to debug. The downside is that these tests run outside python, so it is impossible to mock individual method calls: Instead you need to mock the entire API request and response. To install the client and run tests locally:
+```
+$ cd refinery/ui
+$ npm install cypress --save-dev
+$ ./node_modules/.bin/cypress open --config baseUrl=http://192.168.50.50:8000
+```
