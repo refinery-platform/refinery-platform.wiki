@@ -44,7 +44,7 @@ To access the annotation field for a tool, click on the tool representation in t
 - Asterisking an output is fairly easy and will look something like this: ![asterisking](https://user-images.githubusercontent.com/5629547/30718785-16784992-9eef-11e7-8bd9-da2fe6ab17e5.gif)
 
 ## Visualization Tool Annotations: 
- * `Visualization ToolDefinitions` are meant to represent an arbitrary visualization tool that resides inside a docker container. See [here](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/tool_manager/test_data/visualizations/higlass.json) for an example of a properly annotated Visualization tool. For now these annotations should be placed in `*.json` files and placed underneath the directory pointed to by the [VISUALIZATION_ANNOTATION_BASE_PATH](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/config/settings/base.py#L652) setting
+ * `Visualization ToolDefinitions` are meant to represent an arbitrary visualization tool that resides inside a docker container. See [here](https://github.com/refinery-platform/visualization-tools/tool-annotations) for examples of properly annotated Visualization tools. For now these annotations should be placed in `*.json` files and placed underneath the directory pointed to by the [VISUALIZATION_ANNOTATION_BASE_PATH](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/config/settings/base.py#L652) setting
  
 ---
 
