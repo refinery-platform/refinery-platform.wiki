@@ -205,8 +205,7 @@ Otherwise, running the `generate_tool_definitions` management command with an im
   }
 ```
 
-## Valid Galaxy Workflow Step annotations:
-#### Parameters only:
+## Valid Galaxy Workflow Step annotation:
 ```json
 {
 	"parameters": [
