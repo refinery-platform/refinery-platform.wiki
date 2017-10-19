@@ -21,9 +21,6 @@ One of the main focuses while designing the Generic `ToolDefinition` model was b
 * [**Importing Tools into Refinery**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#importing-tools-into-refinery)
 ---
 # Annotating Tools:
-> ### Note:
-> If you want to expose different tool parameters to be configurable by Refinery-Platform users, the parameters specified must match the [**exact parameter name specified in the tool's xml file**](https://github.com/refinery-platform/galaxy-tools/blob/develop/refinery_test/refinery_test_1-1.xml#L8-L16). 
-
 ## Galaxy Workflow Annotations:
 The Galaxy Workflow Annotation is a JSON data structure which must adhere to the following [**schema**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#tooldefinition):
 
@@ -33,6 +30,8 @@ For Refinery to recognize a Galaxy workflow as a Refinery ToolDefinition of the 
 > The annotation fields in the Galaxy workflow editor behave slightly differently for workflow-level and tool-level annotations. In order to confirm changes to a workflow-level annotation, move the cursor to the end of the input field and hit the Return key. This is not required in tool-level annotation fields. **Be sure to save the workflow after editing an annotation field.**
 
 ## Galaxy Workflow Step Annotations:
+> ### Note:
+> If you want to expose different tool parameters to be configurable by Refinery-Platform users, the parameters specified must match the [**exact parameter name specified in the tool's xml file**](https://github.com/refinery-platform/galaxy-tools/blob/develop/refinery_test/refinery_test_1-1.xml#L8-L16). 
 The Galaxy Workflow Step Annotation is a JSON data structure which must adhere to the following [**schema**](https://github.com/refinery-platform/refinery-platform/wiki/Annotating-&-Importing-Refinery-Tools#workflowstep):
 
 In order to allow Refinery-Platform users to configure Galaxy Workflows Tool's parameters at tool runtime said tool has to be annotated properly. 
