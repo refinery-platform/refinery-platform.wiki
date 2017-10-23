@@ -86,13 +86,13 @@ from .models import WaffleCone
 * [Why Import Structuring is Important!](https://github.com/parklab/refinery-platform/issues/771)
 
 * Naming rules:
- * Class names: `CamelCase`, and capitalize acronyms: `HTTPWriter`, not `HttpWriter`.
- * Variable names: `lower_with_underscores`.
- * Method and function names: `lower_with_underscores`.
- * Modules: `lower_with_underscores.py`. (But, prefer names that don't need underscores!)
- * Constants: `UPPER_WITH_UNDERSCORES`.
- * Precompiled regular expressions: `name_re`.
-* Don't be afraid to [pick a slightly longer name](https://github.com/amontalenti/elements-of-python-style#readability-counts) because it's more descriptive. No one wins any points for shortening "response" to "rsp".
+  * Class names: `CamelCase`, and capitalize acronyms: `HTTPWriter`, not `HttpWriter`.
+  * Variable names: `lower_with_underscores`.
+  * Method and function names: `lower_with_underscores`.
+  * Modules: `lower_with_underscores.py`. (But, prefer names that don't need underscores!)
+  * Constants: `UPPER_WITH_UNDERSCORES`.
+  * Precompiled regular expressions: `name_re`.
+  * Don't be afraid to [pick a slightly longer name](https://github.com/amontalenti/elements-of-python-style#readability-counts) because it's more descriptive. No one wins any points for shortening "response" to "rsp".
 
 * Avoid using `print`. Use the `logging` module and in [Django management commands](https://docs.djangoproject.com/en/1.7/howto/custom-management-commands/) `self.stdout` and `self.stderr`.
 * [Formatting strings](https://docs.python.org/2/library/stdtypes.html#str.format):
