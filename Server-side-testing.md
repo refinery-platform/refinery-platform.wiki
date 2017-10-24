@@ -11,7 +11,7 @@ Other options to run unit tests are:
 ```bash
 workon refinery-platform
 
-# Run all Unit tests
+# Run all tests
 ./manage.py test 
 
 # Run an entire test case's Unit tests
@@ -19,16 +19,6 @@ workon refinery-platform
 
 # Run a single Unit test
 ./manage.py test file_store/tests.py:FileStoreModuleTest.test_file_path_parens
-```
-
-## Running Selenium tests
-``` bash
-./manage.py test --pattern="selenium_tests.py" 
-```
-
-## Running all tests (Selenium & Unit)
-``` bash
-./manage.py test --pattern="*tests.py" 
 ```
 
 ## Testing infrastructure code
