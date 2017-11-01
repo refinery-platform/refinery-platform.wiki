@@ -10,8 +10,9 @@
   1. [Are all services running?](#are-all-services-running)
   2. [Supervisorctl can't connect](#supervisorctl-cant-connect)
   3. [Supervisor fails starting and stoping any service](#supervisor-fails-starting-and-stoping-any-service)
-  3. [PostgreSQL server crash](#postgresql-server-crash)
-  4. [Re-associate a lost VM with Vagrant](#re-associate-a-lost-vm-with-vagrant)
+  4. [PostgreSQL server crash](#postgresql-server-crash)
+  5. [Re-associate a lost VM with Vagrant](#re-associate-a-lost-vm-with-vagrant)
+  6. [VirtualBox can't mount shared folders](#remount-shared-folders)
 
 ---
 
@@ -200,3 +201,23 @@ Install VirtualBox Guest Additions and run the following inside the VM:
 ```bash
 sudo /usr/sbin/VBoxService --timesync-set-start
 ```
+
+### Remount shared folders
+Sometimes we've seen Vagrant report that it can't mount VirtualBox Shared Folders.
+```
+Vagrant was unable to mount VirtualBox shared folders. This is usually
+because the filesystem "vboxsf" is not available. This filesystem is
+made available via the VirtualBox Guest Additions and kernel module.
+Please verify that these guest additions are properly installed in the
+guest. This is not a bug in Vagrant and is usually caused by a faulty
+Vagrant box. For context, the command attemped was:
+
+set -e
+mount -t vboxsf -o uid=`id -u vagrant`,gid=`getent group vagrant | cut -d: -f3` vagrant /vagrant
+mount -t vboxsf -o uid=`id -u vagrant`,gid=`id -g vagrant` vagrant /vagrant
+
+The error output from the command was:
+
+: No such device
+```
+- Solution: run this in your VM and reload: `sudo ln -sf /opt/VBoxGuestAdditions-5.1.20/lib/VBoxGuestAdditions/mount.vboxsf /sbin/mount.vboxsf`
