@@ -221,3 +221,4 @@ The error output from the command was:
 : No such device
 ```
 - Solution: run this in your VM and reload: `sudo ln -sf /opt/VBoxGuestAdditions-5.1.20/lib/VBoxGuestAdditions/mount.vboxsf /sbin/mount.vboxsf`
+> Note: You may have a different version of `VBoxGuestAdditions` if you are viewing this in the future. please adjust the prior command accordingly
