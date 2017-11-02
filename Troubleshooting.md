@@ -13,7 +13,7 @@
   4. [PostgreSQL server crash](#postgresql-server-crash)
   5. [Re-associate a lost VM with Vagrant](#re-associate-a-lost-vm-with-vagrant)
   6. [VirtualBox can't mount shared folders](#remount-shared-folders)
-
+  7. [Can't Generate ToolDefinitions](#generate-tooldefinitions)
 ---
 
 # General
@@ -222,3 +222,9 @@ The error output from the command was:
 ```
 - Solution: run this in your VM and reload: `sudo ln -sf /opt/VBoxGuestAdditions-5.1.20/lib/VBoxGuestAdditions/mount.vboxsf /sbin/mount.vboxsf`
 > Note: You may have a different version of `VBoxGuestAdditions` if you are viewing this in the future. please adjust the prior command accordingly
+
+### Generate ToolDefinitions
+If you run into an error like: "There is a known error when trying to import a Galaxy Workflow from a file that utilizes asterisked `workflow_outputs`" you can resolve it by performing the following steps In your Galaxy Workflow Editior:
+- Unselect any asterisked Workflow outputs, and save your Workflow
+- Reselect the same Workflow outputs, and save your workflow again
+- re-run `./manage.py generate_tool_definitions`
