@@ -31,7 +31,7 @@ pip install -U pip setuptools
 pip install -r /mnt/cm/requirements.txt
 sh /mnt/cm/run.sh --daemon --log-file=/var/log/cloudman/cloudman.log
 ```
-- Shut down the cluster (without terminating the master instance)
+- Shut down the cluster
 - Replace `cm.tar.gz` with https://cloudman.s3.amazonaws.com/cm16.tar.gz in the cluster bucket
 - Re-launch the cluster by follow instructions below
 
