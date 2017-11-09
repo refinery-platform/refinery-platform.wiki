@@ -1,3 +1,5 @@
+[Terraform Documentation](https://www.terraform.io/docs/index.html)
+
 Create S3 bucket to store Terraform infrastructure states (once per AWS account):
 ```shell
 $ aws s3 mb s3://<state-bucket-name> --region <state-bucket-region>
@@ -30,7 +32,7 @@ _make sure the output looks correct_
 ```shell
 $ terraform apply
 ```
-copy `identity_pool_id` to `config.yaml` then follow the instructions to create the main stack (until main stack is converted to Terraform)
+copy `identity_pool_id` to `config.yaml` then follow the [instructions to create the main stack](https://github.com/refinery-platform/refinery-platform/wiki/AWS-deployment) (until main stack is converted to Terraform)
 
 Switch to a different site infrastructure configuration:
 ```shell
@@ -47,7 +49,7 @@ _make sure the output looks correct_
 $ terraform destroy
 ```
 
-To avoid prevent_destroy error (a safeguard against deleting the data file stack): comment out `prevent_destroy = true` in `deployment/terraform/s3/modules/main.tf` for `aws_s3_bucket.media_files` resource. Alternatively, leave the stack running so you could simply re-use it later.
+To avoid prevent_destroy error (a safeguard against deleting the data file stack): comment out `prevent_destroy = true` in `deployment/terraform/s3/modules/main.tf` for `aws_s3_bucket.media_files` resource. Alternatively, leave the infrastructure running so you could simply re-use it later.
 
 Delete site infrastructure configuration:
 ```shell
