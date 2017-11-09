@@ -95,14 +95,13 @@ Upload an ISA archive file referencing data files directly ([example](https://s3
 * After redirect to file browser, verify that uploaded data sets are shown properly on the Dashboard
 
 ### Dataset View: Display Table
-* Files View/Browse
+* Files View
   1. Select/Deselect attribute filters
   2. Reload page to see if the columns and facets are updated
   3. Save a dataset selection group
 
 > **NOTE:** The files referenced in the next section are referenced within this dataset: [hg19-metadata-s3.txt](https://github.com/refinery-platform/refinery-platform/files/1148735/hg19-metadata-s3.txt) Please import this, or ensure this has already been imported before continuing.
 
-### File Browser 2
 * Tool: FASTQC Quality Control (LIST)
     * Open tool panel and select FASTQC Quality Control
     * Select multiple files to add
