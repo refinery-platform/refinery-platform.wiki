@@ -101,19 +101,34 @@ Upload an ISA archive file referencing data files directly ([example](https://s3
   3. Save a dataset selection group
 
 > **NOTE:** The files referenced in the next section are referenced within this dataset: [hg19-metadata-s3.txt](https://github.com/refinery-platform/refinery-platform/files/1148735/hg19-metadata-s3.txt) Please import this, or ensure this has already been imported before continuing.
-* Files View/Analyze 
-  1. Choose the FastQC single input workflow
-  2. Run an analysis with `s5_p42_E2_45min.fastq.gz`
-  3. Choose a Paired Ends paired input workflow 
-  4. Click new, type in a new name
-  5. Drag/Drop `s5_p42_E2_45min.fastq.gz` to "forward" and `s5_p42_E2_45min.subsample.fastq` to "reverse"
-  6. Create one additional pair and then delete
-  7. Run an analysis on the remaining pair
-  8. Delete File Mapping
-* Files View/Visualize
-  1. Load these files into a new dataset:  	https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/igv-sample/ucsc-sample.bed 
-  2. Launch IGV
-* Attributes
+
+### File Browser 2
+* Tool: FASTQC Quality Control (LIST)
+    * Open tool panel and select FASTQC Quality Control
+    * Select multiple files to add
+    * Hover over input groups column and check popover content
+    * Check tool input group display correct file names
+    * Open/Collapse Description panel, Tool Input Control panel
+
+* Tool: FASTQ Replicate Merging (LIST:LIST)
+    * Open tool panel and select FASTQ Replicate Merging
+    * Select multiple files to add
+    * Nav to a new group both through selection popover and tool input control
+    * Hover over input groups column and check popover content
+    * Check tool input group display correct file names
+    * Test out remove and remove all functionality
+    * Open/Collapse Description panel, Tool Input Control panel
+
+* Tool: MACS2 Chip-Seq Peak Calling (LIST:PAIR)
+    * Open tool panel and select MACS2 Chip-Seq Peak Calling
+    * Select multiple files to add
+    * Nav to a new group both through selection popover and tool input control
+    * Hover over input groups column and check popover content
+    * Toggle tool input group "Input Details" and check pair content
+    * Test out remove and remove all functionality
+    * Open/Collapse Description panel, Tool Input Control panel
+
+* Attributes Config (select wrench icon)
   1. Select/Deselect different attributes to show
   2. (Changes to table will not take effect without page reload)
 * Analyses
@@ -128,28 +143,16 @@ Upload an ISA archive file referencing data files directly ([example](https://s3
   1. Fields are populated correctly
   2. META DATA download link 
   3. Import shared ISA-Tab-based data set into user space
-* Sharing
-  1. Correct people are showing
-  2. Profile links 
+  4. Sharing: Correct owner is showing with profile link & groups with permission icons and link
  
-### Dataset View: Display Matrix
-* Files View/Browse
-  1. Select different rows and columns
-  2. Highlight different rows and columns by clicking on graph
-  3. Highlight different rows and columns by Attribute Filter
-* Files View/Analyze
-  1. Run an analysis with type name
-* Files View/Visualize
-  1. Launch Web-Based IGV
-### Dataset View: Display Provenance
+
+### Provenance Tab
 * Files View/Browse
   1. Zoom in/out on graph
   2. Drag view around
   3. Select/Deselect nodes
   4. Are the layer/analysis/analysis group/workflow buttons working?
   5. Attributes Filter
-* Does going to Files View/Analyze work?
-* Does going to Files Views/Visualize?
 
 ### Collaboration
 * In the "Groups" panel:
@@ -189,32 +192,6 @@ Info displays correctly
 
 ### Satori
 * Follow the manual testing steps for the Satori repository exploration code illustrated at [this link](https://github.com/refinery-platform/refinery-platform/wiki/SATORI-Test-Protocol).
-
-### File Browser 2
-* Tool: FASTQC Quality Control (LIST)
-    * Open tool panel and select FASTQC Quality Control
-    * Select multiple files to add
-    * Hover over input groups column and check popover content
-    * Check tool input group display correct file names
-    * Open/Collapse Description panel, Tool Input Control panel
-
-* Tool: FASTQ Replicate Merging (LIST:LIST)
-    * Open tool panel and select FASTQ Replicate Merging
-    * Select multiple files to add
-    * Nav to a new group both through selection popover and tool input control
-    * Hover over input groups column and check popover content
-    * Check tool input group display correct file names
-    * Test out remove and remove all functionality
-    * Open/Collapse Description panel, Tool Input Control panel
-
-* Tool: MACS2 Chip-Seq Peak Calling (LIST:PAIR)
-    * Open tool panel and select MACS2 Chip-Seq Peak Calling
-    * Select multiple files to add
-    * Nav to a new group both through selection popover and tool input control
-    * Hover over input groups column and check popover content
-    * Toggle tool input group "Input Details" and check pair content
-    * Test out remove and remove all functionality
-    * Open/Collapse Description panel, Tool Input Control panel
 
 ### Administrator
 
