@@ -102,9 +102,9 @@ terraform plan
 terraform apply
 ```
 
-Use `identity_pool_id` output as value for `COGNITO_IDENTITY_POOL_ID` variable in `config.yaml`.
+Use `identity_pool_id` output as value for `COGNITO_IDENTITY_POOL_ID` variable in `config.yaml`. See [Terraform wiki page](https://github.com/refinery-platform/refinery-platform/wiki/Terraform) for more details.
 
-Create the main app stack (after storage stack has been created); in `deployment` directory:
+Create the main app stack; in `deployment` directory:
 ```shell
 python stack.py create
 ```
@@ -172,7 +172,11 @@ The last command above will show an error message about deleting `module.object_
 ```shell
 terraform destroy
 ```
-Revert the edit in `deployment/terraform/modules/s3/main.tf`.
+Revert the edit in `deployment/terraform/modules/s3/main.tf` then remove the workspace (if no longer needed):
+```shell
+terraform workspace delete <workspace-name>
+```
+See [Terraform wiki page](https://github.com/refinery-platform/refinery-platform/wiki/Terraform) for more details.
 
 ## Updating the stack
 1. Copy [`fabricrc.sample`](https://github.com/parklab/refinery-platform/blob/develop/fabricrc.sample) to your `$HOME` dir on the [host where you've configured your deployment environment](https://github.com/parklab/refinery-platform#configure-deployment-environment-on-the-host); set `test_branch` to the actual release branch (for example: `release-1.3.0`).
