@@ -95,7 +95,7 @@ subproduct: platform
 
 ### Launching
 
-Create the storage stack if there isn't one already; in `refinery/deployment/terraform/live` directory (<workspace-name> should match `S3_BUCKET_NAME_BASE` in `config.yaml`):
+Create the storage stack if there isn't one already; in `deployment/terraform/live` directory (<workspace-name> should match `S3_BUCKET_NAME_BASE` in `config.yaml`):
 ```shell
 terraform workspace new <workspace-name>
 terraform plan
@@ -104,7 +104,7 @@ terraform apply
 
 Use `identity_pool_id` output as value for `COGNITO_IDENTITY_POOL_ID` variable in `config.yaml`.
 
-Create the main app stack (after storage stack has been created); in `refinery/deployment` directory:
+Create the main app stack (after storage stack has been created); in `deployment` directory:
 ```shell
 python stack.py create
 ```
@@ -121,19 +121,6 @@ Create a Route 53 record using the `SITE_URL` from `config.yaml` to point to the
 * Evaluate Target Health: `No`
 
 The configuration of the stack is recorded in a single JSON file and this is stored in an S3 bucket (the bucket is either freshly created or re-used from a previous invocation); a fresh S3 object within that bucket is created to store the configuration and its location is output.
-
-## Logs
-
-Configure ELB log collection to S3
-
-## JSON file and application stack
-
-The name of the stack that is created is `_refinery-web-YYYYMMDDTMMHH_`.
-
-The steps for creating the stack create intermediate CloudFormation JSON files.
-This are available in `web.json` if you want to inspect them.
-This JSON files are passed to the AWS CLI CloudFormation `aws cloudformation create-stack` command in
-order to create the stack.
 
 ## Deleting a Stack
 
@@ -175,6 +162,17 @@ aws rds create-db-snapshot --db-instance-identifier rds-refinery --db-snapshot-i
 ```
 
 (there are similar commands for snapshotting an EBS, but the only time I (@drj) did it, I used the Web UI)
+
+Delete storage stack; in `deployment/terraform/live` directory:
+```shell
+terraform workspace select <workspace-name>
+terraform plan -destroy
+```
+The last command above will show an error message about deleting `module.object_storage.aws_s3_bucket.media_files`. This is a safeguard against deleting the data file bucket by accident. If this is actually what you intend to do then comment out the line `prevent_destroy = true` in `aws_s3_bucket.media_files` resource in `deployment/terraform/modules/s3/main.tf` then run:
+```shell
+terraform destroy
+```
+Revert the edit in `deployment/terraform/modules/s3/main.tf`.
 
 ## Updating the stack
 1. Copy [`fabricrc.sample`](https://github.com/parklab/refinery-platform/blob/develop/fabricrc.sample) to your `$HOME` dir on the [host where you've configured your deployment environment](https://github.com/parklab/refinery-platform#configure-deployment-environment-on-the-host); set `test_branch` to the actual release branch (for example: `release-1.3.0`).
