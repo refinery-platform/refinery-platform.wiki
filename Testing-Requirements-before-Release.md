@@ -95,7 +95,7 @@ Upload an ISA archive file referencing data files directly ([example](https://s3
 * After redirect to file browser, verify that uploaded data sets are shown properly on the Dashboard
 
 ### Dataset View: Display Table
-* Files Tab
+#### Files Tab
   1. Select/Deselect attribute filters
   2. Reload page to see if the columns and facets are updated
   3. Save a dataset selection group
@@ -128,7 +128,7 @@ Upload an ISA archive file referencing data files directly ([example](https://s3
     * Test out remove and remove all functionality
     * Open/Collapse Description panel, Tool Input Control panel
 
-* Analyses Tab
+#### Analyses Tab
   1. Ensure new analyses are showing up for datasets and refreshing (30secs)
   2. Cancel an analysis (Ensure it responds and page refreshes)
   3. Ensure global analyses status shows any new analyses 
@@ -136,13 +136,13 @@ Upload an ISA archive file referencing data files directly ([example](https://s3
         * Completed analyses will show colored completion (success/failure) state.
         * Click on analysis link will redirect you to file browser - analysis filtered & close popover
   4. Test collapse/expand for running analyses
-* Details Tab
+#### Details Tab
   1. Fields are populated correctly
   2. META DATA download link 
   3. Import shared ISA-Tab-based data set into user space
   4. Sharing: Correct owner is showing with profile link & groups with permission icons and link
  
-* Provenance Tab
+#### Provenance Tab
   1. Zoom in/out on graph
   2. Drag view around
   3. Select/Deselect nodes
