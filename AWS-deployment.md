@@ -49,7 +49,7 @@ You will need a password for the Django admin user; set the `ADMIN_PASSWORD` ent
 If not set, a reasonably secure password will be generated and placed in `aws-config/auto-config.yaml`.
 
 *SSH*. There are two ways to configure SSH access to the EC2 instance.
-The first is that the AWS EC2 key-pair that the instance is configured to be initialised with can be specified with the `KEY_NAME` configuration variable.
+The first is that the AWS EC2 key-pair that the instance is configured to be initialized with can be specified with the `KEY_NAME` configuration variable.
 This key-pair must already exist in the AWS account.
 The second is a list of users identified by their `github.com` user names.
 The `SSH_USERS` key in the config file is a space-separated list of users to allow;
@@ -95,12 +95,16 @@ subproduct: platform
 
 ### Launching
 
-Create the storage stack if there isn't one already:
+Create the storage stack if there isn't one already; in `refinery/deployment/terraform/live` directory (<workspace-name> should match `S3_BUCKET_NAME_BASE` in `config.yaml`):
 ```shell
-python stack-s3.py
+terraform workspace new <workspace-name>
+terraform plan
+terraform apply
 ```
 
-Create the main app stack (after storage stack has been created):
+Use `identity_pool_id` output as value for `COGNITO_IDENTITY_POOL_ID` variable in `config.yaml`.
+
+Create the main app stack (after storage stack has been created); in `refinery/deployment` directory:
 ```shell
 python stack.py create
 ```
