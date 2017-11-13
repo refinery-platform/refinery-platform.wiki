@@ -33,6 +33,9 @@ Questions typically fall into one of the following categories: votes, discussion
 ## Labels
 Labels are used to organize issues and to provide an overview of the state of the codebase. They are also intended to help with the identification of _relevant_ issues during the planning meeting. Depending on the goals of the next development cycle, _relevant_ issues could be related to a particular component of Refinery (e.g. import or visualization), they could be of a particular type (e.g. bugs or technical debt) or related to a particular layer of the system (user interface, API, etc.), therefore different label "dimensions" are used to annotate issues: __type__, __layer__, and __component__. Additionally, labels can be used to assign a __severity__ to an issue or indicate the involvement of __external tools or libraries__. These modifiers are optional and used to prioritize and assign issues to developers.
 
+We use the following 4 labels to aid in estimating the relative size of issues: `quick-fix`, `small-fix`, `medium-fix`, `large-fix`.
+As far as relative sizing goes, these labels are each twice the size of their predecessor. 
+
 [[images/labels-for-refinery-issues.png]]
 
 ## Milestone
