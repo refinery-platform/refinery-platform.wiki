@@ -18,7 +18,7 @@ Galaxy release 16.01 (AMI 16.03)
 1. On the next screen click the IP address to access the cluster when it becomes available
 1. Add cluster name to the newly created Galaxy EBS volume using AWS console (this makes it a lot easier to identify them later)
 1. In the new window or tab, log in with the username `ubuntu` and the password you have selected previously
-1. It will take a few minutes for all the applications to get setup and once that is done, a message popup will inform you that the cluster is ready for use
+1. ~~~It will take a few minutes for all the applications to get setup and once that is done, a message popup will inform you that the cluster is ready for use~~~ Currently [these workaround steps](https://github.com/refinery-platform/refinery-platform/wiki/Galaxy-CloudMan#cloudman-workaround) need to be applied.
 
 ### Cloudman Workaround
 > NOTE: The following steps are temporarily required due to a [problem starting CloudMan process](https://github.com/galaxyproject/cloudman/issues/74):
