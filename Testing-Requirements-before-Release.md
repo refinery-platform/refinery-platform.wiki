@@ -189,7 +189,7 @@ Info displays correctly
 * Follow the manual testing steps for the Satori repository exploration code illustrated at [this link](https://github.com/refinery-platform/refinery-platform/wiki/SATORI-Test-Protocol).
 
 ### Administrator
-
+* Ensure that for successful Analysis runs the following Galaxy artifacts are removed: Histories, Libraries.
 * One tester with admin privs should confirm that new user registration works.
 * Provision an instance from scratch both locally using Vagrant and on AWS (makes sure no errors are reported)
 * Check that the following is present:
