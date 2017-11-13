@@ -21,6 +21,7 @@ Galaxy release 16.01 (AMI 16.03)
 1. It will take a few minutes for all the applications to get setup and once that is done, a message popup will inform you that the cluster is ready for use
 1. Set the name of the Galaxy EBS volume to the name of the cluster using the AWS console (this makes it a lot easier to identify them later)
 
+### Cloudman Workaround
 > NOTE: The following steps are temporarily required due to a [problem starting CloudMan process](https://github.com/galaxyproject/cloudman/issues/74):
 
 - SSH into the master node and perform the following additional steps:
