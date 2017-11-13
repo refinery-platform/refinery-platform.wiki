@@ -55,7 +55,7 @@ Configure autoscaling:
 - Type of underlying instance(s) - Custom instance type
 - Enter a desired instance type: m4.2xlarge
 - Click Start Additional Nodes
-- When the worker node finishes boot process perform additional steps as described above in the last item of "Creating a new cluster" section
+- When the worker node finishes boot process perform additional steps as described [here](https://github.com/refinery-platform/refinery-platform/wiki/Galaxy-CloudMan#cloudman-workaround)
 
 Get the hostname of the master node from the AWS console and use it to [Configure Refinery for Your Galaxy Instance](https://github.com/parklab/refinery-platform/wiki/setting-up-newer-galaxy#configure-refinery-for-your-galaxy-instance) on AWS to avoid data egress charges (AWS DNS will resolve that CNAME to a private IP address for requests from within the AWS cloud).
 
