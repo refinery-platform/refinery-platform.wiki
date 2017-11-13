@@ -2,6 +2,7 @@
  * on port 80 in Vagrant VM (http://192.168.50.50/)
  * on port 443 in AWS (https://test.stemcellcommons.org)
 * Test in all [supported browsers](https://github.com/parklab/refinery-platform/blob/develop/README.md)
+* Testers should have a terminal open for with a `tail` of the current test instances logs to be able to watch for any errors.
 
 ## Use cases
 
