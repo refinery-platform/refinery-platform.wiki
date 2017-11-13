@@ -49,9 +49,12 @@ sh /mnt/cm/run.sh --daemon --log-file=/var/log/cloudman/cloudman.log
 
 ## Configuration
 Configure autoscaling:
-  * Minimum number of worker nodes to maintain: `1`
-  * Maximum number of worker nodes to maintain: `2`
-  * Type of Node(s): `Custom instance type`: `m4.2xlarge`
+  In CloudMan console click on `Add worker nodes` then set:
+- Number of nodes to start: 1
+- Type of underlying instance(s) - Custom instance type
+- Enter a desired instance type: m4.2xlarge
+- Click Start Additional Nodes
+- When the worker node finishes boot process perform additional steps as described above in the last item of "Creating a new cluster" section
 
 Get the hostname of the master node from the AWS console and use it to [Configure Refinery for Your Galaxy Instance](https://github.com/parklab/refinery-platform/wiki/setting-up-newer-galaxy#configure-refinery-for-your-galaxy-instance) on AWS to avoid data egress charges (AWS DNS will resolve that CNAME to a private IP address for requests from within the AWS cloud).
 
