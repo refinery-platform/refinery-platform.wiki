@@ -1,5 +1,3 @@
-Galaxy release 16.01 (AMI 16.03)
-
 ## Deployment
 
 - Follow the instructions here: https://github.com/stemcellcommons/stemcellcommons/wiki#galaxy-cloudman
