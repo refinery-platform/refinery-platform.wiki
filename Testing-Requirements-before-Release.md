@@ -91,7 +91,7 @@
   * Status, Ownership, and Modification icon should display correctly
   * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L153)) Deletion icon should appear and work for analyses you own
 
-####  Workflow Panel
+###  Workflow Panel
   * Check filters
   * Check workflow links
 
