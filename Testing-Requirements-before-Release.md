@@ -211,7 +211,7 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
 
 ### Visualizations:
 * **Higlass**
-  * Upload [higlass-demo-metadata-remote.tsv](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/higlass-demo/higlass-demo-metadata-remote.tsv)
+  * Upload [higlass-sample-data.csv](https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/higlass-sample/higlass-sample-data.csv)
   * Open tool panel and select `Higlass`
   * Select both files in the Dataset and launch Higlass
   * (Currently it make take a second or require a refresh for the grey Track adding bar to show up in HiGlass, but once its showing click the `+`, click "Center", click on the name of the file()s you've uploaded, click "Submit"
