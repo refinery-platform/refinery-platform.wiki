@@ -8,6 +8,26 @@
 ---
 
 # Manual Release Testing Steps:
+- [Navbar](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#navbar)
+- [Dashboard](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#dashboard)
+  - [Satori](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#satori)
+  - [Datasets Panel](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#data-sets-panel)
+  - [Analysis Panel](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#analysis-panel)
+  - [Workflow Panel](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#workflow-panel)
+- [Cross Dataset File Browser](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#cross-dataset-file-browser)
+- [Dataset Import](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#data-set-import)
+  - [Tabular Metadata Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#tabular-metadata-tab)
+  - [ISATab Metadata Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#isa-tab-metadata-tab)
+- [File Browser](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#file-browser)
+  - [Files Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#files-tab)
+  - [Details Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#details-tab)
+  - [Provenance Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#provenance-tab)
+- [Tool Launching](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#tool-launching)
+  - [Galaxy Workflows](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#galaxy-workflows)
+  - [Visualizations](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#visualizations)
+- [Tutorials](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#tutorials)
+- [Administrator Testing Requirements](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#administrator-testing-requirements)
+---
 
 > NOTE: an `(S)` before a step below denotes that there is an automated Selenium test for that behavior, and that it is an optional step
 
@@ -63,12 +83,12 @@
     * Cancel modal
   * Import shared ISA-Tab-based data set into user space
 
-### Analysis Panel
+### Analysis Panels
   * Check filters
   * Status, Ownership, and Modification icon should display correctly
   * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L153)) Deletion icon should appear and work for analyses you own
 
-###  Workflow Panel
+####  Workflow Panels
   * Check filters
   * Check workflow links
 
@@ -88,8 +108,7 @@ On the dashboard, click on the "List" button.
    * Click on the document icon and you should be taken to the dataset.
 
 ## Data set import
-### Tabular Metadata tab
-* Ensure this tab is selected by default
+### Tabular Metadata tab is the default selection
 * Tabular file + custom data upload
   * Sample Tabular file (pointing to remote files): [hg19-metadata-s3.txt](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/hg19-metadata-s3.txt)
   * Sample Tabular file (pointing to local files): [hg19-metadata-local.txt](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/hg19-metadata-local.txt)
