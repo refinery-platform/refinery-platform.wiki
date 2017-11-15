@@ -218,11 +218,11 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
   * You should see a heatmap displayed
   
 * **IGV**
-  * Navigate to a DataSet with successful RNA-Seq Analyses run upon it and launch IGV with one or more of those bam files as you current selection
+  * Navigate to a DataSet with successful RNA-Seq Analyses run upon it
   * Open tool panel and select `IGV`
   * Select some `.bam` files that have been imported into Refinery and launch IGV
   * Ensure that the bams can be visualized in IGV at the most zoomed-in level.
-  * Examples of other filetypes supported by IGV.js are available at http://data.cloud.refinery-platform.org/?prefix=data/igv-sample/. They are: seg, gff, wig, bed, bedgraph, and vcf.
+  * Try some examples of other filetypes supported by IGV.js. These examples are available at http://data.cloud.refinery-platform.org/?prefix=data/igv-sample/. They are: seg, gff, wig, bed, bedgraph, and vcf.
 
 ## Administrator Testing Requirements
 * Make sure email notifications go out when running on AWS (For user registration and Analysis runs)
