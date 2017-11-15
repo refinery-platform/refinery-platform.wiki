@@ -210,11 +210,19 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
     * Launch Analysis
 
 ### Visualizations:
- * **Higlass**:
- * **IGV**:
-  * Make sure `.bam` files that have been imported into Refinery can be visualized in IGV at the most zoomed-in level.
-(RNA-Seq Analyses create a `1_tophat_accepted_hits.bam` file. Navigate to a DataSet with one of those Analyses run upon it and launch IGV with one or more of those bam files as you current selection) 
-  * Examples of the filetypes supported by IGV.js are available at http://data.cloud.refinery-platform.org/?prefix=data/igv-sample/. They are: seg, gff, wig, bed, bedgraph, and vcf.
+* **Higlass**
+  * Upload [higlass-demo-metadata-remote.tsv](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/higlass-demo/higlass-demo-metadata-remote.tsv)
+  * Open tool panel and select `Higlass`
+  * Select both files in the Dataset and launch Higlass
+  * (Currently it make take a second or require a refresh for the grey Track adding bar to show up in HiGlass, but once its showing click the `+`, click "Center", click on the name of the file()s you've uploaded, click "Submit"
+  * You should see a heatmap displayed
+  
+* **IGV**
+  * Navigate to a DataSet with successful RNA-Seq Analyses run upon it and launch IGV with one or more of those bam files as you current selection
+  * Open tool panel and select `IGV`
+  * Select some `.bam` files that have been imported into Refinery and launch IGV
+  * Ensure that the bams can be visualized in IGV at the most zoomed-in level.
+  * Examples of other filetypes supported by IGV.js are available at http://data.cloud.refinery-platform.org/?prefix=data/igv-sample/. They are: seg, gff, wig, bed, bedgraph, and vcf.
 
 ## Administrator Testing Requirements
 * Make sure email notifications go out when running on AWS (For user registration and Analysis runs)
