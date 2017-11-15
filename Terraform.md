@@ -1,6 +1,6 @@
 [Terraform Documentation](https://www.terraform.io/docs/index.html)
 
-Create S3 bucket to store Terraform infrastructure states (once per AWS account):
+Create S3 bucket to store Terraform infrastructure states and enable versioning on it (once per AWS account):
 ```shell
 $ aws s3 mb s3://<state-bucket-name> --region <state-bucket-region>
 ```
