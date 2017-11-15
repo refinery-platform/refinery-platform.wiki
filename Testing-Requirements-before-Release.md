@@ -9,6 +9,8 @@
 
 # Manual Release Testing Steps:
 - [Navbar](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#navbar)
+  - [Links](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#links)
+  - [Tutorials](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#tutorials)
 - [Dashboard](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#dashboard)
   - [Satori](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#satori)
   - [Datasets Panel](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#data-sets-panel)
@@ -25,7 +27,6 @@
 - [Tool Launching](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#tool-launching)
   - [Galaxy Workflows](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#galaxy-workflows)
   - [Visualizations](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#visualizations)
-- [Tutorials](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#tutorials)
 - [Administrator Testing Requirements](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#administrator-testing-requirements)
 ---
 
