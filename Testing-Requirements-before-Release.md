@@ -108,7 +108,8 @@ On the dashboard, click on the "List" button.
    * Click on the document icon and you should be taken to the dataset.
 
 ## Data set import
-### Tabular Metadata tab is the default selection
+### Tabular Metadata tab
+* Ensure this tab is selected by default
 * Tabular file + custom data upload
   * Sample Tabular file (pointing to remote files): [hg19-metadata-s3.txt](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/hg19-metadata-s3.txt)
   * Sample Tabular file (pointing to local files): [hg19-metadata-local.txt](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/hg19-metadata-local.txt)
