@@ -200,7 +200,7 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
 ### [Galaxy Workflows](https://github.com/stemcellcommons/scc-galaxy-tools):
   > NOTE: we currently have duplicates of some of our workflows to accommodate for different genome builds. Please follow the steps below for the duplicated workflows, but use one of the mentioned [Sample Datasets](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#sample-datasets) for the respective genome build.
   
-  * #### **FASTQC**
+  * #### **[FASTQC](https://github.com/stemcellcommons/scc-galaxy-tools/tree/master/fastqc_workflow)**
     * Ensure [hg19-metadata-s3.txt](https://github.com/refinery-platform/refinery-platform/files/1148735/hg19-metadata-s3.txt) is uploaded and navigate to its FileBrowser page.
     * Open tool panel and select `FASTQC`
     * Select multiple FastQ files to add
@@ -210,7 +210,7 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
     * Launch Analysis
     * After a successful Analysis, ensure that you get 2 Derived Data files (.html & .txt) for each input FASTQ that was analyzed
 
-  * #### **RNA-seq (SE) Quantification**
+  * #### **[RNA-seq (SE) Quantification](https://github.com/stemcellcommons/scc-galaxy-tools/tree/master/rnaseq_workflows)**
     * Ensure that one of the [Sample Datasets](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#sample-datasets) corresponding to the species of the Workflow to execute has been uploaded and navigate to it in the FileBrowser
     * Open tool panel and select `RNA-seq (SE) Quantification - <species>`
     * Select multiple FastQ files to add
@@ -220,7 +220,7 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
     * Launch Analysis
     * After a successful Analysis, ensure that you get 3 Derived Data files (2x .tabular, 1x .bam) for each input FASTQ that was analyzed
 
-  * #### **RNA-seq (PE) Quantification**
+  * #### **[RNA-seq (PE) Quantification](https://github.com/stemcellcommons/scc-galaxy-tools/tree/master/rnaseq_workflows)**
     * Ensure that one of the [Sample Datasets](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#sample-datasets) corresponding to the species of the Workflow to execute has been uploaded and navigate to it in the FileBrowser
     * Open tool panel and select `RNA-seq (PE) Quantification - <species>`
     * Select pairs of FastQ files to add
@@ -232,7 +232,7 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
     * Launch Analysis
     * After a successful Analysis, ensure that you get 3 Derived Data files (2x .tabular, 1x .bam) for each input FASTQ pair that was analyzed
 
-  * #### **ChIP-seq Peak Calling**
+  * #### **[ChIP-seq Peak Calling](https://github.com/stemcellcommons/scc-galaxy-tools/tree/master/chipseq_workflows)**
     * Ensure that one of the [Sample Datasets](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#sample-datasets) corresponding to the species of the Workflow to execute has been uploaded and navigate to it in the FileBrowser
     * Open tool panel and select `ChIP-seq Peak Calling - <species>`
     * Select pairs of FastQ files to add
