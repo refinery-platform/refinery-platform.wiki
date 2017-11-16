@@ -245,7 +245,7 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
     * After a successful Analysis, ensure that you get 3 Derived Data files (.pdf, .bedgraph, .bigwig) for each input FASTQ pair that was analyzed
 
 ### Visualizations:
-* #### **Higlass**
+* #### **[Higlass](https://github.com/scottx611x/refinery-higlass-docker)**
   * Upload [higlass-sample-data.csv](https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/higlass-sample/higlass-sample-data.csv)
   * Open tool panel and select `Higlass`
   * Select both files in the Dataset and launch Higlass
