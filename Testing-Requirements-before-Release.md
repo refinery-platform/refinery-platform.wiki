@@ -25,6 +25,10 @@
   - [Details Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#details-tab)
   - [Provenance Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#provenance-tab)
 - [Tool Launching](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#tool-launching)
+  - [Sample Datasets](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#sample-datasets)
+    - [Human](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#human)
+    - [Mouse](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#mouse)
+    - [Zebrafish](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#zebrafish)
   - [Galaxy Workflows](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#galaxy-workflows)
   - [Visualizations](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#visualizations)
 - [Administrator Testing Requirements](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#administrator-testing-requirements)
@@ -190,7 +194,7 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
 ### Galaxy Workflows:
   > NOTE: we currently have duplicates of some of our workflows to accommodate for different genome builds. Please follow the steps below for the duplicated workflows, but use one of the mentioned [Sample Datasets](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#sample-datasets) for the respective genome build.
   
-  * **FASTQC**
+  * #### **FASTQC**
     * Ensure [hg19-metadata-s3.txt](https://github.com/refinery-platform/refinery-platform/files/1148735/hg19-metadata-s3.txt) is uploaded and navigate to its FileBrowser page.
     * Open tool panel and select `FASTQC`
     * Select multiple FastQ files to add
@@ -200,7 +204,7 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
     * Launch Analysis
     * After a successful Analysis, ensure that you get 2 Derived Data files (.html & .txt) for each input FASTQ that was analyzed
 
-  * **RNA-seq (SE) Quantification**
+  * #### **RNA-seq (SE) Quantification**
     * Ensure that one of the [Sample Datasets](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#sample-datasets) corresponding to the species of the Workflow to execute has been uploaded and navigate to it in the FileBrowser
     * Open tool panel and select `RNA-seq (SE) Quantification - <species>`
     * Select multiple FastQ files to add
@@ -210,7 +214,7 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
     * Launch Analysis
     * After a successful Analysis, ensure that you get 3 Derived Data files (2x .tabular, 1x .bam) for each input FASTQ that was analyzed
 
-  * **RNA-seq (PE) Quantification**
+  * #### **RNA-seq (PE) Quantification**
     * Ensure that one of the [Sample Datasets](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#sample-datasets) corresponding to the species of the Workflow to execute has been uploaded and navigate to it in the FileBrowser
     * Open tool panel and select `RNA-seq (PE) Quantification - <species>`
     * Select pairs of FastQ files to add
