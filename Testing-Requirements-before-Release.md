@@ -33,7 +33,7 @@
     - [FastQC](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#fastqc)
     - [RNA-seq (SE) Quantification](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#rna-seq-se-quantification)
     - [RNA-seq (PE) Quantification](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#rna-seq-pe-quantification)
-    - []()
+    - [ChIP-seq Peak Calling](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#chip-seq-peak-calling)
   - [Visualizations](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#visualizations)
     - [IGV](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#igv)
     - [HiGlass](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#higlass)
