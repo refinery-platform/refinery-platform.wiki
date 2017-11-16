@@ -252,7 +252,7 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
   * (Currently it make take a second or require a refresh for the grey Track adding bar to show up in HiGlass, but once its showing click the `+`, click "Center", click on the name of the file()s you've uploaded, click "Submit"
   * You should see a heatmap displayed
   
-* #### **IGV**
+* #### **[IGV](https://github.com/refinery-platform/docker_igv_js)**
   * Navigate to a DataSet with successful RNA-Seq Analyses run upon it
   * Open tool panel and select `IGV`
   * Select some `.bam` files that have been imported into Refinery and launch IGV
