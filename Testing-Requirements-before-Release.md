@@ -176,38 +176,61 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
   5. Attributes Filter
 
 ## Tool launching:
-> **NOTE:** The files referenced in the next section are referenced within this dataset: [hg19-metadata-s3.txt](https://github.com/refinery-platform/refinery-platform/files/1148735/hg19-metadata-s3.txt) Please import this, or ensure this has already been imported before continuing.
-
-> **NOTE:** When running the following Analyses use the smaller `*subsample*` files referenced in [hg19-metadata-s3.txt](https://github.com/refinery-platform/refinery-platform/files/1148735/hg19-metadata-s3.txt) if you would like to have a speedier Analysis run.
+### Sample Datasets:
+  * #### Human:
+    * [hg19-metadata-s3.txt](https://github.com/refinery-platform/refinery-platform/files/1148735/hg19-metadata-s3.txt)
+    * [e-mtab-4119.txt](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/E-MTAB-4119/e-mtab-4119.txt)
+  
+  * #### Mouse:
+    * [isa_16396_903615.zip](https://beta.stemcellcommons.org/media/file_store/85/30/isa_16396_903615.zip)
+  
+  * #### Zebrafish:
+    * [isa_13880_668580.zip](https://beta.stemcellcommons.org/media/file_store/85/f2/isa_13880_668580.zip)
 
 ### Galaxy Workflows:
+  > NOTE: we currently have duplicates of some of our workflows to accommodate for different genome builds. Please follow the steps below for the duplicate workflows, but use one of the mentioned Sample Datasets for the respective genome build.
+  
   * **FASTQC**
+    * Ensure [hg19-metadata-s3.txt](https://github.com/refinery-platform/refinery-platform/files/1148735/hg19-metadata-s3.txt) is uploaded and navigate to its FileBrowser page.
     * Open tool panel and select `FASTQC`
-    * Select multiple files to add
+    * Select multiple FastQ files to add
     * Hover over input groups column and check popover content
-    * Check tool input group display correct file names
+    * Check tool input group displays correct file names
     * Open/Collapse Description panel, Tool Input Control panel
     * Launch Analysis
+    * After a successful Analysis, ensure that you get 2 Derived Data files (.html & .txt) for each input FASTQ that was analyzed
 
   * **RNA-seq (SE) Quantification - Human**
+    * 
     * Open tool panel and select `RNA-seq (SE) Quantification - Human`
-    * Select multiple files to add
-    * Nav to a new group both through selection popover and tool input control
+    * Select multiple FastQ files to add
     * Hover over input groups column and check popover content
-    * Check tool input group display correct file names
-    * Test out remove and remove all functionality
+    * Check tool input group displays correct file names
     * Open/Collapse Description panel, Tool Input Control panel
     * Launch Analysis
+    * After a successful Analysis, ensure that you get 3 Derived Data files (2x .tabular, 1x .bam) for each input FASTQ that was analyzed
 
-  * **ChIP-seq Peak Calling - Human**
-    * Open tool panel and select `ChIP-seq Peak Calling - Human`
-    * Select multiple files to add
+  * **RNA-seq (PE) Quantification - Human**
+    * Open tool panel and select `RNA-seq (PE) Quantification - Human`
+    * Select pairs of FastQ files to add
     * Nav to a new group both through selection popover and tool input control
     * Hover over input groups column and check popover content
     * Toggle tool input group "Input Details" and check pair content
     * Test out remove and remove all functionality
     * Open/Collapse Description panel, Tool Input Control panel
     * Launch Analysis
+    * After a successful Analysis, ensure that you get 3 Derived Data files (2x .tabular, 1x .bam) for each input FASTQ pair that was analyzed
+
+  * **ChIP-seq Peak Calling - Human**
+    * Open tool panel and select `ChIP-seq Peak Calling - Human`
+    * Select pairs of FastQ files to add
+    * Nav to a new group both through selection popover and tool input control
+    * Hover over input groups column and check popover content
+    * Toggle tool input group "Input Details" and check pair content
+    * Test out remove and remove all functionality
+    * Open/Collapse Description panel, Tool Input Control panel
+    * Launch Analysis
+    * After a successful Analysis, ensure that you get 3 Derived Data files (.pdf, .bedgraph, .bigwig) for each input FASTQ pair that was analyzed
 
 ### Visualizations:
 * **Higlass**
