@@ -30,7 +30,13 @@
     - [Mouse](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#mouse)
     - [Zebrafish](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#zebrafish)
   - [Galaxy Workflows](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#galaxy-workflows)
+    - [FastQC](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#fastqc)
+    - []()
+    - []()
+    - []()
   - [Visualizations](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#visualizations)
+    - [IGV](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#igv)
+    - [HiGlass](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#higlass)
 - [Administrator Testing Requirements](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#administrator-testing-requirements)
 ---
 
@@ -226,7 +232,7 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
     * Launch Analysis
     * After a successful Analysis, ensure that you get 3 Derived Data files (2x .tabular, 1x .bam) for each input FASTQ pair that was analyzed
 
-  * **ChIP-seq Peak Calling**
+  * #### **ChIP-seq Peak Calling**
     * Ensure that one of the [Sample Datasets](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#sample-datasets) corresponding to the species of the Workflow to execute has been uploaded and navigate to it in the FileBrowser
     * Open tool panel and select `ChIP-seq Peak Calling - <species>`
     * Select pairs of FastQ files to add
@@ -239,14 +245,14 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
     * After a successful Analysis, ensure that you get 3 Derived Data files (.pdf, .bedgraph, .bigwig) for each input FASTQ pair that was analyzed
 
 ### Visualizations:
-* **Higlass**
+* #### **Higlass**
   * Upload [higlass-sample-data.csv](https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/higlass-sample/higlass-sample-data.csv)
   * Open tool panel and select `Higlass`
   * Select both files in the Dataset and launch Higlass
   * (Currently it make take a second or require a refresh for the grey Track adding bar to show up in HiGlass, but once its showing click the `+`, click "Center", click on the name of the file()s you've uploaded, click "Submit"
   * You should see a heatmap displayed
   
-* **IGV**
+* #### **IGV**
   * Navigate to a DataSet with successful RNA-Seq Analyses run upon it
   * Open tool panel and select `IGV`
   * Select some `.bam` files that have been imported into Refinery and launch IGV
