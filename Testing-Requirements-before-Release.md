@@ -208,7 +208,7 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
     * Check tool input group displays correct file names
     * Open/Collapse Description panel, Tool Input Control panel
     * Launch Analysis
-    * After a successful Analysis, ensure that you get 2 Derived Data files (.html & .txt) for each input FASTQ that was analyzed
+    * After a successful Analysis, ensure that you get 2 Derived Data files (.zip & .txt) for each input FASTQ that was analyzed
 
   * #### **[RNA-seq (SE) Quantification](https://github.com/stemcellcommons/scc-galaxy-tools/tree/master/rnaseq_workflows)**
     * Ensure that one of the [Sample Datasets](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#sample-datasets) corresponding to the species of the Workflow to execute has been uploaded and navigate to it in the FileBrowser
