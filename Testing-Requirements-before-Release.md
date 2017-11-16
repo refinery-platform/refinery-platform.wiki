@@ -197,7 +197,7 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
   * #### Zebrafish:
     * [isa_13880_668580.zip](https://beta.stemcellcommons.org/media/file_store/85/f2/isa_13880_668580.zip)
 
-### Galaxy Workflows:
+### [Galaxy Workflows](https://github.com/stemcellcommons/scc-galaxy-tools):
   > NOTE: we currently have duplicates of some of our workflows to accommodate for different genome builds. Please follow the steps below for the duplicated workflows, but use one of the mentioned [Sample Datasets](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#sample-datasets) for the respective genome build.
   
   * #### **FASTQC**
