@@ -29,7 +29,7 @@ This page describes how to create a release/hotfix for the Refinery Platform and
    git tag -a v1.3.0 -m "Release version 1.3.0"
    git push && git push --tags
    ```
-1. Publish the new release on Github based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding release title (for example: "Version 1.3.0") and summary of changes from the relevant portion of `CHANGELOG.md`.
+1. Publish the new release on Github based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding release title (for example: "Version 1.3.0") and summary of changes from the relevant portion of `CHANGELOG.md`. **Make sure to include any custom steps necessary for deployment of this release** (e.g., update the Solr index, etc.)
 1. Merge bug fixes from the release branch back into develop, for example:
 
    ```shell
@@ -40,7 +40,6 @@ This page describes how to create a release/hotfix for the Refinery Platform and
 1. Delete the test stack along with its EBS and RDS snapshots (including automatic backups if any)
 1. Delete production stack snapshots that were used to create the test stack
 1. Close corresponding Release Milestone if it hasn't already been closed.
-1. Alert team member responsible for updating the production site of any one-offs i.e. A need to update the Solr index etc.
 
 ## Steps for creating a hotfix release
 1. [Create a hotfix branch](http://nvie.com/posts/a-successful-git-branching-model/#creating-the-hotfix-branch), for example:
