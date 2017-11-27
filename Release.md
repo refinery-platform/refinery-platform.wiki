@@ -30,11 +30,12 @@ This page describes how to create a release/hotfix for the Refinery Platform and
    git push && git push --tags
    ```
 1. Publish the new release on Github based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding release title (for example: "Version 1.3.0") and summary of changes from the relevant portion of `CHANGELOG.md`. **Make sure to include any custom steps necessary for deployment of this release** (e.g., update the Solr index, etc.)
-1. Merge bug fixes from the release branch back into develop, for example:
+1. Merge bug fixes from the release branch back into develop and push to Github, for example:
 
    ```shell
    git checkout develop
    git merge --no-ff release-1.3.0
+   git push
    ```
 1. Delete release branch locally (for example: `git branch -d release-1.3.0`) and on Github
 1. Delete the test stack along with its EBS and RDS snapshots (including automatic backups if any)
