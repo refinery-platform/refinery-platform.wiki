@@ -95,6 +95,8 @@ subproduct: platform
 
 ### Launching
 
+> **NOTE:** Terraform is required for the following step. Please visit https://www.terraform.io/downloads.html to download. See [Terraform wiki page](https://github.com/refinery-platform/refinery-platform/wiki/Terraform) for more details.
+
 Create the storage stack if there isn't one already; in `deployment/terraform/live` directory (<workspace-name> should match `S3_BUCKET_NAME_BASE` in `config.yaml`):
 ```shell
 terraform workspace new <workspace-name>
@@ -102,7 +104,7 @@ terraform plan
 terraform apply
 ```
 
-Use `identity_pool_id` output as value for `COGNITO_IDENTITY_POOL_ID` variable in `config.yaml`. See [Terraform wiki page](https://github.com/refinery-platform/refinery-platform/wiki/Terraform) for more details.
+Use `identity_pool_id` output as value for `COGNITO_IDENTITY_POOL_ID` variable in `config.yaml`. 
 
 Create the main app stack; in `deployment` directory:
 ```shell
