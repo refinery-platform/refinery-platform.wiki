@@ -29,6 +29,7 @@
 * [Resources](developer-resources)
 * [AWS](AWS)
 * [AWS deployment](AWS-deployment)
+* [Terraform](Terraform)
 * [AWS backups](AWS-backups)
 * [Ssh tunnel into remote tool's interfaces](Ssh-tunnel-into-remote-tool's-interfaces)
 * [Galaxy tool development](Galaxy-tool-development)
