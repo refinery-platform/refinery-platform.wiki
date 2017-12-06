@@ -75,7 +75,7 @@ SubSchemas are smaller reusable schemas that can be referenced within a Schema o
 ### `filetype` (object)
 * `name` (string, required)
     * This `name` field must be a valid Refinery Filetype. A subset of these `Filetypes` can be found [**here**](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/file_store/migrations/0003_filetypes_and_fileextensions.py#L17).
-Otherwise, running the `generate_tool_definitions` management command with an improperly set `filetype` in your annotations, a message with all currently available `Filetypes` will be displayed.
+Otherwise, running the `load_tools` management command with an improperly set `filetype` in your annotations, a message with all currently available `Filetypes` will be displayed.
 
 ### `file_relationship` (object)
 * `name` (string, required)
@@ -231,12 +231,12 @@ Otherwise, running the `generate_tool_definitions` management command with an im
 
 Once you believe you have properly annotated your Tools, it is now time to transform these annotations into `ToolDefinition` objects.
 
-This is done by running the `generate_tool_definitions` Django management command:
+This is done by running the `load_tools` Django management command:
 
-`$ ./manage.py generate_tool_definitions`
+`$ ./manage.py load_tools`
 
 > ## Note:
 > Considering the freedom we are giving end-users by allowing them to annotate their Tools, we use JSON schemas to validate all incoming annotation data.
-> The `generate_tool_definitions` command utilizes [**Django database transactions**](http://bit.ly/2mNxg1P), and if any user-specified annotation doesn't adhere to the schemas above; no `ToolDefinitions` are generated, and nothing is committed to the database.
+> The `load_tools` command utilizes [**Django database transactions**](http://bit.ly/2mNxg1P), and if any user-specified annotation doesn't adhere to the schemas above; no `ToolDefinitions` are generated, and nothing is committed to the database.
 
 If there is still any confusion, there exists a fairly extensive [**test suite**](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/tool_manager/tests.py) that may shed some light on any issues.
