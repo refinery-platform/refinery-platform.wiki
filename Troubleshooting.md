@@ -227,4 +227,4 @@ The error output from the command was:
 If you run into an error like: "There is a known error when trying to import a Galaxy Workflow from a file that utilizes asterisked `workflow_outputs`" you can resolve it by performing the following steps In your Galaxy Workflow Editior:
 - Unselect any asterisked Workflow outputs, and save your Workflow
 - Reselect the same Workflow outputs, and save your workflow again
-- re-run `./manage.py generate_tool_definitions`
+- re-run `./manage.py load_tools --workflows`
