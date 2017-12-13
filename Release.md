@@ -49,7 +49,7 @@ This page describes how to create a release/hotfix for the Refinery Platform and
    git checkout -b hotfix-1.3.1 master
    ```
 1. Make required changes
-1. Bump up version number in `version.txt`
+1. Bump up version number in `version.txt` and [create a changelog](Creation-of-CHANGELOG.md)
 1. Commit the changes and push the hotfix branch to Github, for example:
 
    ```shell
@@ -67,7 +67,7 @@ This page describes how to create a release/hotfix for the Refinery Platform and
    git tag -a v1.3.1 -m "Hotfix version 1.3.1"
    git push && git push --tags
    ```
-1. Publish the new release on Github based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding hotfix title (for example: "Version 1.3.1") and optional notes (summarize changes from the relevant portion of `CHANGELOG.md`)
+1. Publish the new release on Github based on the new [tag](https://github.com/parklab/refinery-platform/tags) by adding hotfix title (for example: "Version 1.3.1") and summarize changes from the relevant portion of `CHANGELOG.md`
 1. Merge bug fixes from the hotfix branch back into develop, for example:
 
    ```shell
