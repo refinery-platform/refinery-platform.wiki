@@ -188,14 +188,14 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
 ## Tool launching:
 ### Sample Datasets:
   * #### Human:
-    * [hg19-metadata-s3.txt](https://github.com/refinery-platform/refinery-platform/files/1148735/hg19-metadata-s3.txt)
-    * [e-mtab-4119.txt](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/E-MTAB-4119/e-mtab-4119.txt)
+    * [hg19-metadata-s3.txt](https://github.com/refinery-platform/refinery-platform/files/1148735/hg19-metadata-s3.txt) (ChIP-seq)
+    * [e-mtab-4119.txt](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/E-MTAB-4119/e-mtab-4119.txt) (RNA-seq PE [Choose 1 of the FASTQs for RNA-seq SE])
   
   * #### Mouse:
-    * [isa_16396_903615.zip](https://beta.stemcellcommons.org/media/file_store/85/30/isa_16396_903615.zip)
+    * [isa_16396_903615.zip](https://beta.stemcellcommons.org/media/file_store/85/30/isa_16396_903615.zip) (ChIP-seq)
   
   * #### Zebrafish:
-    * [isa_13880_668580.zip](https://beta.stemcellcommons.org/media/file_store/85/f2/isa_13880_668580.zip)
+    * [isa_13880_668580.zip](https://beta.stemcellcommons.org/media/file_store/85/f2/isa_13880_668580.zip) (ChIP-seq)
 
 ### [Galaxy Workflows](https://github.com/stemcellcommons/scc-galaxy-tools):
   > NOTE: we currently have duplicates of some of our workflows to accommodate for different genome builds. Please follow the steps below for the duplicated workflows, but use one of the mentioned [Sample Datasets](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#sample-datasets) for the respective genome build.
