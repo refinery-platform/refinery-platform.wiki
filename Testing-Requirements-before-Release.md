@@ -159,8 +159,8 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
 ## File Browser
 ### Files Tab
   1. Select/Deselect attribute filters
-  2. Reload page to see if the columns and facets are updated
-  4. Table Config (wrench button): Select/Deselect different attributes to show
+  2. Table Config (wrench button): Select/Deselect different attributes to show
+  3. Reload page to see if the columns and facets are updated
 
 ### Analyses Tab
   1. Ensure new analyses are showing up for datasets and refreshing (30secs)
