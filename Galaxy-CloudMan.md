@@ -26,14 +26,14 @@
 20. Add your cluster name (from step 7) to the newly created Galaxy EBS volume using the AWS console (this makes it a lot easier to identify them later)
 21. Open Route 53 dashboard in AWS console, switch to aws.stemcellcommons.org hosted zone and point the CNAME record (galaxy-{dev,test,prod}.aws.stemcellcommons.org) to the hostname of the master node (to avoid data egress charges)
 22. It will take a few minutes for all the applications to get setup and once that is done, a message popup will inform you that the cluster is ready for use
-23. Navigate to the CloudMan admin console for your cluster (`<cluster IP>/cloud/admin`) and underneath `System controls` click `Switch master to not run jobs`. This will stop the master Node from being an execution host, and will allow for a worker node to be spun up automatically when a Job is received.
-24. Configure Auto-Scaling:
+23. Configure Auto-Scaling:
     * In the CloudMan console you should see `Autoscaling is off. Turn on?` Click on the link from the "on" in "Turn on"
     * `Minimum number of worker nodes to maintain`: `0`
     * `Maximum number of worker nodes to maintain` `2`
     * `Type of Nodes(s)` `Custom Instance Type`
     * `Enter a desired instance type`: `m4.2xlarge`
     * Click `Turn autoscaling on`
+24. Navigate to the CloudMan admin console for your cluster (`<cluster IP>/cloud/admin`) and underneath `System controls` click `Switch master to not run jobs`. This will stop the master Node from being an execution host, and will allow for a worker node to be spun up automatically when a job is received.
 
 ### Launching an existing cluster using `Cloud Launch v0.2`:
 * Follow steps 1-6 from [Creating a new cluster using `Cloud Launch v0.2`](#creating-a-new-cluster-using-cloud-launch-v02)
