@@ -16,17 +16,17 @@
 10. Click the toggle to show `Advanced CloudMan options`
 11. Change the default: `SLURM cluster with Galaxy` to `Do not set cluster type now`
 12. `Shared Cluster String`: `cm-0df60b132cefc5e418beb9f0322219a7/shared/2018-01-29--19-42`
-13. `Extra User-Data`: `keep_master_exec_host: False`
-14. `What type of virtual hardware would you like to use?`: `c4.large`
-15. Click the toggle to show `Advanced cloud launch options`
-16. `Which keypair would you like to use for this Virtual Machine?`: Choose your desired keypair
-17. Click the checkbox for `EBS Optimized`
-18. Click `Launch`
-19. [On the next screen wait until the `Status` column shows: `RUNNING` and click the URL underneath the `Access address` column to access your cluster](https://user-images.githubusercontent.com/5629547/35585493-0d1d2f46-05c6-11e8-8570-e32f8c9fff4b.gif)
-20. In the new window or tab, log in with the username: `ubuntu` and the password you have chosen previously (step 8)
-21. Add your cluster name (from step 7) to the newly created Galaxy EBS volume using the AWS console (this makes it a lot easier to identify them later)
-22. Open Route 53 dashboard in AWS console, switch to aws.stemcellcommons.org hosted zone and point the CNAME record (galaxy-{dev,test,prod}.aws.stemcellcommons.org) to the hostname of the master node (to avoid data egress charges)
-23. It will take a few minutes for all the applications to get setup and once that is done, a message popup will inform you that the cluster is ready for use
+13. `What type of virtual hardware would you like to use?`: `c4.large`
+14. Click the toggle to show `Advanced cloud launch options`
+15. `Which keypair would you like to use for this Virtual Machine?`: Choose your desired keypair
+16. Click the checkbox for `EBS Optimized`
+17. Click `Launch`
+18. [On the next screen wait until the `Status` column shows: `RUNNING` and click the URL underneath the `Access address` column to access your cluster](https://user-images.githubusercontent.com/5629547/35585493-0d1d2f46-05c6-11e8-8570-e32f8c9fff4b.gif)
+19. In the new window or tab, log in with the username: `ubuntu` and the password you have chosen previously (step 8)
+20. Add your cluster name (from step 7) to the newly created Galaxy EBS volume using the AWS console (this makes it a lot easier to identify them later)
+21. Open Route 53 dashboard in AWS console, switch to aws.stemcellcommons.org hosted zone and point the CNAME record (galaxy-{dev,test,prod}.aws.stemcellcommons.org) to the hostname of the master node (to avoid data egress charges)
+22. It will take a few minutes for all the applications to get setup and once that is done, a message popup will inform you that the cluster is ready for use
+23. Navigate to the CloudMan admin console for your cluster (`<cluster IP>/cloud/admin`) and underneath `System controls` click `Switch master to not run jobs`. This will stop the master Node from being an execution host, and will allow for a worker node to be spun up automatically when a Job is received.
 24. Configure Auto-Scaling:
     * In the CloudMan console you should see `Autoscaling is off. Turn on?` Click on the link from the "on" in "Turn on"
     * `Minimum number of worker nodes to maintain`: `0`
