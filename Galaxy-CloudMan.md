@@ -22,8 +22,8 @@
 16. `Which keypair would you like to use for this Virtual Machine?`: Choose your desired keypair
 17. Click the checkbox for `EBS Optimized`
 18. Click `Launch`
-19. On the next screen click the URL underneath the `Status` column to access your cluster when it becomes available
-20. In the new window or tab, log in with the username ubuntu and the password you have chosen previously
+19. [On the next screen wait until the `Status` column shows: `RUNNING` and click the URL underneath the `Access address` column to access your cluster](https://user-images.githubusercontent.com/5629547/35585493-0d1d2f46-05c6-11e8-8570-e32f8c9fff4b.gif)
+20. In the new window or tab, log in with the username: `ubuntu` and the password you have chosen previously (step 8)
 21. Add your cluster name (from step 7) to the newly created Galaxy EBS volume using the AWS console (this makes it a lot easier to identify them later)
 22. Open Route 53 dashboard in AWS console, switch to aws.stemcellcommons.org hosted zone and point the CNAME record (galaxy-{dev,test,prod}.aws.stemcellcommons.org) to the hostname of the master node (to avoid data egress charges)
 23. It will take a few minutes for all the applications to get setup and once that is done, a message popup will inform you that the cluster is ready for use
