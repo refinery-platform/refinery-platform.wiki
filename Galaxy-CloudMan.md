@@ -5,9 +5,10 @@
 ### Creating a new cluster using `Cloud Launch v0.2`:
 1. Login to be able to use the new Cloud Launch UI: https://launch.usegalaxy.org/login (You'll have to register for an account if you haven't already)
 2. Navigate to: https://launch.usegalaxy.org/catalog/appliance/galaxy-cloud
-3. Choose appliance version: `17.05`
-4. Choose `Amazon US East 1 - N. Virginia` as the cloud to launch within
-5. Using `Temporary Credentials`, input your Refinery-Platform AWS Account Access Key & Secret Access Key
+3. `Which version of this appliance would you like to launch?`: `17.05`
+4. `On which cloud would you like to launch your appliance?`: `Amazon US East 1 - N. Virginia`
+5. `What type of credentials do you want to use?`: `Temporary Credentials`
+    * Input your Refinery-Platform AWS Account Access Key & Secret Access Key
 6. Click `Next >`
 7. Underneath `Provide a name for your deployment` specify a new name (This will be used to name EC2 instances used by the cluster)
 8. Provide a password to be able to access the CloudMan web interface and the cluster via ssh underneath: `What Password would you like to use for this CloudMan instance?`
