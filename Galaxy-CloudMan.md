@@ -38,7 +38,7 @@
 ### Launching an existing cluster using `Cloud Launch v0.2`:
 * Follow steps 1-6 from [Creating a new cluster using `Cloud Launch v0.2`](#creating-a-new-cluster-using-cloud-launch-v02)
 * Click on: `Fetch saved clusters` and select your saved cluster to use
-* Continue with the remaining steps **while omitting Step 12, the Shared Cluster String** from [Creating a new cluster using `Cloud Launch v0.2`](#creating-a-new-cluster-using-cloud-launch-v02)
+* Continue with the remaining steps **while omitting Steps 9, 11, and 12 from [Creating a new cluster using `Cloud Launch v0.2`](#creating-a-new-cluster-using-cloud-launch-v02)**
 
 ### Notes
 * **Do not launch a second instance of a cluster** if it is already running (might lead to unpredictable results)
