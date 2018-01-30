@@ -1,11 +1,46 @@
 ## Deployment
 
-- Follow the instructions here: https://github.com/stemcellcommons/stemcellcommons/wiki#galaxy-cloudman
+- [Galaxy CloudMan CloudMan release 17.05](https://github.com/galaxyproject/cloudman/releases/tag/17.05) with [Galaxy release 17.05](https://github.com/galaxyproject/galaxy/releases/tag/v17.05)
+
+### Creating a new cluster using `Cloud Launch v0.2`:
+1. Login to be able to use the new Cloud Launch UI: https://launch.usegalaxy.org/login (You'll have to register for an account if you haven't already)
+2. Navigate to: https://launch.usegalaxy.org/catalog/appliance/galaxy-cloud
+3. Choose appliance version: `17.05`
+4. Choose `Amazon US East 1 - N. Virginia` as the cloud to launch within
+5. Using `Temporary Credentials`, input your Refinery-Platform AWS Account Access Key & Secret Access Key
+6. Click `Next >`
+7. Underneath `Provide a name for your deployment` specify a new name (This will be used to name EC2 instances used by the cluster)
+8. Provide a password to be able to access the CloudMan web interface and the cluster via ssh underneath: `What Password would you like to use for this CloudMan instance?`
+9. `How Large should the Storage Volume be?`: -> `10` 
+10. Click the toggle to show `Advanced CloudMan options`
+11. Change the default: `SLURM cluster with Galaxy` to `Do not set cluster type now`
+12. `Shared Cluster String`: `cm-0df60b132cefc5e418beb9f0322219a7/shared/2018-01-29--19-42`
+13. `Extra User-Data`: `keep_master_exec_host: False`
+14. `What type of virtual hardware would you like to use?`: `c4.large`
+15. Click the toggle to show `Advanced cloud launch options`
+16. `Which keypair would you like to use for this Virtual Machine?`: Choose your desired keypair
+17. Click the checkbox for `EBS Optimized`
+18. Click `Launch`
+19. On the next screen click the URL underneath the `Status` column to access your cluster when it becomes available
+20. In the new window or tab, log in with the username ubuntu and the password you have chosen previously
+21. Add your cluster name (from step 7) to the newly created Galaxy EBS volume using the AWS console (this makes it a lot easier to identify them later)
+22. Open Route 53 dashboard in AWS console, switch to aws.stemcellcommons.org hosted zone and point the CNAME record (galaxy-{dev,test,prod}.aws.stemcellcommons.org) to the hostname of the master node (to avoid data egress charges)
+23. It will take a few minutes for all the applications to get setup and once that is done, a message popup will inform you that the cluster is ready for use
+24. Configure Auto-Scaling:
+    * In the CloudMan console you should see `Autoscaling is off. Turn on?` Click on the link from the "on" in "Turn on"
+    * `Minimum number of worker nodes to maintain`: `0`
+    * `Maximum number of worker nodes to maintain` `2`
+    * `Type of Nodes(s)` `Custom Instance Type`
+    * `Enter a desired instance type`: `m4.2xlarge`
+    * Click `Turn autoscaling on`
+
+### Launching an existing cluster using `Cloud Launch v0.2`:
+* Follow steps 1-6 from [Creating a new cluster using `Cloud Launch v0.2`](#creating-a-new-cluster-using-cloud-launch-v02)
+* Click on: `Fetch saved clusters` and select your saved cluster to use
+* Continue with the remaining steps **while omitting Step 12, the Shared Cluster String** from [Creating a new cluster using `Cloud Launch v0.2`](#creating-a-new-cluster-using-cloud-launch-v02)
 
 ### Notes
 * **Do not launch a second instance of a cluster** if it is already running (might lead to unpredictable results)
-* **Do not start analyses** until at least one worker node becomes available (otherwise jobs will fail)
-* Setting the minimum number of workers to `0` results in failed jobs due to a [bug in CloudMan](https://github.com/galaxyproject/cloudman/issues/49)
 * If you are cloning an existing shared cluster, the storage blocks on the Galaxy FS volume are restored from a snapshot and must be [initialized](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html) (pulled down from Amazon S3 and written to the volume). This can cause a significant IO performance drop when you start using the cluster for the first time. You can use the `dd` utility to read from all of the blocks on a volume: `sudo dd if=/dev/xvdf of=/dev/null bs=1M` where `/dev/xvdf` should be the Galaxy FS volume. This process could take a few hours to complete.
 * Do not restart clusters using "Reboot the cluster" option in the Admin console. This results in strange behavior. Shut down the cluster and then bring it up using Cloud Launch instead.
 
