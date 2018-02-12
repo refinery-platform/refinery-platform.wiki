@@ -13,7 +13,7 @@ Note: all commands below should be executed from `deployment/terraform/live` dir
 
 Initialize Terraform (once per repo clone):
 ```shell
-$ terraform init --backend-config="bucket=<state-bucket-name>" --backend-config="region=<state-bucket-region>"
+$ terraform init -backend-config="bucket=<state-bucket-name>" -backend-config="region=<state-bucket-region>"
 ```
 
 Initialize site infrastructure configuration:
