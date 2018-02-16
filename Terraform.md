@@ -56,3 +56,9 @@ Delete site infrastructure configuration:
 ```shell
 $ terraform workspace delete <workspace-name>
 ```
+
+To upgrade modules (after editing):
+
+```shell
+$ terraform init -upgrade -backend-config="bucket=<state-bucket-name>" -backend-config="region=<state-bucket-region>"
+```
