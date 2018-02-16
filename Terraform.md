@@ -2,6 +2,12 @@
 
 Tested with Terraform version v0.11.3 and AWS provider v1.9.0
 
+Install Terraform using Homebrew (on OS X):
+
+```shell
+$ brew install terraform
+```
+
 Create S3 bucket to store Terraform infrastructure states and enable versioning on it (once per AWS account):
 
 ```shell
