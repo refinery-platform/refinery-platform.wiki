@@ -43,27 +43,29 @@ $ terraform apply
 * check that proposed actions are correct before typing `yes` to confirm
 * copy `identity_pool_id` from Terraform output to `config.yaml` then follow the [instructions to create the main stack](https://github.com/refinery-platform/refinery-platform/wiki/AWS-deployment) (until main stack is converted to Terraform)
 
-Switch to a different site infrastructure configuration:
+---
+
+#### Switch to a different site infrastructure configuration:
 
 ```shell
 $ terraform workspace select <workspace-name>
 ```
 update `terraform.tfvars` (_make sure values match the current workspace_)
 
-Delete site infrastructure resources on AWS:
+#### Delete site infrastructure resources on AWS:
 
 ```shell
 $ terraform destroy
 ```
 check that proposed actions are correct before typing `yes` to confirm
 
-Delete site infrastructure configuration:
+#### Delete site infrastructure configuration:
 
 ```shell
 $ terraform workspace delete <workspace-name>
 ```
 
-To upgrade modules (after editing):
+#### To upgrade modules (after editing):
 
 ```shell
 $ terraform init -upgrade -backend-config="bucket=<state-bucket-name>" -backend-config="region=<state-bucket-region>"
