@@ -173,9 +173,10 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
 
 ### Details Tab
   1. Fields are populated correctly
-  2. META DATA download link 
-  3. Import shared ISA-Tab-based data set into user space
-  4. Sharing: Correct owner is showing with profile link & groups with permission icons and link
+  2. Able to edit and save fields
+  3. META DATA download link 
+  4. Import shared ISA-Tab-based data set into user space
+  5. Sharing: Correct owner is showing with profile link & groups with permission icons and link
  
 ### Provenance Tab
   1. Zoom in/out on graph
