@@ -1,12 +1,12 @@
-1. [General stylistic best practices] (#general-stylistic-best-practices)
-1. [Grammar] (#grammar)
-1. [Numbers] (#numbers)
-1. [Error Notifications] (#error-notifications)
-1. [Forms] (#forms)
-1. [Modals] (#modals)
-1. [Tabs/Buttons/Checkboxes] (#tabs/buttons/checkboxes)
-1. [Links] (#links)
-1. [References] (#references)
+1. [General stylistic best practices](#general-stylistic-best-practices)
+1. [Grammar](#grammar)
+1. [Numbers](#numbers)
+1. [Error Notifications](#error-notifications)
+1. [Forms](#forms)
+1. [Modals](#modals)
+1. [Tabs/Buttons/Checkboxes](#tabs/buttons/checkboxes)
+1. [Links](#links)
+1. [References](#references)
 
 ## General stylistic best practices
 * Be concise. Use short words and sentences. Avoid unnecessary modifiers.
