@@ -11,8 +11,7 @@
 ### Data Set Permission Options: 
 * Read-meta-only permissions allows other group members to view the data set's meta data and the results of all analyses executed on the data. 
 * Read-only permissions allows other group members to view the data set and the results of all analyses executed on the data. 
-* Modify permissions additionally allows other group members to run analyses on the data that will become part of the data set. 
-* None revokes all permissions. 
+* Modify permissions additionally allows other group members to run analyses on the data that will become part of the data set.
 
 
 ### Access control model
