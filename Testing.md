@@ -1,4 +1,4 @@
-* All tests must not depend on other tests and produce the same result every time
+* Tests must not depend on other tests and produce the same result every time
 * All tests must run reliably (no false positives)
 * Unit tests must run as fast as possible and must not use external resources like file system or network (mock and patch)
 * [Avoid relying on data migrations in Python tests](https://github.com/refinery-platform/refinery-platform/issues/2531)
