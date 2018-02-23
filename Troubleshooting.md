@@ -228,3 +228,7 @@ If you run into an error like: "There is a known error when trying to import a G
 - Unselect any asterisked Workflow outputs, and save your Workflow
 - Reselect the same Workflow outputs, and save your workflow again
 - re-run `./manage.py load_tools --workflows`
+
+### PyCharm
+Problem: git push failed with `java.io.IOException: Cannot negotiate, proposals do not match`
+(Solution)[https://stackoverflow.com/a/31238453]: Settings-->Version Control-->Git then in the SSH executable dropdown, choose Native
