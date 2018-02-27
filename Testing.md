@@ -1,6 +1,7 @@
 * Tests must not depend on other tests and must produce the same result every time
 * All tests must run reliably (no false positives)
 * Unit tests must run as fast as possible and must not use external resources like file system or network (mock and patch)
+* Avoid relying on default Django settings in tests (use `@override_settings` to configure settings explicitly)
 * [Avoid relying on data migrations in Python tests](https://github.com/refinery-platform/refinery-platform/issues/2531)
 * [Separate Django unit tests from integration and functional tests](https://github.com/refinery-platform/refinery-platform/issues/2539)
 * Without properly testing your code, you will never know if the code works as it should, now or in the future when the codebase changes. Countless hours can be lost fixing problems caused by changes to the codebase.
