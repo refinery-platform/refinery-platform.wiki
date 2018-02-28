@@ -65,8 +65,8 @@ check that proposed actions are correct before typing `yes` to confirm
 $ terraform workspace delete <workspace-name>
 ```
 
-#### To upgrade modules (after editing):
+#### To pull module updates (after editing):
 
 ```shell
-$ terraform init -upgrade -backend-config="bucket=<state-bucket-name>" -backend-config="region=<state-bucket-region>"
+$ terraform get
 ```
