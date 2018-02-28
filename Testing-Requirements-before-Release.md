@@ -88,7 +88,7 @@
     * Check filters
     * Check sorting capabilities
     * Ownership and Modification icon should display correctly
-    * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L119)) For data sets with modification permission, should be able to delete data set
+    * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L119)) For data sets with modification permission, should be able to delete data set; **make sure the following associated objects are deleted along with the data set**: Investigation, Study, Assay, NodeCollection, FileStoreItem, Node, etc
   * Preview
     * Check links: view content in file browser, share, close, (if applicable source, pubmed, and analyses)
   * Share module (for data set you own)
