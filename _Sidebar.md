@@ -5,7 +5,6 @@
 * [Global Settings](global-settings)
 * [Setting Up Galaxy](setting-up-newer-galaxy)
 * [Galaxy CloudMan](Galaxy-CloudMan)
-* [Annotating & Importing Galaxy Workflows](Annotating-&-Importing-Galaxy-Workflows)
 * [Annotating & Importing Refinery Tools](Annotating-&-Importing-Refinery-Tools)
 * [Batch Import ISA-Tabs](import-isatabs)
 * [Importing Ontologies and Annotations](Importing-ontologies-and-annotations)
