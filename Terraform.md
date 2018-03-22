@@ -40,8 +40,9 @@ create `terraform.tfvars` using `terraform.tfvars.template` (make sure that valu
 ```shell
 $ terraform apply
 ```
-* check that proposed actions are correct before typing `yes` to confirm
-* copy `identity_pool_id` from Terraform output to `config.yaml` then follow the [instructions to create the main stack](https://github.com/refinery-platform/refinery-platform/wiki/AWS-deployment) (until main stack is converted to Terraform)
+1. check that proposed actions are correct before typing `yes` to confirm
+1. copy `identity_pool_id`, `public_subnet_id`, `rds_db_subnet_group_name`, `s3_bucket_name_base` and `vpc_id` from Terraform output to `config.yaml`
+1. follow the [instructions to create the main stack](https://github.com/refinery-platform/refinery-platform/wiki/AWS-deployment) (until main stack is converted to Terraform)
 
 ---
 
