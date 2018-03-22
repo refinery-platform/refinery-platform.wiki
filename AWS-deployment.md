@@ -94,17 +94,7 @@ subproduct: platform
 ```
 
 ### Launching
-
-> **NOTE:** Terraform is required for the following step. Please visit https://www.terraform.io/downloads.html to download. See [Terraform wiki page](https://github.com/refinery-platform/refinery-platform/wiki/Terraform) for more details.
-
-Create the storage stack if there isn't one already; in `deployment/terraform/live` directory (<workspace-name> should match `S3_BUCKET_NAME_BASE` in `config.yaml`):
-```shell
-terraform workspace new <workspace-name>
-terraform plan
-terraform apply
-```
-
-Use `identity_pool_id` output as value for `COGNITO_IDENTITY_POOL_ID` variable in `config.yaml`. 
+Follow the instructions [here](https://github.com/refinery-platform/refinery-platform/wiki/Terraform) to create the terraform-specific AWS assets needed for a cloud deployment. Currently, some of these outputs need to be passed along to CloudFormation (`config.yaml`) which can be done manually after running `terraform apply` or with an [`erb` template approach](https://github.com/refinery-platform/refinery-platform/blob/develop/deployment/terraform/README.md) automatically
 
 Create the main app stack; in `deployment` directory:
 ```shell
