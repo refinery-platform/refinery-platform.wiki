@@ -12,7 +12,7 @@
 6. Click `Next >`
 7. Underneath `Provide a name for your deployment` specify a new name (This will be used to name EC2 instances used by the cluster)
 8. Provide a password to be able to access the CloudMan web interface and the cluster via ssh underneath: `What Password would you like to use for this CloudMan instance?`
-9. `How Large should the Storage Volume be?`: `10` 
+9. `How Large should the Storage Volume be?`: `600` 
 10. Click the toggle to show `Advanced CloudMan options`
 11. Change the default: `SLURM cluster with Galaxy` to `Do not set cluster type now`
 12. `Shared Cluster String`: `cm-28d680029604c47e24c3a123ca3164aa/shared/2018-03-22--17-57`
