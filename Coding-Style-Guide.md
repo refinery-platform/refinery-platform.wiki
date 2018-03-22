@@ -5,6 +5,7 @@
 * Delete unnecessary code (don't comment it out)
 * [If implementation is hard to explain, it's probably a bad idea](https://github.com/amontalenti/elements-of-python-style#if-the-implementation-is-hard-to-explain-its-a-bad-idea). Usually you can make a hard-to-explain function easier-to-explain via "divide and conquer" -- split it into several functions.
 * No [HTTP 500 (internal server) errors](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#5xx_Server_Error) should be displayed to the users
+* Don't use "fetch": standard nomenclature is "get"
 * Aim for Minimum Valuable Product ([MVP](https://github.com/cloverfield-tools/prod-module-boilerplate/blob/master/docs/contributing/versions/index.md#mvp)) with each milestone:
 
 ![Minimum Valuable Product description](https://cloud.githubusercontent.com/assets/364727/8585378/4222fd84-259e-11e5-804c-33ec952ca88d.png)
@@ -55,8 +56,8 @@
 * Use HTTP verbs (GET, POST, PUT, DELETE) to operate on the collections and elements.
 * You shouldn’t need to go deeper than resource/identifier/resource.
 * URL v. header:
- * If it changes the logic you write to handle the response, put it in the URL.
- * If it doesn’t change the logic for each response, like OAuth info, put it in the header.
+  * If it changes the logic you write to handle the response, put it in the URL.
+  * If it doesn’t change the logic for each response, like OAuth info, put it in the header.
 
 Resources:
 * [White House Web API Standards](https://github.com/WhiteHouse/api-standards)
