@@ -56,3 +56,4 @@ The EC2 instances will be terminated but data will remain to allow relaunching (
 ## Reference
 1. [Cloning a shared cluster](https://wiki.galaxyproject.org/CloudMan/Sharing#Cloning_a_shared_cluster)
 1. [Start your cluster](https://wiki.galaxyproject.org/CloudMan/GettingStarted#Step_1:_Start_your_cluster)
+1. [Scott's 17.05 cluster Notes](https://docs.google.com/document/d/1Nt4fcNx6alvCvECIto7PUf-3H5ckuwOZnWL4meodDuI/edit?usp=sharing)
