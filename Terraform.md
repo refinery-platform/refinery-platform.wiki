@@ -36,7 +36,6 @@ Note: <workspace-name> will be used as a prefix for naming infrastructure resour
 
 Create site infrastructure resources on AWS (or update if exists):
 
-create `terraform.tfvars` using `terraform.tfvars.template` (make sure that values match the current workspace)
 ```shell
 $ terraform apply
 ```
