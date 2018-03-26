@@ -171,6 +171,11 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
         * Click on analysis link will redirect you to file browser - analysis filtered & close popover
   4. Test collapse/expand for running analyses
 
+### Visualizations Tab
+  1. Ensure new visualizations are showing up
+  2. `Relaunch` a previously launched visualization
+  3. `View` a Running visualization
+
 ### Details Tab
   1. Fields are populated correctly
   2. Able to edit and save fields
