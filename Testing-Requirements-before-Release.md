@@ -130,7 +130,7 @@ On the dashboard, click on the "List" button.
  [s7_EV_E2_45min.fastq.gz](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s7_EV_E2_45min.fastq.gz), [s7_EV_E2_45min.subsample.fastq](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/human-chipseq/s7_EV_E2_45min.subsample.fastq)
 * Confirm that example tabular metadata file can be downloaded
 * Confirm table preview displays correctly after selecting a file
-* Configure Metadata Import displays properly
+* Confirm Metadata Import displays properly
   * The Required fields (Title, Sample Identifier, Data File Column, Species Column) has default selection
   * Check form validation by removing a required field 
 * Under `COMPLETE SUBMISSION`, change the selection for `Does the Data File Column refer to local files?` to **Yes**. Verify that the `Check Data Files` button is performing properly.
