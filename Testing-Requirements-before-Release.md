@@ -22,6 +22,8 @@
   - [ISATab Metadata Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#isa-tab-metadata-tab)
 - [File Browser](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#file-browser)
   - [Files Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#files-tab)
+  - [Analyses Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#analyses-tab)
+  - [Visualizations Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#visualizations-tab)
   - [Details Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#details-tab)
   - [Provenance Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#provenance-tab)
 - [Tool Launching](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#tool-launching)
