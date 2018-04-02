@@ -54,7 +54,7 @@ In the CloudMan Console:
 The EC2 instances will be terminated but data will remain to allow relaunching (unless you select the option to delete the cluster).
 
 ## Troubleshooting:
-1. It may be necessary to use an `instance type` for the master node with at least 4 CPUs for toolshed installations to work properly.
+- It may be necessary to use an `instance type` for the master node with at least 4 CPUs for toolshed installations to work properly.
 
 ## Reference
 1. [Cloning a shared cluster](https://wiki.galaxyproject.org/CloudMan/Sharing#Cloning_a_shared_cluster)
