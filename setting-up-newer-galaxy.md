@@ -180,4 +180,4 @@ Alternatively, you can also create a workflow engine through the admin UI, in th
 
 ### Annotate and Import Workflows into Refinery
 1. Now you are ready to import workflows into Refinery and execute them on data stored in the Refinery data repository. 
-1. You will need to [Annotate or Import your own workflows](https://github.com/parklab/refinery-platform/wiki/Annotating-&-Importing-Galaxy-Workflows) before being able to run an Analysis within Refinery.
+1. You will need to [Annotate or Import your own workflows](#Annotating-&-Importing-Refinery-Toolss) before being able to run an Analysis within Refinery.
