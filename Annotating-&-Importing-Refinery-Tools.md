@@ -233,7 +233,12 @@ Once you believe you have properly annotated your Tools, it is now time to trans
 
 This is done by running the `load_tools` Django management command:
 
-`$ ./manage.py load_tools`
+#### Load Workflows
+- `$ ./manage.py load_tools --workflows`
+
+#### Load Visualizations
+- Create a tool annotation locally or select a tool name from the [visualization tool registry](https://github.com/refinery-platform/visualization-tools/tree/master/tool-annotations)
+- `$ ./manage.py load_tools --visualizations <local tool annotation file path | visualization tool registry name>`
 
 > ## Note:
 > Considering the freedom we are giving end-users by allowing them to annotate their Tools, we use JSON schemas to validate all incoming annotation data.
