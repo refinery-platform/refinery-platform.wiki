@@ -1,6 +1,6 @@
 [Terraform Documentation](https://www.terraform.io/docs/)
 
-Tested with Terraform version v0.11.3 and AWS provider v1.9.0
+Tested with Terraform version v0.11.7 and AWS provider v1.9.0
 
 Install Terraform using Homebrew (on OS X):
 
@@ -8,12 +8,8 @@ Install Terraform using Homebrew (on OS X):
 $ brew install terraform
 ```
 
-Create S3 bucket to store Terraform infrastructure states and enable versioning on it (once per AWS account):
+Create S3 bucket (if doesn't already exist) to store Terraform infrastructure states and enable versioning on it:
 
-```shell
-$ aws s3 mb s3://<state-bucket-name> --region <state-bucket-region>
-```
-example:
 ```shell
 $ aws s3 mb s3://refinery-platform --region us-east-1
 ```
@@ -23,9 +19,7 @@ Note: all commands below should be executed from `deployment/terraform/live` dir
 Initialize Terraform (once per repo clone):
 
 ```shell
-$ terraform init \
-    -backend-config="bucket=<state-bucket-name>" \
-    -backend-config="region=<state-bucket-region>"
+$ terraform init -backend-config="bucket=refinery-platform" -backend-config="region=us-east-1"
 ```
 
 Initialize site infrastructure configuration:
@@ -71,4 +65,10 @@ $ terraform workspace delete <workspace-name>
 
 ```shell
 $ terraform get
+```
+
+#### To update providers to the latest version
+Note: also upgrades all modules to the latest versions
+```shell
+$ terraform init -upgrade -backend-config="bucket=refinery-platform" -backend-config="region=us-east-1"
 ```
