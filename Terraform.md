@@ -12,6 +12,8 @@ Create S3 bucket (if doesn't already exist) to store Terraform infrastructure st
 
 ```shell
 $ aws s3 mb s3://refinery-platform --region us-east-1
+$ aws s3api put-bucket-versioning \
+    --bucket refinery-platform --versioning-configuration Status=Enabled
 ```
 
 Note: all commands below should be executed from `deployment/terraform/live` directory.
