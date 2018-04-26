@@ -19,7 +19,9 @@ Note: all commands below should be executed from `deployment/terraform/live` dir
 Initialize Terraform (once per repo clone):
 
 ```shell
-$ terraform init -backend-config="bucket=refinery-platform" -backend-config="region=us-east-1"
+$ terraform init \
+    -backend-config="bucket=refinery-platform" \
+    -backend-config="region=us-east-1"
 ```
 
 Initialize site infrastructure configuration:
@@ -70,5 +72,7 @@ $ terraform get
 #### To update providers to the latest version
 Note: also upgrades all modules to the latest versions
 ```shell
-$ terraform init -upgrade -backend-config="bucket=refinery-platform" -backend-config="region=us-east-1"
+$ terraform init -upgrade \
+    -backend-config="bucket=refinery-platform" \
+    -backend-config="region=us-east-1"
 ```
