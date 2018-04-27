@@ -11,9 +11,9 @@ $ brew install terraform
 Create S3 bucket (if doesn't already exist) to store Terraform infrastructure states and enable versioning on it:
 
 ```shell
-$ aws s3 mb s3://refinery-platform --region us-east-1
+$ aws s3 mb s3://<state-bucket-name> --region us-east-1
 $ aws s3api put-bucket-versioning \
-    --bucket refinery-platform --versioning-configuration Status=Enabled
+    --bucket <state-bucket-name> --versioning-configuration Status=Enabled
 ```
 
 Note: all commands below should be executed from `deployment/terraform/live` directory.
@@ -22,7 +22,7 @@ Initialize Terraform (once per repo clone):
 
 ```shell
 $ terraform init \
-    -backend-config="bucket=refinery-platform" \
+    -backend-config="bucket=<state-bucket-name>" \
     -backend-config="region=us-east-1"
 ```
 
@@ -75,6 +75,6 @@ $ terraform get
 Note: also upgrades all modules to the latest versions
 ```shell
 $ terraform init -upgrade \
-    -backend-config="bucket=refinery-platform" \
+    -backend-config="bucket=<state-bucket-name>" \
     -backend-config="region=us-east-1"
 ```
