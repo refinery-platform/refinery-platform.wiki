@@ -1,6 +1,6 @@
 [Terraform Documentation](https://www.terraform.io/docs/)
 
-Tested with Terraform version v0.11.7 and AWS provider v1.9.0
+Tested with Terraform version v0.11.7 and AWS provider v1.16.0
 
 Install Terraform using Homebrew (on OS X):
 
