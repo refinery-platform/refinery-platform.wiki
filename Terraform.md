@@ -31,8 +31,8 @@ Initialize site infrastructure configuration:
 ```shell
 $ terraform workspace new <workspace-name>
 ```
-Note: <workspace-name> will be used as a prefix for naming infrastructure resources like S3 buckets, so should match 
-`S3_BUCKET_NAME_BASE` in `config.yaml`
+Note: <workspace-name> will be used as a prefix for naming infrastructure resources like S3 buckets.
+It will appear in `config.yaml` as `S3_BUCKET_NAME_BASE`.
 
 Create site infrastructure resources on AWS (or update if exists):
 
