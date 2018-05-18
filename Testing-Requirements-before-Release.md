@@ -158,6 +158,8 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
   * After upload, verify the automatic redirect to file browser
   * After redirect to file browser, verify that uploaded data sets are shown properly on the Dashboard
 
+Upload a non-ISA archive file through this interface by url or file selection, and make sure a reasonable error message is displayed.
+
 ## File Browser
 ### Files Tab
   1. Select/Deselect attribute filters
