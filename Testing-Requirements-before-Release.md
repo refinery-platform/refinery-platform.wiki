@@ -179,6 +179,7 @@ Upload a non-ISA archive file through this interface by url or file selection, a
   1. Ensure new visualizations are showing up
   2. `Relaunch` a previously launched visualization
   3. `View` a Running visualization
+  4. Ensure that a `VisualizationTool's` url relaunches said Tool after its container has been purged when navigated to
 
 ### Details Tab
   1. Fields are populated correctly
