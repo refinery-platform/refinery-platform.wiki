@@ -12,6 +12,8 @@
 
 # Source formatting
 * use only lowercase for URLs and file system paths (to avoid HTTP 404 errors)
+  * use underscores in Django URL pattern names rather than dashes (Two Scoops 1.6.2)
+  * dashes in actual URLs are fine (Two Scoops 1.6.2)
 * [PEP 0008](https://www.python.org/dev/peps/pep-0008/ "Style Guide for Python Code") for Python
 * [The Puppet Language Style Guide](http://docs.puppetlabs.com/guides/style_guide.html)
 * line length limits:
