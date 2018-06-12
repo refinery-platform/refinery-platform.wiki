@@ -234,7 +234,7 @@ Remember to delete feature, release and hotfix branches after they are merged - 
 * [jQuery JavaScript Style Guide](http://contribute.jquery.org/style-guide/js/)
 * [Google JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml)
 * [AngularJS Style Guide](https://mgechev.github.io/angularjs-style-guide/)
-* [Google HTM/CSS Style Guide] (https://google.github.io/styleguide/htmlcssguide.xml)
+* [Google HTM/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.xml)
 * [idiomatic.js: Principles of Writing Consistent, Idiomatic JavaScript](https://github.com/rwaldron/idiomatic.js/)
 * [Pragmatic.js code style guidelines](https://github.com/madrobby/pragmatic.js)
 * [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
@@ -242,6 +242,7 @@ Remember to delete feature, release and hotfix branches after they are merged - 
 * [Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html)
 * [Galaxy Software Development Best Practices](https://toolshed.g2.bx.psu.edu/view/scottx611x/tophat2_with_gene_annotations)
 * [10 tips for better Pull Requests](http://blog.ploeh.dk/2015/01/15/10-tips-for-better-pull-requests/)
+* [Keep a simple URL structure](https://support.google.com/webmasters/answer/76329) - Google webmaster guidelines
 * Puppet:
  * [Style guide](http://docs.puppetlabs.com/guides/style_guide.html)
  * [Type reference](http://docs.puppetlabs.com/references/latest/type.html)
