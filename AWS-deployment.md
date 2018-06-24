@@ -39,11 +39,9 @@ you should see JSON output that describes the available regions.
 
 ### Configuration
 
-In the `aws-config` directory, you will find the file `config.yaml.template`. Copy this to `config.yaml` and edit it to create a configuration.
+Follow the [Terraform instructions](https://github.com/refinery-platform/refinery-platform/tree/develop/deployment/terraform#terraform) for creating the portions of our infrastructure currently handled there. These instructions will also guide you in generating the `config.yaml` (from the `config.yaml.erb` template) which is necessary to continue with the [CloudFormation](https://aws.amazon.com/cloudformation/) portion of our infrastructure deployment. 
 
-Pick a name for the CloudFormation stack and set the `STACK_NAME` entry accordingly. It will be used for naming of several S3 buckets, so you should make sure that the name is DNS-compliant: see [Bucket Restrictions and Limitations](http://docs.aws.amazon.com/AmazonS3/latest/dev/BucketRestrictions.html) for details.
-
-If you have existing RDS and EBS snapshots (from a previous launch of the refinery stack) then you can add entries for `RDS_SNAPSHOT` and `DATA_SNAPSHOT`. If those entries are not supplied, then an RDS and an EBS will be created from scratch.
+If you want to reference existing RDS and EBS snapshots (from a previous launch of the refinery stack) then you can add entries for `RDS_SNAPSHOT` and `DATA_SNAPSHOT` in `config.yaml`. If those entries are not supplied, then an RDS and an EBS will be created from scratch.
 
 You will need a password for the Django admin user; set the `ADMIN_PASSWORD` entry in `config.yaml`.
 If not set, a reasonably secure password will be generated and placed in `aws-config/auto-config.yaml`.
