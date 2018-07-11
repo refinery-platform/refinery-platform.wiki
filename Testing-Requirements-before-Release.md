@@ -289,9 +289,23 @@ Upload a non-ISA archive file through this interface by url or file selection, a
        * Transfer
 
   ### History Card
+    * Check events are listed for you (currently only showing user's events).
+      * Data sets created
+      * Tools launched
+    * Owner, file browser, and tool hyperlinks work
+    * Dates are accurate and in newest first order
 
   ### Collaboration Card
-
+    * Groups are showing correctly
+      * Manager listed
+      * Users are listed with hyperlinks
+    * Add groups
+    * For groups you manager
+      * Add users
+      * Resend invitation
+      * Revoke invitation
+      * Remove User
+      * Empty group and delete group
 
 ## Administrator Testing Requirements
 * Make sure email notifications go out when running on AWS (For user registration and Analysis runs)
