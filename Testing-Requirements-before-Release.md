@@ -11,7 +11,7 @@
 - [Navbar](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#navbar)
   - [Links](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#links)
   - [Tutorials](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#tutorials)
-- [Landing Page](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#dashboard)
+- [Landing Page](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#landing-page)
   - [Satori](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#satori)
   - [Datasets Panel](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#data-sets-panel)
   - [Analysis Panel](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#analysis-panel)
@@ -39,6 +39,7 @@
   - [Visualizations](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#visualizations)
     - [IGV](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#igv)
     - [HiGlass](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#higlass)
+- [Dashboard](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#dashboard)
 - [Administrator Testing Requirements](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#administrator-testing-requirements)
 ---
 
