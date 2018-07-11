@@ -274,7 +274,7 @@ Upload a non-ISA archive file through this interface by url or file selection, a
   ### Data Set Card
 * Main Links: List & Upload
 * Filters
- Note: user can intermix owned, one group, & public filters, but only one group can be chosen at a time.
+  _Note: user can intermix owned, one group, & public filters, but only one group can be chosen at a time._
     * Primary Group - set/change, starred in groups filter, ?help popover works
     * Owned Filter
     * Groups Filter (it should sync with primary group filter or override it with a new group selection)
