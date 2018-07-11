@@ -11,7 +11,7 @@
 - [Navbar](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#navbar)
   - [Links](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#links)
   - [Tutorials](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#tutorials)
-- [Dashboard](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#dashboard)
+- [Landing Page](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#dashboard)
   - [Satori](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#satori)
   - [Datasets Panel](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#data-sets-panel)
   - [Analysis Panel](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#analysis-panel)
@@ -76,7 +76,7 @@
     * Click outside of popover to close
 ### Tutorials
   * Make sure you can run through each of the tutorials from `Help ?` in the navbar
-## Dashboard
+## Landing Page
 ### Satori
   * Follow the manual testing steps for the Satori repository exploration code illustrated at [this link](https://github.com/refinery-platform/refinery-platform/wiki/SATORI-Test-Protocol).
 
@@ -268,6 +268,30 @@ Upload a non-ISA archive file through this interface by url or file selection, a
   * Select some `.bam` files that have been imported into Refinery and launch IGV
   * Ensure that the bams can be visualized in IGV at the most zoomed-in level.
   * Try some examples of other filetypes supported by IGV.js. These examples are available at http://data.cloud.refinery-platform.org/?prefix=data/igv-sample/. They are: seg, gff, wig, bed, bedgraph, and vcf.
+
+## Dashboard
+  ### Data Set Card
+* Main Links: List & Upload
+* Filters
+ Note: user can intermix owned, one group, & public filters, but only one group can be chosen at a time.
+    * Primary Group - set/change, starred in groups filter, ?help popover works
+    * Owned Filter
+    * Groups Filter (it should sync with primary group filter or override it with a new group selection)
+    * Public
+* Search: Min letters, different combos 
+    * Good examples: RNA-seq, ChIP-seq, Human, Mus musculus, ESC, Oct4, H3K27ac
+* Ensure data sets are displaying correctly (correct perms)
+    * Correct icon perms owner & public
+    * Correct modification date
+    * Data set functions for owners
+       * Delete
+       * Share
+       * Transfer
+
+  ### History Card
+
+  ### Collaboration Card
+
 
 ## Administrator Testing Requirements
 * Make sure email notifications go out when running on AWS (For user registration and Analysis runs)
