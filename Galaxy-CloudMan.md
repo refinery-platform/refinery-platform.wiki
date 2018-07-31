@@ -1,6 +1,6 @@
 ## Deployment
 
-- [Galaxy CloudMan CloudMan release 17.05](https://github.com/galaxyproject/cloudman/releases/tag/17.05) with [Galaxy release 17.05](https://github.com/galaxyproject/galaxy/releases/tag/v17.05)
+- [Galaxy CloudMan release 17.05](https://github.com/galaxyproject/cloudman/releases/tag/17.05) with [Galaxy release 17.05](https://github.com/galaxyproject/galaxy/releases/tag/v17.05)
 
 ### Creating a new cluster using `Cloud Launch v0.2`:
 1. Login to be able to use the new Cloud Launch UI: https://launch.usegalaxy.org/login (You'll have to register for an account if you haven't already)
