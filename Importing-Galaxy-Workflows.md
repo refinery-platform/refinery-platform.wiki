@@ -1,6 +1,6 @@
 Before you can import _Workflows_ from a Galaxy installation into Refinery, the following requirements have to be met:
 
-* You have to add a _Galaxy Instance_ for the Galaxy installation in question to Refinery through the admin UI.
+* You have to add a _Galaxy Instance_ for the Galaxy installation in question to Refinery [through the admin UI](https://github.com/refinery-platform/refinery-platform/wiki/setting-up-newer-galaxy#configure-refinery-for-your-galaxy-instance).
 
 * You have to create a _Workflow Engine_ for this _Galaxy Instance_ using the `create_workflowengine` command, which requires a _Galaxy Instance_ id and the name of a group that should own the workflow engine, e.g. “Public”.
 
