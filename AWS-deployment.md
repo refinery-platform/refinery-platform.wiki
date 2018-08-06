@@ -1,7 +1,6 @@
 ## Quick start
 Configure the following prerequisites in your AWS account:
 - EC2 key pair (by default named `id_rsa`)
-- Inbound access on ports 80 and 22 for the default security group
 - an admin e-mail address (for example, `refinery-registration@your-domain.org`) that is verified with [SES](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/Welcome.html). AWS has [instructions for verifying e-mail addresses](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses.html). This e-mail address will appear in the `From:` field of emails that Refinery sends out, and so will need to be verified with SES.
 - (in order to send registration emails) [move your account out of the SES sandbox](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/request-production-access.html)
 
