@@ -142,6 +142,7 @@ On the dashboard, click on the "List" button.
     * a: The subset of referenced files are automatically imported into Refinery
     * b: The rest of the files whose data files weren't manually uploaded have lightning bolts next to them (which indicates their non-imported status)
 * After submission, verify the automatic redirect to file browser
+* After redirect to file browser, verify that the original tabular metadata file is available for download on the "Details" tab
 * After redirect to file browser, verify that uploaded data sets are shown properly on the Dashboard
 * Hover over the download icons for the uploaded files: Verify that references to remote files from the tabular file still point to the original url unless the `Import Now` box under `ADVANCED` was checked during import (If `Import Now` was checked before the DataSet upload, the download icons should point to files local to the test instance).
 
@@ -154,10 +155,12 @@ Upload an ISA archive file referencing data files directly ([example](https://s3
   * Upload corresponding data files ([rfc94.txt](https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/sample-data/isa-tabs/rfc94.txt), [rfc111.txt](https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/sample-data/isa-tabs/rfc111.txt), [rfc134.txt](https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/sample-data/isa-tabs/rfc134.txt))
   * After upload, verify the automatic redirect to file browser
   * After redirect to file browser, verify that uploaded data sets are shown properly on the Dashboard
+  * After redirect to file browser, verify that the original ISATab file is available for download on the "Details" tab
 
 Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/isa-tabs/rfc-test.zip)
   * After upload, verify the automatic redirect to file browser
   * After redirect to file browser, verify that uploaded data sets are shown properly on the Dashboard
+  * After redirect to file browser, verify that the original ISATab file is available for download on the "Details" tab
 
 Upload a non-ISA archive file through this interface by url or file selection, and make sure a reasonable error message is displayed.
 
