@@ -15,7 +15,7 @@
 9. `How Large should the Storage Volume be?`: `600` 
 10. Click the toggle to show `Advanced CloudMan options`
 11. Change the default: `SLURM cluster with Galaxy` to `Do not set cluster type now`
-12. `Shared Cluster String`: `cm-28d680029604c47e24c3a123ca3164aa/shared/2018-03-22--17-57`
+12. `Shared Cluster String`: `cm-28d680029604c47e24c3a123ca3164aa/shared/2018-09-04--22-23`
 13. `What type of virtual hardware would you like to use?`: `c4.xlarge`
 14. Click the toggle to show `Advanced cloud launch options`
 15. `Which keypair would you like to use for this Virtual Machine?`: Choose your desired keypair
