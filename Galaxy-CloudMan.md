@@ -4,36 +4,35 @@
 
 ### Creating a new cluster using `Cloud Launch v0.2`:
 1. Login to be able to use the new Cloud Launch UI: https://launch.usegalaxy.org/login (You'll have to register for an account if you haven't already)
-2. Navigate to: https://launch.usegalaxy.org/catalog/appliance/galaxy-cloud
-3. `Which version of this appliance would you like to launch?`: `17.05`
-4. `On which cloud would you like to launch your appliance?`: `Amazon US East 1 - N. Virginia`
-5. `What type of credentials do you want to use?`: `Temporary Credentials`
+1. Navigate to: https://launch.usegalaxy.org/catalog/appliance/galaxy-cloud
+1. `Which version of this appliance would you like to launch?`: `17.05`
+1. `On which cloud would you like to launch your appliance?`: `Amazon US East 1 - N. Virginia`
+1. `What type of credentials do you want to use?`: `Temporary Credentials`
     * Input your Refinery-Platform AWS Account Access Key & Secret Access Key
-6. Click `Next >`
-7. Underneath `Provide a name for your deployment` specify a new name (This will be used to name EC2 instances used by the cluster)
-8. Provide a password to be able to access the CloudMan web interface and the cluster via ssh underneath: `What Password would you like to use for this CloudMan instance?`
-9. `How Large should the Storage Volume be?`: `600` 
-10. Click the toggle to show `Advanced CloudMan options`
-11. Change the default: `SLURM cluster with Galaxy` to `Do not set cluster type now`
-12. `Shared Cluster String`: `cm-28d680029604c47e24c3a123ca3164aa/shared/2018-09-04--22-23`
-13. `What type of virtual hardware would you like to use?`: `c4.xlarge`
-14. Click the toggle to show `Advanced cloud launch options`
-15. `Which keypair would you like to use for this Virtual Machine?`: Choose your desired keypair
-16. Click the checkbox for `EBS Optimized`
-17. Click `Launch`
-18. [On the next screen wait until the `Status` column shows: `RUNNING` and click the URL underneath the `Access address` column to access your cluster](https://user-images.githubusercontent.com/5629547/35585493-0d1d2f46-05c6-11e8-8570-e32f8c9fff4b.gif)
-19. In the new window or tab, log in with the username: `ubuntu` and the password you have chosen previously (step 8)
-20. Add your cluster name (from step 7) to the newly created Galaxy EBS volume using the AWS console (this makes it a lot easier to identify them later)
-21. Open Route 53 dashboard in AWS console, switch to aws.stemcellcommons.org hosted zone and point the CNAME record (galaxy-{dev,test,prod}.aws.stemcellcommons.org) to the hostname of the master node (to avoid data egress charges)
-22. It will take a few minutes for all the applications to get setup and once that is done, a message popup will inform you that the cluster is ready for use
-23. Configure Auto-Scaling:
+1. Click `Next >`
+1. Underneath `Provide a name for your deployment` specify a new name (This will be used to name EC2 instances used by the cluster)
+1. Provide a password to be able to access the CloudMan web interface and the cluster via ssh underneath: `What Password would you like to use for this CloudMan instance?`
+1. `How Large should the Storage Volume be?`: `600` 
+1. Click the toggle to show `Advanced CloudMan options`
+1. Change the default: `SLURM cluster with Galaxy` to `Do not set cluster type now`
+1. `Shared Cluster String`: `cm-28d680029604c47e24c3a123ca3164aa/shared/2018-09-04--22-23`
+1. `What type of virtual hardware would you like to use?`: `c4.xlarge`
+1. Click the toggle to show `Advanced cloud launch options`
+1. `Which keypair would you like to use for this Virtual Machine?`: Choose your desired keypair
+1. Click the checkbox for `EBS Optimized`
+1. Click `Launch`
+1. [On the next screen wait until the `Status` column shows: `RUNNING` and click the URL underneath the `Access address` column to access your cluster](https://user-images.githubusercontent.com/5629547/35585493-0d1d2f46-05c6-11e8-8570-e32f8c9fff4b.gif)
+1. In the new window or tab, log in with the username: `ubuntu` and the password you have chosen previously (step 8)
+1. Add your cluster name (from step 7) to the newly created Galaxy EBS volume using the AWS console (this makes it a lot easier to identify them later)
+1. It will take a few minutes for all the applications to get setup and once that is done, a message popup will inform you that the cluster is ready for use
+1. Configure Auto-Scaling:
     * In the CloudMan console you should see `Autoscaling is off. Turn on?` Click on the link from the "on" in "Turn on"
     * `Minimum number of worker nodes to maintain`: `0`
     * `Maximum number of worker nodes to maintain` `2`
     * `Type of Nodes(s)` `Custom Instance Type`
     * `Enter a desired instance type`: `m4.2xlarge`
     * Click `Turn autoscaling on`
-24. Navigate to the CloudMan admin console for your cluster (`<cluster IP>/cloud/admin`) and underneath `System controls` click `Switch master to not run jobs`. This will stop the master Node from being an execution host, and will allow for a worker node to be spun up automatically when a job is received.
+1. Navigate to the CloudMan admin console for your cluster (`<cluster IP>/cloud/admin`) and underneath `System controls` click `Switch master to not run jobs`. This will stop the master Node from being an execution host, and will allow for a worker node to be spun up automatically when a job is received.
 
 ### Launching an existing cluster using `Cloud Launch v0.2`:
 * Follow steps 1-6 from [Creating a new cluster using `Cloud Launch v0.2`](#creating-a-new-cluster-using-cloud-launch-v02)
