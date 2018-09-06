@@ -1,5 +1,5 @@
-- Deployment
-  - Creating a new cluster
+- [Deployment](#deployment)
+  - [Creating a new cluster](#creating-a-new-cluster-using-cloud-launch-v02)
   - Launching an existing cluster using
   - Notes
   - Termination
