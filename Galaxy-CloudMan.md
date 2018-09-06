@@ -1,3 +1,14 @@
+- Deployment
+  - Creating a new cluster
+  - Launching an existing cluster using
+  - Notes
+  - Termination
+  - Troubleshooting
+  - Reference
+- Upgrading a cluster
+
+---
+
 ## Deployment
 
 - [Galaxy CloudMan release 17.05](https://github.com/galaxyproject/cloudman/releases/tag/17.05) with [Galaxy release 17.05](https://github.com/galaxyproject/galaxy/releases/tag/v17.05)
