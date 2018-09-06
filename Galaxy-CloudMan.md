@@ -1,6 +1,6 @@
 - [Deployment](#deployment)
   - [Creating a new cluster](#creating-a-new-cluster-using-cloud-launch-v02)
-  - [Launching an existing ("saved") cluster]()
+  - [Launching an existing cluster](#launching-an-existing-cluster-using-cloud-launch-v02)
   - Notes
   - Termination
   - Troubleshooting
