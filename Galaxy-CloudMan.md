@@ -1,11 +1,11 @@
 - [Deployment](#deployment)
   - [Creating a new cluster](#creating-a-new-cluster-using-cloud-launch-v02)
   - [Launching an existing cluster](#launching-an-existing-cluster-using-cloud-launch-v02)
-  - Notes
-  - Termination
-  - Troubleshooting
-  - Reference
-- Upgrading a cluster
+  - [Notes](#notes)
+  - [Termination](#termination)
+- [Upgrading](#upgrading-a-cluster)
+- [Troubleshooting](#troubleshooting)
+- [Reference](#reference)
 
 ---
 
@@ -63,6 +63,10 @@ In the CloudMan Console:
 
 The EC2 instances will be terminated but data will remain to allow relaunching (unless you select the option to delete the cluster).
 
+## Upgrading a cluster:
+- When introducing new Galaxy Tools/Workflows, editing existing ones a cluster upgrade is warranted and a new shared cluster string will have to be created.
+- Please refer to the [CloudMan Upgrade notes here](https://docs.google.com/document/d/1Nt4fcNx6alvCvECIto7PUf-3H5ckuwOZnWL4meodDuI/edit?usp=sharing)
+
 ## Troubleshooting:
 - It may be necessary to use an `instance type` for the master node with at least 4 CPUs for toolshed installations to work properly.
 
@@ -70,3 +74,4 @@ The EC2 instances will be terminated but data will remain to allow relaunching (
 1. [Cloning a shared cluster](https://wiki.galaxyproject.org/CloudMan/Sharing#Cloning_a_shared_cluster)
 1. [Start your cluster](https://wiki.galaxyproject.org/CloudMan/GettingStarted#Step_1:_Start_your_cluster)
 1. [Scott's 17.05 cluster Notes](https://docs.google.com/document/d/1Nt4fcNx6alvCvECIto7PUf-3H5ckuwOZnWL4meodDuI/edit?usp=sharing)
+
