@@ -37,6 +37,7 @@ aws ec2 describe-regions
 you should see JSON output that describes the available regions.
 
 ### Configuration
+For deployment which will have users actively registering for new accounts, the [instructions to set up Google reCAPTCHA ](https://github.com/refinery-platform/refinery-platform/wiki/Google-reCAPTCHA)should be followed. These instructions will guide you in how to acquire the necessary API keys and where to utilize them in the `config.yaml.erb` template.
 
 Follow the [Terraform instructions](https://github.com/refinery-platform/refinery-platform/tree/develop/deployment/terraform#terraform) for creating the portions of our infrastructure currently handled there. These instructions will also guide you in generating the `config.yaml` (from the `config.yaml.erb` template) which is necessary to continue with the [CloudFormation](https://aws.amazon.com/cloudformation/) portion of our infrastructure deployment. 
 
