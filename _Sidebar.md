@@ -11,6 +11,7 @@
 * [Importing Ontologies and Annotations from a pre-imported Neo4J database](Importing-ontologies-and-annotations-from-a-pre-imported-Neo4J-database)
 * [Backup & Restore](Backing-up-a-refinery-instance)
 * [Manage Synonyms for Search](Manage-Synonyms-for-Search)
+* [Google reCAPTCHA](Google-reCAPTCHA)
 
 **Development**
 * [Coding Style Guide](coding-style-guide)
