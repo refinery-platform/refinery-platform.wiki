@@ -1,6 +1,6 @@
 ### TOC:
 - [Acquiring the Keys](https://github.com/refinery-platform/refinery-platform/wiki/Google-reCAPTCHA#acquiring-the-keys)
-- [Utilizing the Keys]()
+- [Utilizing the Keys](https://github.com/refinery-platform/refinery-platform/wiki/Google-reCAPTCHA#utilizing-the-keys)
 
 ---
 
