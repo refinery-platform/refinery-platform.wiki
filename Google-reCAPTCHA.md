@@ -6,7 +6,7 @@
 
 As of PR [#3006](https://github.com/refinery-platform/refinery-platform/pull/3006) being merged, our user registration form now utilizes a reCAPTCHA. 
 
-For local development the two necessary settings: `REFINERY_GOOGLE_RECAPTCHA_SITE_KEY` & `REFINERY_GOOGLE_RECAPTCHA_SECRET_KEY` default to ["test" keys provided by Google](https://developers.google.com/recaptcha/docs/faq) as we don't need this protection in place locally.
+For local development the two necessary settings: `REFINERY_GOOGLE_RECAPTCHA_SITE_KEY` & `REFINERY_GOOGLE_RECAPTCHA_SECRET_KEY` default to ["test" keys provided by Google](https://developers.google.com/recaptcha/docs/faq#id-like-to-run-automated-tests-with-recaptcha-v2-what-should-i-do) as we don't need this protection in place locally.
 
 #### Acquiring the Keys:
 - Navigate to https://www.google.com/recaptcha/admin and log in with a google account
