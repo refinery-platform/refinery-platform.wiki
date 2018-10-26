@@ -56,10 +56,9 @@
 * Do not restart clusters using "Reboot the cluster" option in the Admin console. This results in strange behavior. Shut down the cluster and then bring it up using Cloud Launch instead.
 
 ## Termination
-In the CloudMan Console:
-
-1. Click on _Shut down..._
-1. Click on _Yes, shut down_ to confirm
+In the CloudLaunch V2 interface:
+1. Click on the trash can icon next to your instance
+1. Click on `Delete Permanently and Archive`
 
 The EC2 instances will be terminated but data will remain to allow relaunching (unless you select the option to delete the cluster).
 
