@@ -128,6 +128,12 @@ from itertools import (groupby, chain,
     * the `"""` that ends a multiline docstring should be on a line by itself
     * for one liner docstrings, please keep the closing `"""` on the same line
 * If an opening parenthesis or square bracket is at the end of a line then the closing one should be on a line by itself
+* List Comprehensions:
+  - List comprehensions are an elegant way to define and create lists based on existing lists.
+  - It is generally more compact and faster than normal functions and loops for creating lists.
+  - We should avoid writing very long list comprehensions in one line to ensure that code is user-friendly and easy to debug.
+  - Every list comprehension can be rewritten in for loop, but every for loop can’t be rewritten in the form of list comprehension.
+
 
 # AngularJS and JavaScript
 
