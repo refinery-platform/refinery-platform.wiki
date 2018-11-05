@@ -26,6 +26,9 @@ $ terraform init \
     -backend-config="region=us-east-1"
 ```
 
+- > **NOTE:** When terraform init is re-run with providers already installed, it will use an already-installed provider that meets the constraints in preference to downloading a new version. To upgrade to the latest acceptable version of each provider, run terraform init -upgrade. This command also upgrades to the latest versions of all Terraform modules. https://www.terraform.io/docs/configuration/providers.html#provider-versions
+
+
 Initialize site infrastructure configuration:
 
 ```shell
