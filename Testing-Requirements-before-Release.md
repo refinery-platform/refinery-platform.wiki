@@ -49,6 +49,7 @@
 ### Links
   * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L36)) Login/Logout
   * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L61)) Register
+    * Ensure that a user registration without verification of the Google reCAPTCHA fails
   * Collaboration
     * In the "Groups" panel:
       1. Clicking on one of the group rows should cause the "Members" panel to update
