@@ -30,6 +30,7 @@
 1. `What type of virtual hardware would you like to use?`: `c4.xlarge`
 1. Click the toggle to show `Advanced cloud launch options`
 1. `Which keypair would you like to use for this Virtual Machine?`: Choose your desired keypair
+1. In which placement zone would you like to launch this appliance? Select the availability zone of the Refinery EC2 instance
 1. Click the checkbox for `EBS Optimized`
 1. Click `Launch`
 1. [On the next screen wait until the `Status` column shows: `RUNNING` and click the URL underneath the `Access address` column to access your cluster](https://user-images.githubusercontent.com/5629547/35585493-0d1d2f46-05c6-11e8-8570-e32f8c9fff4b.gif)
@@ -44,6 +45,7 @@
     * `Enter a desired instance type`: `m4.2xlarge`
     * Click `Turn autoscaling on`
 1. Navigate to the CloudMan admin console for your cluster (`<cluster IP>/cloud/admin`) and underneath `System controls` click `Switch master to not run jobs`. This will stop the master Node from being an execution host, and will allow for a worker node to be spun up automatically when a job is received.
+1. Update Route 53 CNAME record of the Galaxy instance (`galaxy-{dev,test,prod}.aws.stemcellcommons.org`) with the hostname of the CloudMan master node
 
 ### Launching an existing cluster using `Cloud Launch v0.2`:
 * Follow steps 1-6 from [Creating a new cluster using `Cloud Launch v0.2`](#creating-a-new-cluster-using-cloud-launch-v02)
