@@ -21,6 +21,7 @@
   - [Tabular Metadata Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#tabular-metadata-tab)
   - [ISATab Metadata Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#isa-tab-metadata-tab)
 - [File Browser](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#file-browser)
+  - [MetaData Revisions](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#metadata-revisions)
   - [Files Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#files-tab)
   - [Analyses Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#analyses-tab)
   - [Visualizations Tab](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#visualizations-tab)
@@ -166,6 +167,12 @@ Upload an ISA archive file by url: [rfc-test.zip](http://data.cloud.refinery-pla
 Upload a non-ISA archive file through this interface by url or file selection, and make sure a reasonable error message is displayed.
 
 ## File Browser
+### Metadata Revisions
+  - UI-based revison: click on the `Modify` button in the top right of the FileBrowser and ensure that you are able to double click on the available cells for editing and make some changes.
+  - Upload Metadata Outside of Refinery: Upload a DataSet, and then click on the `Upload` button in the top right of the Filebrowser to upload an edited version of the same DataSet.
+    - Be sure to check that any edits made outside of the system show in the fileBrowser after the revised submission happens.
+    - Be sure to check that any uploaded datafiles persist when that revised metadata file referenceces them by the same name.
+
 ### Files Tab
   1. Select/Deselect attribute filters
   2. Table Config (wrench button): Select/Deselect different attributes to show
