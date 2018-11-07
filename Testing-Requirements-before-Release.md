@@ -168,8 +168,8 @@ Upload a non-ISA archive file through this interface by url or file selection, a
 
 ## File Browser
 ### Metadata Revisions
-  - UI-based revison: click on the `Modify` button in the top right of the FileBrowser and ensure that you are able to double click on the available cells for editing and make some changes.
-  - Upload Metadata Outside of Refinery: Upload a DataSet, and then click on the `Upload` button in the top right of the Filebrowser to upload an edited version of the same DataSet.
+  - **UI-based revison**: click on the `Modify` button in the top right of the FileBrowser and ensure that you are able to double click on the available cells for editing and make some changes.
+  - **Re-Upload Metadata Edited Outside of Refinery**: Upload a DataSet, and then click on the `Upload` button in the top right of the Filebrowser to upload an edited version of the same DataSet.
     - Be sure to check that any edits made outside of the system show in the fileBrowser after the revised submission happens.
     - Be sure to check that any uploaded datafiles persist when that revised metadata file referenceces them by the same name.
 
