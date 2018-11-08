@@ -3,6 +3,7 @@ Configure the following prerequisites in your AWS account:
 - EC2 key pair (by default named `id_rsa`)
 - an admin e-mail address (for example, `refinery-registration@your-domain.org`) that is verified with [SES](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/Welcome.html). AWS has [instructions for verifying e-mail addresses](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses.html). This e-mail address will appear in the `From:` field of emails that Refinery sends out, and so will need to be verified with SES.
 - (in order to send registration emails) [move your account out of the SES sandbox](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/request-production-access.html)
+- install [jq](https://stedolan.github.io/jq/) v1.6 or higher
 
 For production sites we recommend that you use HTTPS (TLS).
 In which case you will need a domain and a TLS certificate for that domain.
