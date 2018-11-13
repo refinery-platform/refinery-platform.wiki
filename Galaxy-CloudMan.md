@@ -35,7 +35,7 @@
 1. Click `Launch`
 1. [On the next screen wait until the `Status` column shows: `RUNNING` and click the URL underneath the `Access address` column to access your cluster](https://user-images.githubusercontent.com/5629547/35585493-0d1d2f46-05c6-11e8-8570-e32f8c9fff4b.gif)
 1. In the new window or tab, log in with the username: `ubuntu` and the password you have chosen previously (step 8)
-1. Add your cluster name (from step 7) to the newly created Galaxy EBS volume using the AWS console (this makes it a lot easier to identify them later)
+1. Add your cluster name (from step 7) to the newly created Galaxy EBS volume via Volumes on the AWS EC2 Dashboard (this makes it a lot easier to identify them later)
 1. It will take a few minutes for all the applications to get setup and once that is done, a message popup will inform you that the cluster is ready for use
 1. Configure Auto-Scaling:
     * In the CloudMan console you should see `Autoscaling is off. Turn on?` Click on the link from the "on" in "Turn on"
