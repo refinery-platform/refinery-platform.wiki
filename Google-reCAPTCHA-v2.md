@@ -1,6 +1,6 @@
 ### TOC:
-- [Acquiring the Keys](https://github.com/refinery-platform/refinery-platform/wiki/Google-reCAPTCHA#acquiring-the-keys)
-- [Utilizing the Keys](https://github.com/refinery-platform/refinery-platform/wiki/Google-reCAPTCHA#utilizing-the-keys)
+- [Acquiring the Keys](https://github.com/refinery-platform/refinery-platform/wiki/Google-reCAPTCHA-v2#acquiring-the-keys)
+- [Utilizing the Keys](https://github.com/refinery-platform/refinery-platform/wiki/Google-reCAPTCHA-v2#utilizing-the-keys)
 
 ---
 
@@ -19,5 +19,5 @@ For local development the two necessary settings: `REFINERY_GOOGLE_RECAPTCHA_SIT
   - ![screen shot 2018-10-17 at 10 36 55 am](https://user-images.githubusercontent.com/5629547/47094207-bf841880-d1f8-11e8-87d9-5160821c41d7.png)
 - These values should then be used to populate the corresponding keys (`REFINERY_GOOGLE_RECAPTCHA_SITE_KEY` & `REFINERY_GOOGLE_RECAPTCHA_SECRET_KEY`) in [`config.yaml.erb`](https://github.com/refinery-platform/refinery-platform/blob/master/deployment/aws-config/config.yaml.erb)
 - You are now all set to commence your AWS deployment!
-- Once your Refinery instance is deployed, the instance's user registration form will be reCAPTCHA-fied!
+- Once your Refinery instance is deployed, the instance's user registration form will be reCAPTCHA-v2-ified!
   - ![screen shot 2018-09-18 at 4 00 21 pm](https://user-images.githubusercontent.com/5629547/45713041-fa445380-bb5b-11e8-995e-d90462aa3381.png)
