@@ -1,13 +1,5 @@
 ## Quick start
-[Install the AWS CLI as per AWS instructions](http://docs.aws.amazon.com/cli/latest/userguide/installing.html). Configure the AWS CLI with the Access Key ID, the Secret Access Key for the IAM account that you are going to use to deploy Refinery (enter `us-east-1` for the region):
-```shell
-$ aws configure
-```
-
-Install [Terraform](https://www.terraform.io) v0.11, for example:
-```shell
-$ brew install terraform
-```
+Prerequisite: [Terraform](https://www.terraform.io) v0.11 and git v2.17.1+
 
 Download Refinery code:
 ```shell
@@ -23,6 +15,11 @@ $ mkvirtualenv -a $(pwd) refinery-deployment
 Install deployment tools (assumes header files for Python are installed):
 ```bash
 $ pip install -r deployment/requirements.txt
+```
+
+[Install the AWS CLI as per AWS instructions](http://docs.aws.amazon.com/cli/latest/userguide/installing.html). Configure the AWS CLI with the Access Key ID, the Secret Access Key for the IAM account that you are going to use to deploy (enter `us-east-1` for the region):
+```shell
+$ aws configure
 ```
 
 Create `deployment/terraform/live/terraform.tfvars` and configure the site name, for example:
