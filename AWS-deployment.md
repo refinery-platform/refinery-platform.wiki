@@ -1,4 +1,52 @@
 ## Quick start
+[Install the AWS CLI as per AWS instructions](http://docs.aws.amazon.com/cli/latest/userguide/installing.html). Configure the AWS CLI with the Access Key ID, the Secret Access Key for the IAM account that you are going to use to deploy Refinery (enter `us-east-1` for the region):
+```shell
+$ aws configure
+```
+
+Install [Terraform](https://www.terraform.io) v0.11, for example:
+```shell
+$ brew install terraform
+```
+
+Download Refinery code:
+```shell
+$ git clone git@github.com:parklab/refinery-platform.git
+```
+
+Create a Python 2.7 virtual environment (optional but recommended, assumes `virtualenvwrapper` is installed):
+```bash
+$ cd refinery-platform/deployment
+$ mkvirtualenv -a $(pwd) refinery-deployment
+```
+
+Install deployment tools (assumes header files for Python are installed):
+```bash
+$ pip install -r deployment/requirements.txt
+```
+
+Create `deployment/terraform/live/terraform.tfvars` and configure the site name, for example:
+```HCL
+site_domain = "www.example.org"
+``` 
+
+Create S3 bucket to store Terraform config and initialize Terraform:
+```shell
+$ aws s3 mb s3://<terraform-bucket-name> --region us-east-1
+$ cd deployment/terraform/live
+$ terraform init -upgrade -backend-config="bucket=<terraform-bucket-name>" -backend-config="region=us-east-1"
+```
+
+Create site infrastructure (note that you will incur AWS charges even if you have free tier available):
+```shell
+$ terraform apply
+```
+
+Set up a CNAME or AWS Alias record for the `site_domain` with the host name of the Elastic Load Balancer.
+
+Once the site is fully provisioned (35-45 minutes) open `site_domain` in your web browser.
+
+## Production deployment
 Configure the following prerequisites in your AWS account:
 - EC2 key pair (by default named `id_rsa`)
 - an admin e-mail address (for example, `refinery-registration@your-domain.org`) that is verified with [SES](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/Welcome.html). AWS has [instructions for verifying e-mail addresses](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses.html). This e-mail address will appear in the `From:` field of emails that Refinery sends out, and so will need to be verified with SES.
@@ -8,25 +56,11 @@ Configure the following prerequisites in your AWS account:
 For production sites we recommend that you use HTTPS (TLS).
 In which case you will need a domain and a TLS certificate for that domain.
 Certificates can be obtained from Amazon Web Services;
-they are free of charge,
-but the domain administrator must approve the request.
+they are free of charge, but the domain administrator must approve the request.
 See [AWS Certificate Manager documentation](https://aws.amazon.com/certificate-manager/) for details.
 Note: if you already have a TLS certificate, that's okay too.
 You do not need to obtain your TLS certificate from Amazon, but it must be registered in the AWS Certificate Manager.
 
-Clone the code:
-```shell
-git clone git@github.com:parklab/refinery-platform.git
-cd refinery-platform/deployment
-```
-Install the deployment tools:
-```shell
-pip install -r requirements.txt
-```
-[Install the AWS CLI as per AWS instructions](http://docs.aws.amazon.com/cli/latest/userguide/installing.html). Configure the AWS CLI with the Access Key ID, the Secret Access Key for the IAM account that you are going to use to create the stack (enter `us-east-1` for the region):
-```shell
-aws configure
-```
 
 Check that you're AWS credentials are configured properly.
 Try running the command:
