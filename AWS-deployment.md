@@ -17,7 +17,7 @@ Install deployment tools (assumes header files for Python are installed):
 $ pip install -r deployment/requirements.txt
 ```
 
-[Install the AWS CLI as per AWS instructions](http://docs.aws.amazon.com/cli/latest/userguide/installing.html). Configure the AWS CLI with the Access Key ID, the Secret Access Key for the IAM account that you are going to use to deploy (enter `us-east-1` for the region):
+Configure AWS CLI with the Access Key ID, the Secret Access Key for the IAM account that you are going to use to deploy (enter `us-east-1` for the region):
 ```shell
 $ aws configure
 ```
