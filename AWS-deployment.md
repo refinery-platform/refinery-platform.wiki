@@ -34,14 +34,14 @@ $ cd deployment/terraform/live
 $ terraform init -upgrade -backend-config="bucket=<terraform-bucket-name>" -backend-config="region=us-east-1"
 ```
 
-Create site infrastructure (note that you will incur AWS charges even if you have free tier available):
+Deploy (note that you will incur AWS charges even if you have free tier available):
 ```shell
 $ terraform apply
 ```
 
 Set up a CNAME or AWS Alias record for the `site_domain` with the host name of the Elastic Load Balancer.
 
-Once the site is fully provisioned (35-45 minutes) open `site_domain` in your web browser.
+Once the web app EC2 instance is fully provisioned (35-40 minutes) open `site_domain` in your web browser.
 
 ## Production deployment
 Configure the following prerequisites in your AWS account:
