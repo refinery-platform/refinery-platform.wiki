@@ -8,22 +8,16 @@ Install Terraform using Homebrew (on OS X):
 $ brew install terraform
 ```
 
-Create S3 bucket (if doesn't already exist) to store Terraform infrastructure states and enable versioning on it:
-
+Create S3 bucket (if doesn't already exist) to store Terraform infrastructure states:
 ```shell
 $ aws s3 mb s3://<state-bucket-name> --region us-east-1
-$ aws s3api put-bucket-versioning \
-    --bucket <state-bucket-name> --versioning-configuration Status=Enabled
 ```
 
 Note: all commands below should be executed from `deployment/terraform/live` directory.
 
 Initialize Terraform (once per repo clone):
-
 ```shell
-$ terraform init \
-    -backend-config="bucket=<state-bucket-name>" \
-    -backend-config="region=us-east-1"
+$ terraform init -upgrade -backend-config="bucket=<state-bucket-name>" -backend-config="region=us-east-1"
 ```
 
 - > **NOTE:** When terraform init is re-run with providers already installed, it will use an already-installed provider that meets the constraints in preference to downloading a new version. To upgrade to the latest acceptable version of each provider, run terraform init -upgrade. This command also upgrades to the latest versions of all Terraform modules. https://www.terraform.io/docs/configuration/providers.html#provider-versions
