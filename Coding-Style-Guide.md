@@ -30,15 +30,15 @@
  * camelCase for JavaScript and JSON
 * [command line style checking tool](https://pypi.python.org/pypi/pep8)
 * Preferences for hanging indentation and brackets
-``` 
-// preferred:
-    { 'mouse': 'abc'
-      'dog': 'cbd' }
-// followed-by:
-    {
-      'mouse': 'abc', 
-      'dog': 'cbd'
-    }
+```python
+      # preferred
+          { 'mouse': 'abc'
+            'dog': 'cbd' }
+      # followed-by
+          {
+            'mouse': 'abc', 
+            'dog': 'cbd'
+          }
 ```
 
 
