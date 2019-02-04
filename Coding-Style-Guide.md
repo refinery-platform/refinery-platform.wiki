@@ -29,6 +29,18 @@
  * [PEP 0008](https://www.python.org/dev/peps/pep-0008/#naming-conventions) for Python
  * camelCase for JavaScript and JSON
 * [command line style checking tool](https://pypi.python.org/pypi/pep8)
+* Preferences for hanging indentation and brackets
+``` 
+// preferred:
+    { 'mouse': 'abc'
+      'dog': 'cbd' }
+// followed-by:
+    {
+      'mouse': 'abc', 
+      'dog': 'cbd'
+    }
+```
+
 
 # Design patterns
 * Follow [The Twelve-Factor App](http://12factor.net/) methods:
