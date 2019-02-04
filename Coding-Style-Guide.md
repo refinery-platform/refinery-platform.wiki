@@ -29,7 +29,7 @@
  * [PEP 0008](https://www.python.org/dev/peps/pep-0008/#naming-conventions) for Python
  * camelCase for JavaScript and JSON
 * [command line style checking tool](https://pypi.python.org/pypi/pep8)
-* Preferences for hanging indentation and brackets
+* Hanging indentation and brackets
 ```python
       # preferred
           { 'mouse': 'abc'
