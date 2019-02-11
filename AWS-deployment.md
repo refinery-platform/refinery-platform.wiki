@@ -35,7 +35,7 @@ $ terraform init -upgrade -backend-config="bucket=<terraform-bucket-name>" -back
 ```
 Create new terraform workspace (with a meaningful name based on deployment)
 ```shell
-$ terraform workspace new <new-name>
+$ terraform workspace new <meaningful-name>
 ```
 
 Deploy (note that you will incur AWS charges even if you have free tier available):
