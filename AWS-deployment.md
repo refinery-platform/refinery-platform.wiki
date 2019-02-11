@@ -43,7 +43,7 @@ Deploy (note that you will incur AWS charges even if you have free tier availabl
 $ terraform apply
 ```
 
-Set up a CNAME or AWS Alias record for the `site_domain` with the host name of the Elastic Load Balancer.
+Set up a CNAME or AWS Alias record for the `site_domain` terraform variable with the host name of the Elastic Load Balancer.
 
 Once the web app EC2 instance is fully provisioned (35-40 minutes) open `site_domain` in your web browser.
 
