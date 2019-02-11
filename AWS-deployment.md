@@ -33,6 +33,7 @@ $ aws s3 mb s3://<terraform-bucket-name> --region us-east-1
 $ cd deployment/terraform/live
 $ terraform init -upgrade -backend-config="bucket=<terraform-bucket-name>" -backend-config="region=us-east-1"
 ```
+Create new terraform workspace (with a meaningful name based on deployment) ```terraform workspace new <new-name>```
 
 Deploy (note that you will incur AWS charges even if you have free tier available):
 ```shell
