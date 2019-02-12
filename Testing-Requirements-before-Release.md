@@ -51,34 +51,15 @@
   * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L36)) Login/Logout
   * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L61)) Register
     * Ensure that a user registration without verification of the Google reCAPTCHA fails
-  * Collaboration
-    * In the "Groups" panel:
-      1. Clicking on one of the group rows should cause the "Members" panel to update
-      2. If you are a manager, that should be indicated in the "Permission" column
-      3. Add Group (form validations should catch duplicate names and too short names)
-      4. Check Group Edit
-         * If a group manager, check deletion of group
-         * If just a member, leave the group (You will need to ask another user to invite you to their Group to test this. You may also register another user, and invite that user to a Group you manage and test this functionality with the newly invited user.)
-    * In the "Members" panel:
-      1. Member links should go to user's profile
-      2. Permissions column should have "manager" as appropriate
-      3. Add members by email address (confirm that form validation catches invalid emails)
-         * The "Pending Invitations" panel should update
-      4. Members Edit
-         * Check remove and demote actions
-    * Pending Invitations
-      1. After inviting new members, check revoke and resend capability
-  * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L69)) Statistics 
+  * My Dashboard
     * Make sure info display correctly
   * About
     * Make sure info display correctly
-  * User Name redirect to profile (should edit profile)
   * Global analysis popover
     * Hover over icon, tooltip should appear 
     * Should open when icon is clicked
     * Click outside of popover to close
-### Tutorials
-  * Make sure you can run through each of the tutorials from `Help ?` in the navbar
+  * User Name redirect to profile (should edit profile)
 ## Exploration Page
 ### Satori
   * Follow the manual testing steps for the Satori repository exploration code illustrated at [this link](https://github.com/refinery-platform/refinery-platform/wiki/SATORI-Test-Protocol).
