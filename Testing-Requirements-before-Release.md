@@ -11,7 +11,7 @@
 - [Navbar](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#navbar)
   - [Links](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#links)
   - [Tutorials](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#tutorials)
-- [Landing Page](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#landing-page)
+- [Exploration](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#exploration-page)
   - [Satori](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#satori)
   - [Datasets Panel](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#data-sets-panel)
   - [Analysis Panel](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#analysis-panel)
@@ -79,7 +79,7 @@
     * Click outside of popover to close
 ### Tutorials
   * Make sure you can run through each of the tutorials from `Help ?` in the navbar
-## Landing Page
+## Exploration Page
 ### Satori
   * Follow the manual testing steps for the Satori repository exploration code illustrated at [this link](https://github.com/refinery-platform/refinery-platform/wiki/SATORI-Test-Protocol).
 
