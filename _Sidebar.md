@@ -27,7 +27,6 @@
 * [Neo4J](Neo4J)
 * [Creating the Changelog](Creation-of-CHANGELOG.md)
 * [Resources](developer-resources)
-* [AWS](AWS)
 * [AWS deployment](AWS-deployment)
 * [Terraform](Terraform)
 * [AWS backups](AWS-backups)
