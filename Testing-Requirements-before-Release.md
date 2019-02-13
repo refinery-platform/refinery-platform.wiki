@@ -264,14 +264,7 @@ Upload a non-ISA archive file through this interface by url or file selection, a
     * Launch Analysis
     * After a successful Analysis, ensure that you get 3 Derived Data files (.pdf, .bedgraph, .bigwig) for each input FASTQ pair that was analyzed
 
-### [Visualizations](https://github.com/refinery-platform/visualization-tools):
-* #### **[Higlass](https://github.com/scottx611x/refinery-higlass-docker)**
-  * Upload [higlass-sample-data.csv](https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/higlass-sample/higlass-sample-data.csv)
-  * Open tool panel and select `Higlass`
-  * Select both files in the Dataset and launch Higlass
-  * (Currently it make take a second or require a refresh for the grey Track adding bar to show up in HiGlass, but once its showing click the `+`, click "Center", click on the name of the file()s you've uploaded, click "Submit"
-  * You should see a heatmap displayed
-  
+### [Visualizations](https://github.com/refinery-platform/visualization-tools):  
 * #### **[IGV](https://github.com/refinery-platform/docker_igv_js)**
   * Navigate to a DataSet with successful RNA-Seq Analyses run upon it
   * Open tool panel and select `IGV`
