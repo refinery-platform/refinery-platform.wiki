@@ -63,11 +63,20 @@
   * User Name redirect to profile (should edit profile)
 ## Landing Page
   * Intro Section
+     - Instance name is correct in header 
+     - Markdown looks correct
   * Video Carousel
+     - Should be able to nav through videos
   * About Section
+    - Markdown looks correct
   * Files Chart
+    - Able to switch attributes
+    - Links to the filtered user/files
   * Tools List
+    - Displays correctly 
+    - Workflow's link work 
   * Twitter Feed
+    - Displays correctly
 ## Exploration Page
 ### Satori
   * Follow the manual testing steps for the Satori repository exploration code illustrated at [this link](https://github.com/refinery-platform/refinery-platform/wiki/SATORI-Test-Protocol).
