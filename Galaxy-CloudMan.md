@@ -46,6 +46,7 @@
     * Click `Turn autoscaling on`
 1. Navigate to the CloudMan admin console for your cluster (`<cluster IP>/cloud/admin`) and underneath `System controls` click `Switch master to not run jobs`. This will stop the master Node from being an execution host, and will allow for a worker node to be spun up automatically when a job is received.
 1. Update Route 53 CNAME record of the Galaxy instance (`galaxy-{dev,test,prod}.aws.stemcellcommons.org`) with the hostname of the CloudMan master node (via AWS Route 53 Dashboard)
+1. Update refinery instance to communicate to this cluster. 
 
 ### Launching an existing cluster using `Cloud Launch v0.2`:
 * Follow steps 1-6 from [Creating a new cluster using `Cloud Launch v0.2`](#creating-a-new-cluster-using-cloud-launch-v02)
