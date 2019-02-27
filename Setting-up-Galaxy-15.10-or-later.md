@@ -162,7 +162,7 @@ Destination     Gateway         Genmask         Flags   MSS Window  irtt Iface
 
 Look for the entry with the destination `0.0.0.0` and copy the _Gateway_ address. Next you have to edit your galaxy_connector instance's base URL. For example `http://192.168.50.1:8080` --> `http://10.0.2.2:8080`.
 
-###Adding a Galaxy instance & Creating a WorkflowEngine
+### Adding a Galaxy instance & Creating a WorkflowEngine
 
 Before you can import _Workflows_ from a Galaxy installation into Refinery, the following requirements have to be met:
 
