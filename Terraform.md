@@ -29,16 +29,13 @@ Initialize site infrastructure configuration:
 $ terraform workspace new <workspace-name>
 ```
 Note: <workspace-name> will be used as a prefix for naming infrastructure resources like S3 buckets.
-It will appear in `config.yaml` as `S3_BUCKET_NAME_BASE`.
 
 Create site infrastructure resources on AWS (or update if exists):
 
 ```shell
 $ terraform apply
 ```
-1. check that proposed actions are correct before typing `yes` to confirm
-1. copy `identity_pool_id`, `public_subnet_id`, `rds_db_subnet_group_name`, `s3_bucket_name_base` and `vpc_id` from Terraform output to `config.yaml`
-1. follow the [instructions to create the main stack](https://github.com/refinery-platform/refinery-platform/wiki/AWS-deployment) (until main stack is converted to Terraform)
+check that proposed actions are correct before typing `yes` to confirm
 
 ---
 
