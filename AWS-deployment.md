@@ -1,5 +1,5 @@
 ## Quick start
-Prerequisite: [Terraform](https://www.terraform.io) v0.11 and git v2.17.1+
+Prerequisite: [Terraform](https://www.terraform.io) v0.11, git v2.17.1+ and [jq](https://stedolan.github.io/jq/) v1.6+
 
 Download Refinery code:
 ```shell
@@ -48,86 +48,32 @@ Set up a CNAME or AWS Alias record for the `site_domain` terraform variable with
 Once the web app EC2 instance is fully provisioned (35-40 minutes) open `site_domain` in your web browser.
 
 ## Production deployment
-Configure the following prerequisites in your AWS account:
+Configure the following prerequisites in your AWS account in addition to the quick start setup:
 - EC2 key pair for SSH access to the app server instance
 - admin e-mail address (for example, `refinery-admin@example.org`) that is verified with [SES](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/Welcome.html). AWS has [instructions for verifying e-mail addresses](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses.html). This e-mail address will appear in the `From:` field of emails that Refinery sends out, and so will need to be verified with SES.
 - [move your account out of the SES sandbox](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/request-production-access.html) in order to be able to send email notification from the app server instance
-- install [jq](https://stedolan.github.io/jq/) v1.6 or higher (optional)
+- obtain a TLS certificate for the hostname you will be using for `site_domain` in `terraform.tfvars` and add it to the AWS Certificate Manager.
+- obtain and configure [Google reCAPTCHA v2](https://github.com/refinery-platform/refinery-platform/wiki/Google-reCAPTCHA-v2)
 
-Obtain a TLS certificate for the hostname you will be using for `site_domain` in `terraform.tfvars` and add it to the AWS Certificate Manager.
-
-Obtain and configure [Google reCAPTCHA v2](https://github.com/refinery-platform/refinery-platform/wiki/Google-reCAPTCHA-v2)
-
-### Configuration
-
-Follow the [Terraform instructions](https://github.com/refinery-platform/refinery-platform/tree/develop/deployment/terraform#terraform) for creating the portions of our infrastructure currently handled there. These instructions will also guide you in generating the `config.yaml` (from the `config.yaml.erb` template) which is necessary to continue with the [CloudFormation](https://aws.amazon.com/cloudformation/) portion of our infrastructure deployment. 
-
-The `ADMIN`, `DEFAULT_FROM_EMAIL`, and `SERVER_EMAIL` entries should be an e-mail address that the AWS account is allowed to send e-mail from:
-```yaml
-ADMIN: "refinery-registration@example.org"
-DEFAULT_FROM_EMAIL: "refinery-registration@example.org"
-SERVER_EMAIL: "refinery-registration@example.org"
-```
-
-#### Tagging ####
-Tags can be used for anything, but are often used for separate billing cost-centers.
-Copy `aws-config/tags.yaml.template` to `aws-config/tags.yaml`. Make sure to provide values for all the keys or remove entries that are not applicable for your environment.
-
-Tags and values for Refinery Platform and Stem Cell Commons projects' internal use:
-```
-department: {dbmi,hsph}
-environment: {dev,test,prod}
-project: {scc,higlass,satori,...}
-product: {refinery,cloudman}
-subproduct: platform
-```
+Configure Terraform variables (`terraform.tfvars`):
+- `django_admin_email`, `django_default_from_email`, and `django_server_email` entries should be an e-mail address that the AWS account is allowed to send e-mail from
+- `tags`:
+  - `owner`: email from your local Github config will be used unless set here
+  - `terraform: true` is always added to all resources that support tags
+  - `Name` is set using the workspace name as prefix
 
 ### Launching
-Follow the instructions [here](https://github.com/refinery-platform/refinery-platform/wiki/Terraform) to create the terraform-specific AWS assets needed for a cloud deployment. Currently, some of these outputs need to be passed along to CloudFormation (`config.yaml`) which can be done manually after running `terraform apply` or with an [`erb` template approach](https://github.com/refinery-platform/refinery-platform/blob/develop/deployment/terraform/README.md) automatically
+Follow the instructions [here](https://github.com/refinery-platform/refinery-platform/wiki/Terraform) to create the terraform-specific AWS assets needed for a cloud deployment.
 
-Create the main app stack; in `deployment` directory:
-```shell
-$ python stack.py create
-```
-
-If you have multiple stacks in the same AWS account, it will be useful to note how you can refer to this stack again (for example, to delete it).
-Each stack has a unique and very long identifier, which is output by the `create-stack` command;
-each stack has a unique name which you chose earlier and set `STACK_NAME` to (`python stack.py name` will extract this name from the config file and show you).
-
-Create a Route 53 record using the `SITE_URL` from `config.yaml` to point to the ELB DNS name:
+Create a Route 53 record using the `site_url` from `terraform.tfvars` to point to the ELB DNS name:
 * Type: `A - IPv4 address`
 * Alias: `Yes`
 * Alias Target: `<ELB load balancer name>`
 * Routing Policy: `Simple`
 * Evaluate Target Health: `No`
 
-## Deleting a Stack
-
-`aws cloudformation describe-stacks` will show all the stacks in the AWS account
-
-Note: as a temp workaround, you should stop EC2 instance before deleting the stack to [avoid errors and potential data loss](https://github.com/refinery-platform/refinery-platform/issues/1722)
-
-```shell
-$ aws cloudformation delete-stack --stack-name StackNameHere
-```
-
-The `DeletionPolicy` applied to the stack means that before the RDS and the data volume EBS are destroyed, snapshots are taken.
-__These snapshots persist forever and will be charged to your AWS bill.__
-There are limits to the number of manual (RDS) snapshots an account can have, and these snapshots are counted as manual.
-If you reach this limit you will not be able to fully delete the stack; delete some snapshots and you should be able to proceed.
-
-The `{STACK_NAME}-log` and `{STACK_NAME}-media` buckets will retained and should be deleted manually before re-launching the storage stack.
-
-If you do not need the data then you do not need the snapshots and you should delete them to avoid being billed for them.
-
-To snapshot from the CLI (deliberate syntax error because you must supply the snapshot identifier):
-```
-aws rds create-db-snapshot --db-instance-identifier rds-refinery --db-snapshot-identifier
-```
-
-(there are similar commands for snapshotting an EBS, but the only time I (@drj) did it, I used the Web UI)
-
-Delete Terraform stack; in `deployment/terraform/live` directory:
+### Deleting
+In `deployment/terraform/live` directory:
 ```shell
 $ terraform workspace select <workspace-name>
 $ terraform destroy
@@ -166,6 +112,11 @@ To update system and/or CloudFormation configuration it is necessary to delete a
 * Cleanup unused EBS and RDS snapshots
 
 ## Troubleshooting
-* Output of deployment scripts (Bash and Puppet) is stored in `/var/log/cloud-init-output.log`
-* Puppet manifest can be (re-)applied by running: `sudo /usr/bin/puppet apply --modulepath=/srv/refinery-platform/deployment/modules /srv/refinery-platform/deployment/manifests/aws.pp`
+* Output of the user-data script (Bash and Puppet) is stored in `/var/log/cloud-init-output.log`
+* To rerun deployment process:
+```
+sudo su -
+wget http://169.254.169.254/latest/user-data
+sh ./user-data
+```
 * Check that your AWS credentials are configured properly: `aws ec2 describe-regions`
