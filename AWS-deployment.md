@@ -89,7 +89,13 @@ $ terraform workspace delete <workspace-name>
 ```
 See [Terraform wiki page](https://github.com/refinery-platform/refinery-platform/wiki/Terraform) for more details.
 
-## Updating the stack
+### Updating
+1. Take a snapshot of the app server EBS volume
+1. Update `terraform.tfvars` with this new EBS volume snapshot ID
+1. `terraform apply`
+1. Delete the old EBS volume (and optionally its snapshot) that was detached from the app server
+
+## Updating the app server instance
 1. Copy [`fabricrc.sample`](https://github.com/parklab/refinery-platform/blob/develop/fabricrc.sample) to your `$HOME` dir on the [host where you've configured your deployment environment](https://github.com/parklab/refinery-platform#configure-deployment-environment-on-the-host); set `test_branch` to the actual release branch (for example: `release-1.3.0`).
 1. Obtain Refinery EC2 test instance public IP and assign it to `test_host` (and so on for other hosts if necessary).
 1. Run `fab test update` to update the `test_host` (from `refinery-deployment` virtual environment).
