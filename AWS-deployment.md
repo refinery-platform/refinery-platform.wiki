@@ -93,7 +93,8 @@ See [Terraform wiki page](https://github.com/refinery-platform/refinery-platform
 1. Take a snapshot of the app server EBS volume
 1. Update `terraform.tfvars` with this new EBS volume snapshot ID
 1. `terraform apply`
-1. Delete the old EBS volume (and optionally its snapshot) that was detached from the app server
+1. Delete the EBS volume if it was replaced by a new one and detached from the app server
+1. Delete the EBS volume snapshot
 
 ## Updating the app server instance
 1. Copy [`fabricrc.sample`](https://github.com/parklab/refinery-platform/blob/develop/fabricrc.sample) to your `$HOME` dir on the [host where you've configured your deployment environment](https://github.com/parklab/refinery-platform#configure-deployment-environment-on-the-host); set `test_branch` to the actual release branch (for example: `release-1.3.0`).
