@@ -90,6 +90,7 @@ $ terraform workspace delete <workspace-name>
 See [Terraform wiki page](https://github.com/refinery-platform/refinery-platform/wiki/Terraform) for more details.
 
 ### Updating
+1. Stop the app server instance
 1. Take a snapshot of the app server EBS volume
 1. Update `terraform.tfvars` with this new EBS volume snapshot ID
 1. `terraform apply`
