@@ -97,42 +97,10 @@ see https://wiki.galaxyproject.org/Tool%20Shed)
 > ### Note
 > _These instructions assume that the user has background knowledge in creating environment variables for their respective OS_.
 
-1. Create an environment variable called `GALAXY_DATABASE_DIR` on your host OS and set it to the database directory of your Galaxy instance, i.e. `<BASEPATH>/galaxy/database`. This directory will be mapped into the VM to give Refinery direct access to the files of your Galaxy instance.
-
 1. _Optional_:  Create an environment variable called `REFINERY_VM_TRANSFER_DIR` and set it to a directory of your choice. This directory will be mapped into the VM and can be used to transfer data between the host and the VM and vice versa, e.g. for bulk import of datasets that are residing on the host into your Refinery instance.
 1. Restart your VM with `vagrant reload` to make the above changes effective.
 
-**Creating an Env. Variable (OSX):** 
-```bash
-export GALAXY_DATABASE_DIR=<BASEPATH>/galaxy/database/
-```
-
-**Pro-Tip:** If you don't want to pollute your global environmental space, you can utilize virtualenv's _postactivate_ hook.
-
-1. `workon refinery-deployment`
-2. `nano $VIRTUAL_ENV/bin/postactivate`
-3. Add the following and make sure you adjust the path to the location of your galaxy's db.
-
-   ```bash
-   if [[ -n $GALAXY_DATABASE_DIR ]]
-   then
-       export GALAXY_DATABASE_DIR_BACKUP=$GALAXY_DATABASE_DIR
-   fi
-   export GALAXY_DATABASE_DIR=/path/to/galaxy/database
-   ```
-
-4. `nano $VIRTUAL_ENV/bin/predeactivate`
-5. Add the following
-
-   ```bash
-   if [[ -n $GALAXY_DATABASE_DIR_BACKUP ]]
-   then
-       export GALAXY_DATABASE_DIR=$GALAXY_DATABASE_DIR_BACKUP
-       unset GALAXY_DATABASE_DIR_BACKUP
-   else
-       unset GALAXY_DATABASE_DIR
-   fi
-   ```
+**Pro-Tip:** If you don't want to pollute your global environmental space, you can utilize virtualenv's _postactivate_ hook (`$VIRTUAL_ENV/bin/postactivate`).
 
 ## Configure Refinery and Import Workflows
 
@@ -148,9 +116,8 @@ Api url: api
 Api key: <APIKEY>
 Description: admin account
 ```
-Check _Local Download_ and use the API key generated in the Galaxy instance for `<APIKEY>`.
 
-**Trouble shooting:** If you have problems importing workflows using `./manage.py import_workflows` because the importer doesn't seem to be able to connect to Galaxy then your gateway's address might be wrong. To find out what the actual address of your gate way is run `netstat -rn`. This will print something like this:
+**Troubleshooting:** If you have problems importing workflows using `./manage.py import_workflows` because the importer doesn't seem to be able to connect to Galaxy then your gateway's address might be wrong. To find out what the actual address of your gate way is run `netstat -rn`. This will print something like this:
 
 ```bash
 Kernel IP routing table
