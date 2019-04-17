@@ -13,7 +13,6 @@
   - [Tutorials](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#tutorials)
 - [Landing Page](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#landing-page)
 - [Exploration](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#exploration-page)
-  - [Satori](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#satori)
   - [Datasets Panel](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#data-sets-panel)
   - [Analysis Panel](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#analysis-panel)
   - [Workflow Panel](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#workflow-panel)
