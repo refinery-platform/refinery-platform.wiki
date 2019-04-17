@@ -6,8 +6,6 @@
 * [Galaxy CloudMan](Galaxy-CloudMan)
 * [Annotating & Importing Refinery Tools](Annotating-&-Importing-Refinery-Tools)
 * [Batch Import ISA-Tabs](import-isatabs)
-* [Importing Ontologies and Annotations](Importing-ontologies-and-annotations)
-* [Importing Ontologies and Annotations from a pre-imported Neo4J database](Importing-ontologies-and-annotations-from-a-pre-imported-Neo4J-database)
 * [Backup & Restore](Backing-up-a-refinery-instance)
 * [Manage Synonyms for Search](Manage-Synonyms-for-Search)
 * [Google reCAPTCHA v2](Google-reCAPTCHA-v2)
