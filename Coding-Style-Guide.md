@@ -72,6 +72,8 @@
 * URL v. header:
   * If it changes the logic you write to handle the response, put it in the URL.
   * If it doesn’t change the logic for each response, like OAuth info, put it in the header.
+* Query params and form data field names should be snake_case
+* View set names should be singular
 
 Resources:
 * [White House Web API Standards](https://github.com/WhiteHouse/api-standards)
