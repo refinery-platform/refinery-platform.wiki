@@ -2,7 +2,6 @@
 
 **Administration**
 * [Operations](operations)
-* [Global Settings](global-settings)
 * [Setting Up Galaxy](Setting-up-Galaxy-15.10-or-later)
 * [Galaxy CloudMan](Galaxy-CloudMan)
 * [Annotating & Importing Refinery Tools](Annotating-&-Importing-Refinery-Tools)
