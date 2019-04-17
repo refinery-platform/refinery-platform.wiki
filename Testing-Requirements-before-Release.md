@@ -72,10 +72,6 @@
     - Workflow's link work 
   * Twitter Feed
     - Displays correctly
-## Exploration Page
-### Satori
-  * Follow the manual testing steps for the Satori repository exploration code illustrated at [this link](https://github.com/refinery-platform/refinery-platform/wiki/SATORI-Test-Protocol).
-
 ### Data Sets Panel
   * Check Links
     1. ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L98)) Collapse / expand preview
