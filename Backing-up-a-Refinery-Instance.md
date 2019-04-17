@@ -54,31 +54,6 @@ $ pg_dump -Fc refinery > /vagrant/transfer/backup/postgresql/refinery.dump
 ```bash
 $ rsync -azP /vagrant/media/file_store/ /vagrant/transfer/backup/file_store
 ```
-
-### Neo4J
-
-Refinery is using Neo4J's community server, which does not come with a dedicated backup solution. Thus, we suggest following [Stefan Armbruster's recommendation][neo4j-backup]:
-
-1. Shut down Neo4J
-
-   ```bash
-   $ supervisorctl stop neo4j
-   ```
-
-2. Backup `graph.db`
-
-   ```bash
-   $ rsync -azP /opt/neo4j/data/graph.db/ /vagrant/transfer/backups/neo4j
-   ```
-
-3. Restart Neo4J
-
-   ```bash
-   $ supervisorctl start neo4j
-   ```
-
----
-
 # Restore
 
 Follow the instructions regarding the [installation](..#installing-and-launching-for-development) of Refinery first and make sure that you replace your backed up settings before provisioning the vm. Then restore the other data step by step.
