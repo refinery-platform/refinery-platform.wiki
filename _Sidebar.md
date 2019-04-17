@@ -22,7 +22,6 @@
 * [Solr](Solr-development)
 * [Celery](Celery-development)
 * [Creating the Changelog](Creation-of-CHANGELOG.md)
-* [Resources](developer-resources)
 * [AWS deployment](AWS-deployment)
 * [Terraform](Terraform)
 * [AWS backups](AWS-backups)
