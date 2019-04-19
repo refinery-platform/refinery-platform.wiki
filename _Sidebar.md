@@ -7,7 +7,6 @@
 * [Annotating & Importing Refinery Tools](Annotating-&-Importing-Refinery-Tools)
 * [Batch Import ISA-Tabs](import-isatabs)
 * [Backup & Restore](Backing-up-a-refinery-instance)
-* [Manage Synonyms for Search](Manage-Synonyms-for-Search)
 * [Google reCAPTCHA v2](Google-reCAPTCHA-v2)
 
 **Development**
