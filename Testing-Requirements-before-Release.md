@@ -72,33 +72,6 @@
     - Workflow's link work 
   * Twitter Feed
     - Displays correctly
-### Data Sets Panel
-  * Check Links
-    1. ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L98)) Collapse / expand preview
-    2. Upload dataset (Just check that the upload form loads: more detailed tests below.)
-    3. Dataset page (open File Browser)
-  * Dataset functionality (Data cart is covered in the Satori tests)
-    * search should kick in when 2 characters are provided
-    * Check filters
-    * Check sorting capabilities
-    * Ownership and Modification icon should display correctly
-    * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L119)) For data sets with modification permission, should be able to delete data set; **make sure the following associated objects are deleted along with the data set**: Investigation, Study, Assay, NodeCollection, FileStoreItem, Node, etc
-  * Preview
-    * Check links: view content in file browser, share, close, (if applicable source, pubmed, and analyses)
-  * Share module (for data set you own)
-    * Check changing permissions save
-    * Cancel modal
-  * Import shared ISA-Tab-based data set into user space
-
-### Analysis Panel
-  * Check filters
-  * Status, Ownership, and Modification icon should display correctly
-  * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L153)) Deletion icon should appear and work for analyses you own
-
-###  Workflow Panel
-  * Check filters
-  * Check workflow links
-
 ## Cross-dataset file browser
 On the dashboard, click on the "List" button.
 * Facets
