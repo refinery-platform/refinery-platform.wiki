@@ -69,7 +69,7 @@ $ ./restore.sh /vagrant/transfer/20000101.tar.gz
 
 **Notes:**
  - Do not rename the backup's tarball created by `backup.sh`, otherwise `restore.sh` will fail.
- - Make sure that all services are running properly; e.g. Solr and Neo4J.
+ - Make sure that all services are running properly; e.g. Solr.
 
 ### Local settings
 
@@ -89,26 +89,6 @@ $ pg_restore -d refinery /vagrant/transfer/backup/postgresql/refinery.dump
 $ rsync -azP /vagrant/transfer/backup/file_store/ /vagrant/media/file_store
 ```
 
-### Neo4J's graph database
-
-1. Shut down Neo4J
-
-   ```bash
-   $ supervisorctl stop neo4j
-   ```
-
-2. Restore `graph.db`
-
-   ```bash
-   $ rsync -azP /vagrant/transfer/backups/neo4j/ /opt/neo4j/data/graph.db
-   ```
-
-3. Restart Neo4J
-
-   ```bash
-   $ supervisorctl start neo4j
-   ```
-
 ### Solr's index
 
 As we are not backing up Solr's index, it needs to be rebuild after restoring the data. Feel free to adjust (or remove) `--batch-size` depending on your server specs. Usually a batch size of 25 works fine even when developing locally.
@@ -120,5 +100,3 @@ As we are not backing up Solr's index, it needs to be rebuild after restoring th
 ```bash
 $ ./manage.py update_index --batch-size 25
 ```
-
-[neo4j-backup]: http://stackoverflow.com/a/25569005/981933
