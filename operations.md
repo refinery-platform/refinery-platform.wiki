@@ -22,11 +22,10 @@ Most other service dependencies are installed using system packages and all are 
 * Apache: `$ sudo service apache2 <start|stop|restart|status>`
 * RabbitMQ: `$ sudo service rabbitmq-server <start|stop|restart|status>`
 * Solr: `$ sudo service solr <start|stop|restart|status>`
-* Neo4j: `$ sudo service neo4j-service <start|stop|restart|status>`
 * Memcached: `$ sudo service memcached <start|stop|restart|status>`
 
 ## Refinery configuration
-Configuration settings are stored in `refinery/config/config.json`. This file is created by Puppet from `refinery/config/config.json.erb` template during provisioning if it doesn't exist already. `config.json.erb` is populated with values set in the Puppet manifests: `deployment/manifests/default.pp` (when deploying in Vagrant environment) and `deployment/manifests/aws.pp` (when deploying in AWS environment).
+Configuration settings are stored in `refinery/config/config.json`. This file is created by Puppet from `refinery/config/config.json.erb` template during provisioning if it doesn't exist already. `config.json.erb` is populated with values set in the Puppet manifest: `deployment/puppet/manifests/site.pp`
 
 ### Site configuration modes
 By default the VM starts in _dev_ mode. Also note that re-provisioning will reset the the VM to default settings.
@@ -56,8 +55,9 @@ fab vm update
 
 Logs for Django dev server and Celery can be accessed using Supervisor:
 ```bash
-supervisorctl tail [-f] <runserver|celeryd:worker1|celeryd:worker2|celerybeat|celerycam>
+supervisorctl tail [-f] <runserver|celery-w1|celery-w2|celery-beat|celerycam>
 ```
+
 Actual log file locations:
 
 ### Vagrant VM
@@ -72,7 +72,7 @@ Actual log file locations:
         * `refinery_error`
 
 ### AWS
-* `/var/log/cloud-init` and `/var/log/cloud-init-output` - logs from instance initialisation.
+* `/var/log/cloud-init` and `/var/log/cloud-init-output` - logs from instance initialization
 * `/srv/refinery-platform/refinery/log` - Django dev server, Celery, Solr, Supervisor
 * `/var/log/apache2` - Apache/mod_wsgi
     * Contains logs:
