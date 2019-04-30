@@ -24,6 +24,12 @@ Most other service dependencies are installed using system packages and all are 
 * Solr: `$ sudo service solr <start|stop|restart|status>`
 * Memcached: `$ sudo service memcached <start|stop|restart|status>`
 
+To update Solr index:
+```bash
+manage.py update_index [--batch-size=XXX]
+```
+If working with memory less than 4GB, set `--batch-size` to a smaller value than the default 1,000.
+
 ## Refinery configuration
 Configuration settings are stored in `refinery/config/config.json`. This file is created by Puppet from `refinery/config/config.json.erb` template during provisioning if it doesn't exist already. `config.json.erb` is populated with values set in the Puppet manifest: `deployment/puppet/manifests/site.pp`
 
