@@ -176,10 +176,10 @@ Upload a non-ISA archive file through this interface by url or file selection, a
     * [e-mtab-4119.txt](http://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/E-MTAB-4119/e-mtab-4119.txt) (RNA-seq PE [Choose 1 of the FASTQs for RNA-seq SE])
   
   * #### Mouse:
-    * [isa_16396_903615.zip](https://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/isa-tabs/isa_16396_903615.zip) (ChIP-seq)
+    * [isa_16396_903615.zip](https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/sample-data/isa-tabs/isa_16396_903615.zip) (ChIP-seq)
   
   * #### Zebrafish:
-    * [isa_13880_668580.zip](https://data.cloud.refinery-platform.org.s3.amazonaws.com/data/sample-data/isa-tabs/isa_13880_668580.zip) (ChIP-seq)
+    * [isa_13880_668580.zip](https://s3.amazonaws.com/data.cloud.refinery-platform.org/data/sample-data/isa-tabs/isa_13880_668580.zip) (ChIP-seq)
 
 ### [Galaxy Workflows](https://github.com/stemcellcommons/scc-galaxy-tools):
   > NOTE: we currently have duplicates of some of our workflows to accommodate for different genome builds. Please follow the steps below for the duplicated workflows, but use one of the mentioned [Sample Datasets](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#sample-datasets) for the respective genome build.
