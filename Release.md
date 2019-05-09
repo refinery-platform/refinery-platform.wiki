@@ -19,6 +19,12 @@ This page describes how to create a release/hotfix for the Refinery Platform and
 
     > NOTE: A reference to the production Galaxy Cluster is most likely encapsulated within these snapshots. Please follow the instructions [here](https://github.com/refinery-platform/refinery-platform/wiki/Galaxy-CloudMan) to bring up another Cloudman Cluster If the stack you are bringing up is to be used for testing. Don't forget to [configure](https://github.com/refinery-platform/refinery-platform/wiki/Galaxy-CloudMan#configuration) said cluster to work with your Refinery instance once your test stack is up.
 
+    > Optional: copy the contents of an existing S3 user data bucket using AWS CLI, for example: aws s3 sync s3://prod-scc-media s3://test-scc-media; it should take 10 - 15 minutes per terabyte (in ~/.aws/config set max_concurrent_requests = 200 and max_queue_size = 10000 to improve performance)
+
+1. SSH into the app server EC2 instance as user ubuntu and run:
+    - Manual deployment steps for the current Refinery release (if any)
+    - Django database migrations in interactive mode to make sure stale ContentType instances are deleted: workon refinery-platform followed by manage.py migrate
+    - Solr index update (manage.py update_index) if the name of the S3 user data bucket has been changed (otherwise, all file URLs will point to the old bucket)
 1. Change site name and site domain in the Django admin to match the testing stack configuration and to avoid confusion with the production site
 1. [Run tests](Testing-Requirements-before-Release) on AWS testing stack (*apply bug fixes in this branch rather than on the develop branch but adding new features here is strictly prohibited*)
 1. [Finish release branch](http://nvie.com/posts/a-successful-git-branching-model/#finishing-a-release-branch):
