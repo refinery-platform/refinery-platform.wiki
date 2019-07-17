@@ -131,6 +131,10 @@ Upload a non-ISA archive file through this interface by url or file selection, a
   - **Re-Upload Metadata Edited Outside of Refinery**: Upload a DataSet, and then click on the `Upload` button in the top right of the Filebrowser to upload an edited version of the same DataSet.
     - Be sure to check that any edits made outside of the system show in the fileBrowser after the revised submission happens.
     - Be sure to check that any uploaded datafiles persist when that revised metadata file referenceces them by the same name.
+  - ** Download/Add/Remove Data Files ** 
+    - Download a data file (down arrow in left column).
+    - Open the drop down menu and remove data file.
+    - Open the drop down menu and add the data file.
 
 ### Files Tab
   1. Select/Deselect attribute filters
