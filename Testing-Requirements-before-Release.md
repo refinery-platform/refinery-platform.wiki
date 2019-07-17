@@ -42,8 +42,8 @@
 
 ## Navbar
 ### Links
-  * (https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L36) Login/Logout
-  * (https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L61) Register
+  * Login/Logout
+  * Register
     * Ensure that a user registration without verification of the Google reCAPTCHA fails
   * My Dashboard
     * Make sure info display correctly
