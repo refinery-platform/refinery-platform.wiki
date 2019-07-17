@@ -70,7 +70,7 @@
   * Twitter Feed
     - Displays correctly
 ## Cross-dataset file browser
-On the dashboard, click on the "List" button.
+On the dashboard, click on the "Browse Files" button.
 * Facets
    * Search: Enter a string (like "dna") and with each keypress the matching terms should be displayed, bolded in the facet names.
    * Sort: When a facet is folded down, you should be able to sort the values either numerically or alphabetically.
