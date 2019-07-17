@@ -40,12 +40,10 @@
 - [Administrator Testing Requirements](https://github.com/refinery-platform/refinery-platform/wiki/Testing-Requirements-before-Release#administrator-testing-requirements)
 ---
 
-> NOTE: an `(S)` before a step below denotes that there is an automated Selenium test for that behavior, and that it is an optional step
-
 ## Navbar
 ### Links
-  * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L36)) Login/Logout
-  * ([S](https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L61)) Register
+  * (https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L36) Login/Logout
+  * (https://github.com/refinery-platform/refinery-platform/blob/develop/refinery/selenium_testing/tests.py#L61) Register
     * Ensure that a user registration without verification of the Google reCAPTCHA fails
   * My Dashboard
     * Make sure info display correctly
