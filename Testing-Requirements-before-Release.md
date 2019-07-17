@@ -44,7 +44,6 @@
 ### Links
   * Login/Logout
   * Register
-    * Ensure that a user registration without verification of the Google reCAPTCHA fails
   * My Dashboard
     * Make sure info display correctly
   * About
